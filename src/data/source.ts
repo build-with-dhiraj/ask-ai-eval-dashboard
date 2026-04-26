@@ -71,6 +71,7 @@ import {
 } from './mockData'
 
 export type Provenance =
+  | { source: 'supabase'; fetchedAt?: string; note?: string }
   | { source: 'live-langfuse'; fetchedAt: string; note?: string }
   | { source: 'paste-metabase'; fetchedAt?: string; note?: string }
   | { source: 'mock'; note?: string }

@@ -5,7 +5,8 @@ import { DataSourceBadge } from '@/components/DataSourceBadge'
 import { LayerTag } from '@/components/LayerTag'
 import { LinkedToolsStrip } from '@/components/LinkedToolsStrip'
 import { PageHeader } from '@/components/PageHeader'
-import { experiments, type ExperimentImpact, type ExperimentStatus } from '@/data/source'
+import type { ExperimentImpact, ExperimentStatus } from '@/data/source'
+import { useSupabaseExperiments } from '@/data/supabaseSource'
 
 const statusLabels: Record<ExperimentStatus, string> = {
   active: 'Active',
@@ -17,6 +18,7 @@ const statusLabels: Record<ExperimentStatus, string> = {
 }
 
 export function Experiments() {
+  const experiments = useSupabaseExperiments()
   const experimentInput = useRef<HTMLInputElement>(null)
   const [selectedFile, setSelectedFile] = useState<string | null>(null)
   const [refreshState, setRefreshState] = useState<'idle' | 'refreshed'>('idle')
@@ -25,7 +27,7 @@ export function Experiments() {
   const rows = useMemo(() => {
     if (statusFilter === 'all') return experiments.value
     return experiments.value.filter((exp) => exp.status === statusFilter)
-  }, [statusFilter])
+  }, [experiments.value, statusFilter])
 
   const counts = useMemo(() => {
     return experiments.value.reduce(
@@ -42,7 +44,7 @@ export function Experiments() {
         inconclusive: 0,
       } as Record<ExperimentStatus, number>,
     )
-  }, [])
+  }, [experiments.value])
 
   return (
     <div className="space-y-6">

@@ -13,6 +13,12 @@ const meta: Record<
     tone: 'border-[var(--color-success)]/30 bg-[var(--color-success)]/10 text-[var(--color-success)]',
     icon: Database,
   },
+  supabase: {
+    label: 'SB LIVE',
+    longLabel: 'Supabase · realtime',
+    tone: 'border-[var(--color-success)]/30 bg-[var(--color-success)]/10 text-[var(--color-success)]',
+    icon: Database,
+  },
   'paste-metabase': {
     label: 'MB',
     longLabel: 'Paste · Metabase',

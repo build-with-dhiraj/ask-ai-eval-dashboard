@@ -12,16 +12,17 @@ import { DataSourceBadge } from '@/components/DataSourceBadge'
 import {
   alertProvenance,
   dailyTrend,
-  experiments,
-  metricContracts,
-  productionKPIs,
   rubric,
   rubricBreakdown,
-  studentVoiceThemes,
 } from '@/data/source'
+import { useSupabaseExperiments, useSupabaseKpis, useSupabaseMetricContracts, useSupabaseStudentVoice } from '@/data/supabaseSource'
 import { Link } from 'react-router-dom'
 
 export function Pulse() {
+  const productionKPIs = useSupabaseKpis()
+  const metricContracts = useSupabaseMetricContracts()
+  const experiments = useSupabaseExperiments()
+  const studentVoiceThemes = useSupabaseStudentVoice()
   const topRubric = [...rubricBreakdown].sort((a, b) => b.count7d - a.count7d).slice(0, 4)
 
   return (

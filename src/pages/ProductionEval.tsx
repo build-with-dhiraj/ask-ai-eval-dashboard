@@ -11,15 +11,16 @@ import {
   judgeRunsProvenance,
   langfuseCatalogue,
   langfuseCatalogueProvenance,
-  metricContracts,
   sampleRunStatus,
   sampleRunStatusProvenance,
   selfLearningOutflow,
   smeQueue,
 } from '@/data/source'
+import { useSupabaseMetricContracts } from '@/data/supabaseSource'
 import { fmtCompact } from '@/lib/utils'
 
 export function ProductionEval() {
+  const metricContracts = useSupabaseMetricContracts()
   return (
     <div className="space-y-6">
       <div className="flex items-start justify-between gap-4">

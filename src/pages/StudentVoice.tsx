@@ -5,9 +5,10 @@ import { DataSourceBadge } from '@/components/DataSourceBadge'
 import { LayerTag } from '@/components/LayerTag'
 import { LinkedToolsStrip } from '@/components/LinkedToolsStrip'
 import { PageHeader } from '@/components/PageHeader'
-import { studentVoiceThemes } from '@/data/source'
+import { useSupabaseStudentVoice } from '@/data/supabaseSource'
 
 export function StudentVoice() {
+  const studentVoiceThemes = useSupabaseStudentVoice()
   const inputRef = useRef<HTMLInputElement>(null)
   const [selectedCsv, setSelectedCsv] = useState<string | null>(null)
 

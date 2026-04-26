@@ -10,9 +10,11 @@
     "preview": "vite preview",
     "lf:fetch": "node scripts/fetch-langfuse.mjs",
     "lf:wire": "node scripts/wire-eval-rule.mjs",
-    "mb:fetch": "node scripts/fetch-metabase.mjs"
+    "mb:fetch": "node scripts/fetch-metabase.mjs",
+    "sb:seed": "node scripts/seed-supabase.mjs"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.104.1",
     "@tailwindcss/vite": "^4.2.4",
     "geist": "^1.7.0",
     "lucide-react": "^1.11.0",
