@@ -87,6 +87,9 @@ create table if not exists public.experiment_readouts (
   fetched_at timestamptz not null default now()
 );
 
+create index if not exists experiment_readouts_experiment_id_idx
+  on public.experiment_readouts (experiment_id);
+
 create table if not exists public.student_voice_themes (
   id text primary key,
   theme text not null,
@@ -148,6 +151,16 @@ create policy "public read experiment_readouts" on public.experiment_readouts fo
 create policy "public read student_voice_themes" on public.student_voice_themes for select using (true);
 create policy "public read sme_queue_snapshots" on public.sme_queue_snapshots for select using (true);
 create policy "public read refresh_runs" on public.refresh_runs for select using (true);
+
+grant usage on schema public to anon, authenticated;
+grant select on public.dashboard_snapshots to anon, authenticated;
+grant select on public.metric_cards to anon, authenticated;
+grant select on public.metric_contracts to anon, authenticated;
+grant select on public.experiments to anon, authenticated;
+grant select on public.experiment_readouts to anon, authenticated;
+grant select on public.student_voice_themes to anon, authenticated;
+grant select on public.sme_queue_snapshots to anon, authenticated;
+grant select on public.refresh_runs to anon, authenticated;
 
 alter publication supabase_realtime add table public.metric_cards;
 alter publication supabase_realtime add table public.experiments;
