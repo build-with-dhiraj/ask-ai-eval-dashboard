@@ -449,28 +449,8 @@ export const smeQueue = (() => {
   return { value, provenance: pickMetabase(mbSmeQueue) }
 })()
 
-// ---------- top failure modes (rubric × Metabase reasons hint) ----------
-//
-// The 17 SME rubric tags come from the locked CSV. Counts are mocked until the
-// Master Judge v7 evaluation rule fires (currently 0 rules wired). When the
-// downvote-reasons paste is present, we surface those reason counts as a
-// proxy on the Pulse "Top failure modes" card.
-
-// Inject real per-tag counts from offline judge runs into the rubric breakdown.
-// The mock baselines stay (we don't know real baselines yet), but the count7d
-// becomes the real offline-run count, which is the most defensible number we have.
-const liveRubricBreakdown = rubricBreakdown.map((row) => {
-  const realCount = livePerTagCounts[row.code] ?? 0
-  if (realCount === 0) return { ...row, count7d: 0 }
-  return { ...row, count7d: realCount }
-})
-
-export const rubric = {
-  value: { axials: rubricAxials, breakdown: liveRubricBreakdown },
-  provenance: liveLangfuse(
-    `Real tag counts from ${lfDatasetRuns.length} dataset runs (90d). ${lfEvaluationRules.length} production evaluation rules wired — pivots to live production once one rule fires Master Judge v7.`,
-  ),
-}
+// (rubric is exported below, after livePerTagCounts is defined — keeps init
+// order safe for the eager .map over per-tag counts.)
 
 export const downvoteReasons = {
   value: mbDownvoteReasons.data,
@@ -651,6 +631,24 @@ export const livePerTagCounts: Record<string, number> = {
 export const livePerTagProvenance = liveLangfuse(
   'Aggregated from academic_issues + experience_issues categorical scores across dataset runs (90d). Judge B1-B6 mapped to rubric tags via documented bridge.',
 )
+
+// ---------- top failure modes (rubric × offline judge runs) ----------
+//
+// The 17 SME rubric tags come from the locked CSV. count7d is the real
+// offline-run count derived from livePerTagCounts; baselines stay mocked
+// until we have time-windowed history.
+const liveRubricBreakdown = rubricBreakdown.map((row) => {
+  const realCount = livePerTagCounts[row.code] ?? 0
+  if (realCount === 0) return { ...row, count7d: 0 }
+  return { ...row, count7d: realCount }
+})
+
+export const rubric = {
+  value: { axials: rubricAxials, breakdown: liveRubricBreakdown },
+  provenance: liveLangfuse(
+    `Real tag counts from ${lfDatasetRuns.length} dataset runs (90d). ${lfEvaluationRules.length} production evaluation rules wired — pivots to live production once one rule fires Master Judge v7.`,
+  ),
+}
 
 // ---------- offline vs production gap (real, from dataset runs) ----------
 //
