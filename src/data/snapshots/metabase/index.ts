@@ -10,15 +10,15 @@
  * If `data.length === 0`, the dashboard shows a MOCK fallback for that panel.
  */
 
-import threeBucketCsat from './01_three_bucket_csat.json'
-import chapterCsat from './02_chapter_csat.json'
-import downvoteReasons from './03_downvote_reasons.json'
-import modelCsat from './04_model_csat.json'
-import afterClassEnd from './05_after_class_end.json'
-import imageNeededSplit from './06_image_needed_split.json'
-import behaviouralSignalsRaw from './07_behavioural_signals.json'
-import smeQueueRaw from './08_sme_queue.json'
-import transcriptPresenceRaw from './09_transcript_presence.json'
+import threeBucketCsat from './01_three_bucket_csat.json' with { type: 'json' }
+import chapterCsat from './02_chapter_csat.json' with { type: 'json' }
+import downvoteReasons from './03_downvote_reasons.json' with { type: 'json' }
+import modelCsat from './04_model_csat.json' with { type: 'json' }
+import afterClassEnd from './05_after_class_end.json' with { type: 'json' }
+import imageNeededSplit from './06_image_needed_split.json' with { type: 'json' }
+import behaviouralSignalsRaw from './07_behavioural_signals.json' with { type: 'json' }
+import smeQueueRaw from './08_sme_queue.json' with { type: 'json' }
+import transcriptPresenceRaw from './09_transcript_presence.json' with { type: 'json' }
 
 export type MbEnvelope<T> = { data: T[]; note?: string; fetchedAt?: string }
 

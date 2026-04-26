@@ -5,31 +5,31 @@
  * The helpers below unwrap that and expose flat arrays + the snapshot meta.
  */
 
-import meta from './00_meta.json'
-import project from './01_project.json'
-import promptsList from './02_prompts_list.json'
-import promptMasterJudge from './02b_prompt_master_judge_v7.json'
-import promptEvalPreProd from './02c_prompt_eval_pre_prod.json'
-import datasetsList from './03_datasets_list.json'
-import scoreConfigsRaw from './04_score_configs.json'
-import evaluatorsRaw from './05_evaluators.json'
-import annotationQueuesRaw from './06_annotation_queues.json'
-import evaluationRulesRaw from './07_evaluation_rules.json'
-import csatDailyRaw from './08_csat_daily.json'
-import csatValueDistRaw from './09_csat_value_dist.json'
-import obsCountByNameRaw from './10_obs_count_by_name.json'
-import latencyPercentilesRaw from './11_latency_percentiles.json'
-import tracesRecentRaw from './12_traces_recent.json'
-import volumeDailyRaw from './13_volume_daily.json'
-import latencyDailyRaw from './14_latency_daily.json'
-import costDailyRaw from './15_cost_daily.json'
-import modelMixRaw from './16_model_mix.json'
-import scoresNumericRaw from './17_scores_numeric_by_name.json'
-import scoresCategoricalRaw from './18_scores_categorical.json'
-import scores5dRaw from './19_scores_5d.json'
-import datasetRunsRaw from './20_dataset_runs.json'
-import csatByEnvRaw from './21_csat_by_environment.json'
-import tokensDailyRaw from './22_tokens_daily.json'
+import meta from './00_meta.json' with { type: 'json' }
+import project from './01_project.json' with { type: 'json' }
+import promptsList from './02_prompts_list.json' with { type: 'json' }
+import promptMasterJudge from './02b_prompt_master_judge_v7.json' with { type: 'json' }
+import promptEvalPreProd from './02c_prompt_eval_pre_prod.json' with { type: 'json' }
+import datasetsList from './03_datasets_list.json' with { type: 'json' }
+import scoreConfigsRaw from './04_score_configs.json' with { type: 'json' }
+import evaluatorsRaw from './05_evaluators.json' with { type: 'json' }
+import annotationQueuesRaw from './06_annotation_queues.json' with { type: 'json' }
+import evaluationRulesRaw from './07_evaluation_rules.json' with { type: 'json' }
+import csatDailyRaw from './08_csat_daily.json' with { type: 'json' }
+import csatValueDistRaw from './09_csat_value_dist.json' with { type: 'json' }
+import obsCountByNameRaw from './10_obs_count_by_name.json' with { type: 'json' }
+import latencyPercentilesRaw from './11_latency_percentiles.json' with { type: 'json' }
+import tracesRecentRaw from './12_traces_recent.json' with { type: 'json' }
+import volumeDailyRaw from './13_volume_daily.json' with { type: 'json' }
+import latencyDailyRaw from './14_latency_daily.json' with { type: 'json' }
+import costDailyRaw from './15_cost_daily.json' with { type: 'json' }
+import modelMixRaw from './16_model_mix.json' with { type: 'json' }
+import scoresNumericRaw from './17_scores_numeric_by_name.json' with { type: 'json' }
+import scoresCategoricalRaw from './18_scores_categorical.json' with { type: 'json' }
+import scores5dRaw from './19_scores_5d.json' with { type: 'json' }
+import datasetRunsRaw from './20_dataset_runs.json' with { type: 'json' }
+import csatByEnvRaw from './21_csat_by_environment.json' with { type: 'json' }
+import tokensDailyRaw from './22_tokens_daily.json' with { type: 'json' }
 
 // ---------- envelope unwrapping ----------
 // The Langfuse CLI sometimes returns { ok, status, body: { data: [...] } }
