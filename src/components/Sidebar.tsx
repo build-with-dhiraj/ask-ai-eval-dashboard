@@ -94,7 +94,7 @@ export function Sidebar() {
                       cn(
                         'group flex items-center gap-3 rounded-md px-3 py-2.5 text-sm transition-colors',
                         isActive
-                          ? 'bg-[var(--color-bg-card)] text-[var(--color-fg)]'
+                          ? 'border border-[var(--color-accent-electric-muted)] bg-[var(--color-bg-card)] text-[var(--color-fg)] shadow-[inset_3px_0_0_var(--color-accent-electric)]'
                           : 'text-[var(--color-fg-muted)] hover:bg-[var(--color-bg-card)]/60 hover:text-[var(--color-fg)]',
                       )
                     }

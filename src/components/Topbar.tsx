@@ -24,7 +24,7 @@ export function Topbar() {
     <header className="relative flex h-14 items-center justify-between gap-4 border-b border-[var(--color-border)] bg-[var(--color-bg)] px-6">
       <div className="flex items-center gap-3">
         <span className="text-xs uppercase tracking-wider text-[var(--color-fg-subtle)]">Ask AI</span>
-        <span className="text-[var(--color-fg-subtle)]">/</span>
+        <span className="text-[var(--color-accent-electric)]">/</span>
         <h1 className="text-sm font-medium text-[var(--color-fg)]">{title}</h1>
       </div>
 
