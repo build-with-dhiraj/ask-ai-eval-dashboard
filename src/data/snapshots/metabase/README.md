@@ -41,6 +41,7 @@ npm run mb:fetch -- --list
 npm run mb:fetch -- --smoke
 npm run mb:fetch -- --only 02_chapter_csat
 npm run mb:fetch -- --all
+npm run mb:fetch -- --only 09_transcript_presence
 ```
 
 Blocked snapshots stay empty until their upstream data exists:
@@ -63,6 +64,7 @@ Blocked snapshots stay empty until their upstream data exists:
 | Image-needed split — needs the L1.13 classifier (Quality) | `queries/06_image_needed_split.sql` | `06_image_needed_split.json` | blocked on classifier; safe to skip |
 | Behavioural FE-event proxies (Behavioural) | `queries/07_behavioural_signals.sql` | `07_behavioural_signals.json` | blocked on FE instrumentation; safe to skip |
 | SME portal queue (Production Eval) | `queries/08_sme_queue.sql` | `08_sme_queue.json` | manual — paste from SME XLSX or skip |
+| Transcript presence (Engineering) | `queries/09_transcript_presence.sql` | `09_transcript_presence.json` | useful grounding-quality signal |
 
 Optional queries are safe to leave empty — those panels will show mock data with a `MOCK · pending` badge until paste arrives.
 

@@ -1,0 +1,100 @@
+{
+  "fetchedAt": "2026-04-26T17:51:00.000Z",
+  "source": "metabase-raven",
+  "databaseId": 894,
+  "queryFile": "queries/09_transcript_presence.sql",
+  "rowCount": 19,
+  "note": "Fetched through authenticated Raven Metabase /api/dataset. Transcript-present rows show materially higher CSAT across Lecture and OTT.",
+  "data": [
+    {
+      "doubt_source": "LECTURE",
+      "model": "gpt-4.1",
+      "transcript_present": false,
+      "queries": 996519,
+      "rated": 63353,
+      "csat_pct": 93.99554875065111,
+      "downvote_pct": 6.009186620996638
+    },
+    {
+      "doubt_source": "LECTURE",
+      "model": "gemini-3-flash-preview",
+      "transcript_present": false,
+      "queries": 251031,
+      "rated": 13972,
+      "csat_pct": 93.44403091898081,
+      "downvote_pct": 6.555969081019181
+    },
+    {
+      "doubt_source": "LECTURE",
+      "model": "gpt-4.1",
+      "transcript_present": true,
+      "queries": 188177,
+      "rated": 12677,
+      "csat_pct": 95.82708842786148,
+      "downvote_pct": 4.172911572138519
+    },
+    {
+      "doubt_source": "OTT",
+      "model": "gpt-4.1",
+      "transcript_present": false,
+      "queries": 50849,
+      "rated": 2619,
+      "csat_pct": 92.32531500572738,
+      "downvote_pct": 7.674684994272623
+    },
+    {
+      "doubt_source": "LECTURE",
+      "model": "gemini-3-flash-preview",
+      "transcript_present": true,
+      "queries": 46070,
+      "rated": 2633,
+      "csat_pct": 94.72085074060007,
+      "downvote_pct": 5.279149259399924
+    },
+    {
+      "doubt_source": "LECTURE",
+      "model": "gpt-5.2",
+      "transcript_present": false,
+      "queries": 17914,
+      "rated": 846,
+      "csat_pct": 91.13475177304964,
+      "downvote_pct": 8.865248226950355
+    },
+    {
+      "doubt_source": "OTT",
+      "model": "gpt-4.1",
+      "transcript_present": true,
+      "queries": 13677,
+      "rated": 696,
+      "csat_pct": 93.96551724137932,
+      "downvote_pct": 6.03448275862069
+    },
+    {
+      "doubt_source": "OTT",
+      "model": "gemini-3-flash-preview",
+      "transcript_present": false,
+      "queries": 12258,
+      "rated": 574,
+      "csat_pct": 92.85714285714286,
+      "downvote_pct": 7.142857142857143
+    },
+    {
+      "doubt_source": "OTT",
+      "model": "gemini-3-flash-preview",
+      "transcript_present": true,
+      "queries": 3372,
+      "rated": 137,
+      "csat_pct": 94.16058394160584,
+      "downvote_pct": 5.839416058394161
+    },
+    {
+      "doubt_source": "LECTURE",
+      "model": "gpt-5.2",
+      "transcript_present": true,
+      "queries": 1165,
+      "rated": 48,
+      "csat_pct": 95.83333333333333,
+      "downvote_pct": 4.166666666666667
+    }
+  ]
+}

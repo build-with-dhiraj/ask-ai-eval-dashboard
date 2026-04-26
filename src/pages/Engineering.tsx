@@ -12,6 +12,7 @@ import {
   engineeringLatencySpans,
   engineeringNorthStar,
   missingImageAnalysis,
+  transcriptPresence,
 } from '@/data/source'
 import type { KPI } from '@/data/mockData'
 
@@ -137,6 +138,61 @@ export function Engineering() {
           </CardBody>
         </Card>
       </div>
+
+      <Card>
+        <CardHeader
+          title="Transcript presence: grounding quality"
+          hint="Transcript context should improve answer grounding. This cut shows CSAT and downvote deltas by source, model, and transcript availability."
+          action={<DataSourceBadge provenance={transcriptPresence.provenance} />}
+        />
+        <div className="overflow-x-auto">
+          <table className="w-full text-sm">
+            <thead>
+              <tr className="border-b border-[var(--color-border)] text-left text-[10px] uppercase tracking-wider text-[var(--color-fg-subtle)]">
+                <th className="px-5 py-3 font-medium">Source</th>
+                <th className="px-2 py-3 font-medium">Model</th>
+                <th className="px-2 py-3 font-medium">Transcript</th>
+                <th className="px-2 py-3 font-medium text-right">Queries</th>
+                <th className="px-2 py-3 font-medium text-right">Rated</th>
+                <th className="px-2 py-3 font-medium text-right">CSAT</th>
+                <th className="px-5 py-3 font-medium text-right">Downvote</th>
+              </tr>
+            </thead>
+            <tbody>
+              {transcriptPresence.value.map((row) => (
+                <tr
+                  key={`${row.doubt_source}-${row.model}-${row.transcript_present}`}
+                  className="border-b border-[var(--color-border)] last:border-b-0 hover:bg-[var(--color-bg-card-hover)]"
+                >
+                  <td className="px-5 py-3 font-mono text-[var(--color-fg)]">{row.doubt_source}</td>
+                  <td className="px-2 py-3 font-mono text-[var(--color-fg-muted)]">{row.model}</td>
+                  <td className="px-2 py-3">
+                    <span
+                      className={`rounded-full border px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide ${
+                        row.transcript_present
+                          ? 'border-[var(--color-success)]/30 bg-[var(--color-success)]/10 text-[var(--color-success)]'
+                          : 'border-[var(--color-warning)]/30 bg-[var(--color-warning)]/10 text-[var(--color-warning)]'
+                      }`}
+                    >
+                      {row.transcript_present ? 'present' : 'missing'}
+                    </span>
+                  </td>
+                  <td className="px-2 py-3 text-right tabular text-[var(--color-fg-muted)]">{row.queries.toLocaleString()}</td>
+                  <td className="px-2 py-3 text-right tabular text-[var(--color-fg-muted)]">{row.rated.toLocaleString()}</td>
+                  <td className="px-2 py-3 text-right tabular text-[var(--color-fg)]">{row.csat_pct !== null ? `${row.csat_pct.toFixed(2)}%` : '—'}</td>
+                  <td className="px-5 py-3 text-right tabular text-[var(--color-fg-muted)]">{row.downvote_pct !== null ? `${row.downvote_pct.toFixed(2)}%` : '—'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <CardBody>
+          <p className="text-xs leading-relaxed text-[var(--color-fg-muted)]">
+            Early read: transcript-present cohorts show higher CSAT for both Lecture and OTT. This should become a first-class reliability SLO,
+            not just a hidden metadata field.
+          </p>
+        </CardBody>
+      </Card>
 
       <Card>
         <CardHeader

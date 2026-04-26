@@ -42,6 +42,7 @@ import {
   mbModelCsat,
   mbSmeQueue,
   mbThreeBucketCsat,
+  mbTranscriptPresence,
   type MbEnvelope,
 } from './snapshots/metabase'
 import {
@@ -521,6 +522,11 @@ export const missingImageAnalysis = {
     withImageCsat: 93.05,
   },
   provenance: staticProv('NO_IMAGE_URL_ANALYSIS.md, 1 Mar–23 Apr 2026. Refresh via Metabase query set before using as current live rate.'),
+}
+
+export const transcriptPresence = {
+  value: mbTranscriptPresence.data,
+  provenance: pickMetabase(mbTranscriptPresence),
 }
 
 // ---------- everything else (still mock) ----------

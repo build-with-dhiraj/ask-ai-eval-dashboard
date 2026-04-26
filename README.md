@@ -116,6 +116,7 @@ export METABASE_SESSION_COOKIE='metabase.SESSION=...; metabase.TIMEOUT=...'
 
 npm run mb:fetch -- --smoke
 npm run mb:fetch -- --only 02_chapter_csat
+npm run mb:fetch -- --only 09_transcript_presence
 npm run mb:fetch -- --all
 ```
 

@@ -18,6 +18,7 @@ import afterClassEnd from './05_after_class_end.json'
 import imageNeededSplit from './06_image_needed_split.json'
 import behaviouralSignalsRaw from './07_behavioural_signals.json'
 import smeQueueRaw from './08_sme_queue.json'
+import transcriptPresenceRaw from './09_transcript_presence.json'
 
 export type MbEnvelope<T> = { data: T[]; note?: string; fetchedAt?: string }
 
@@ -89,3 +90,14 @@ export type MbSmeQueueRow = {
   tat_target_hours: number
 }
 export const mbSmeQueue = asEnvelope<MbSmeQueueRow>(smeQueueRaw)
+
+export type MbTranscriptPresenceRow = {
+  doubt_source: string
+  model: string
+  transcript_present: boolean
+  queries: number
+  rated: number
+  csat_pct: number | null
+  downvote_pct: number | null
+}
+export const mbTranscriptPresence = asEnvelope<MbTranscriptPresenceRow>(transcriptPresenceRaw)
