@@ -462,6 +462,67 @@ export const afterClassEnd = {
   provenance: pickMetabase(mbAfterClassEnd),
 }
 
+// ---------- engineering / reliability ----------
+
+export const engineeringLatencySpans = {
+  value: lfLatencyByName
+    .filter((row) =>
+      [
+        'video_co_pilot',
+        'run_academic_tool',
+        'RunnableSequence',
+        'AzureChatOpenAI',
+        'AsyncGenerateContentStream',
+        'classify_doubt',
+        'crop_and_upload_image',
+        'tts_stream',
+      ].includes(row.name),
+    )
+    .map((row) => ({
+      name: row.name,
+      count: num(row.count_count),
+      p50s: (row.p50_latency ?? 0) / 1000,
+      p90s: (row.p90_latency ?? 0) / 1000,
+      p95s: (row.p95_latency ?? 0) / 1000,
+      p99s: (row.p99_latency ?? 0) / 1000,
+    })),
+  provenance: liveLangfuse('Langfuse observation latency percentiles by span (14d).'),
+}
+
+export const engineeringNorthStar = {
+  value: {
+    latency: productionKPIs.find((entry) => entry.value.id === 'latency')?.value,
+    cost: productionKPIs.find((entry) => entry.value.id === 'cost')?.value,
+    volume: productionKPIs.find((entry) => entry.value.id === 'queries')?.value,
+    tokens: lfTokensDaily.slice(-7).map((row) => ({
+      date: row.time_dimension,
+      input: Number(row.sum_inputTokens) || 0,
+      output: Number(row.sum_outputTokens) || 0,
+      total: Number(row.sum_totalTokens) || 0,
+    })),
+  },
+  provenance: liveLangfuse('Langfuse volume, latency, cost, and token snapshots.'),
+}
+
+export const missingImageAnalysis = {
+  value: {
+    headlineRateOverstated: '1% headline overstates true defect',
+    realDefectRate: '0.10–0.15%',
+    healthyLiveRowsPct: 95.5,
+    notImageNeededPct: 60,
+    startOfClassSharePct: 68,
+    postClassReplaySharePct: 87,
+    liveMicMissingImagePct: 12.4,
+    liveTextMissingImagePct: 4.0,
+    recordedMissingImagePct: 0.14,
+    mobileMissingImagePct: 1.7,
+    webMissingImagePct: 0.31,
+    withoutImageCsat: 91.66,
+    withImageCsat: 93.05,
+  },
+  provenance: staticProv('NO_IMAGE_URL_ANALYSIS.md, 1 Mar–23 Apr 2026. Refresh via Metabase query set before using as current live rate.'),
+}
+
 // ---------- everything else (still mock) ----------
 
 export {

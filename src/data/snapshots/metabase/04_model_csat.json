@@ -1,4 +1,37 @@
 {
-  "data": [],
-  "note": "Awaiting paste. Run queries/04_model_csat.sql."
+  "fetchedAt": "2026-04-26T17:35:00.000Z",
+  "source": "metabase-raven",
+  "databaseId": 894,
+  "queryFile": "queries/04_model_csat.sql",
+  "rowCount": 3,
+  "note": "Fetched through authenticated Raven Metabase /api/dataset.",
+  "data": [
+    {
+      "model": "gpt-4.1",
+      "queries": 1249422,
+      "rated": 79355,
+      "csat_pct": 94.23098733539159,
+      "downvote_pct": 5.772793144729381,
+      "annotated_pct": 21.149299436059234,
+      "mic_pct": 26.133684215581287
+    },
+    {
+      "model": "gemini-3-flash-preview",
+      "queries": 312787,
+      "rated": 17317,
+      "csat_pct": 93.62476179476815,
+      "downvote_pct": 6.375238205231853,
+      "annotated_pct": 21.043393747182588,
+      "mic_pct": 26.2207188917698
+    },
+    {
+      "model": "gpt-5.2",
+      "queries": 19584,
+      "rated": 919,
+      "csat_pct": 91.29488574537541,
+      "downvote_pct": 8.705114254624592,
+      "annotated_pct": 17.754289215686274,
+      "mic_pct": 26.567606209150327
+    }
+  ]
 }

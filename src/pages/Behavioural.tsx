@@ -10,6 +10,7 @@ import {
   anomalies,
   behaviouralSignals,
   dailyTrend,
+  missingImageAnalysis,
   promptTrainingFeedback,
   promptTrainingProvenance,
 } from '@/data/source'
@@ -45,6 +46,24 @@ export function Behavioural() {
           {behaviouralSignals.value.map((s) => (
             <BehaviouralSignalCard key={s.id} signal={s} />
           ))}
+        </CardBody>
+      </Card>
+
+      <Card>
+        <CardHeader
+          title="Missing image URL is also behavioural"
+          hint="The engineering symptom is missing image context; the product behaviour is that many students are using Ask AI as an AI buddy or platform-support agent."
+          action={<DataSourceBadge provenance={missingImageAnalysis.provenance} />}
+        />
+        <CardBody className="grid grid-cols-1 gap-3 md:grid-cols-4">
+          <BehaviourStat label="Queries not needing image" value={`${missingImageAnalysis.value.notImageNeededPct}%`} />
+          <BehaviourStat label="Chitchat / platform-support share" value="61%" />
+          <BehaviourStat label="Without-image CSAT" value={`${missingImageAnalysis.value.withoutImageCsat}%`} />
+          <BehaviourStat label="With-image CSAT" value={`${missingImageAnalysis.value.withImageCsat}%`} />
+          <div className="md:col-span-4 rounded-md border border-[var(--color-border)] bg-[var(--color-bg-elevated)] p-3 text-xs leading-relaxed text-[var(--color-fg-muted)]">
+            This is why the same analysis belongs in Engineering and Behavioural. Engineering needs to fix start-of-class image capture and post-class stale flags.
+            Product needs to notice that students are asking non-slide questions inside Ask AI, and those questions are often served well.
+          </div>
         </CardBody>
       </Card>
 
@@ -155,6 +174,15 @@ export function Behavioural() {
           </div>
         </Card>
       </div>
+    </div>
+  )
+}
+
+function BehaviourStat({ label, value }: { label: string; value: string }) {
+  return (
+    <div className="rounded-md border border-[var(--color-border)] bg-[var(--color-bg-elevated)] px-3 py-2">
+      <div className="text-[10px] uppercase tracking-wider text-[var(--color-fg-subtle)]">{label}</div>
+      <div className="mt-1 text-lg font-semibold text-[var(--color-fg)]">{value}</div>
     </div>
   )
 }

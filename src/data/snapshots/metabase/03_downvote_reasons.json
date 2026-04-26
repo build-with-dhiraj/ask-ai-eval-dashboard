@@ -1,4 +1,40 @@
 {
-  "data": [],
-  "note": "Awaiting paste. Run queries/03_downvote_reasons.sql."
+  "fetchedAt": "2026-04-26T17:35:00.000Z",
+  "source": "metabase-raven",
+  "databaseId": 894,
+  "queryFile": "queries/03_downvote_reasons.sql",
+  "rowCount": 6,
+  "note": "Fetched through authenticated Raven Metabase /api/dataset. Reason mapping is keyword-derived from feedback text and should be treated as directional.",
+  "data": [
+    {
+      "reason": "incorrect",
+      "count": 2473,
+      "share_pct": 31.971557853910795
+    },
+    {
+      "reason": "unspecified",
+      "count": 1940,
+      "share_pct": 25.080801551389786
+    },
+    {
+      "reason": "cant_understand",
+      "count": 1770,
+      "share_pct": 22.88299935358759
+    },
+    {
+      "reason": "voice_issues",
+      "count": 1227,
+      "share_pct": 15.862960568842922
+    },
+    {
+      "reason": "formatting",
+      "count": 322,
+      "share_pct": 4.16289592760181
+    },
+    {
+      "reason": "took_too_long",
+      "count": 3,
+      "share_pct": 0.038784744667098
+    }
+  ]
 }

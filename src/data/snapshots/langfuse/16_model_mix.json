@@ -2,27 +2,27 @@
   "data": [
     {
       "providedModelName": "gpt-4.1-2025-04-14",
-      "count_count": "605966",
-      "p95_latency": 3492.45,
-      "sum_totalCost": 1457.929675959575
+      "count_count": "608801",
+      "p95_latency": 3490,
+      "sum_totalCost": 1465.206323959378
     },
     {
       "providedModelName": "gpt-4.1",
-      "count_count": "470365",
-      "p95_latency": 13196.349999999999,
-      "sum_totalCost": 4976.751859933932
+      "count_count": "471032",
+      "p95_latency": 13037.349999999999,
+      "sum_totalCost": 4977.424505933924
     },
     {
       "providedModelName": "gemini-3-flash-preview",
-      "count_count": "119615",
-      "p95_latency": 9135.45,
-      "sum_totalCost": 733.284413486378
+      "count_count": "120206",
+      "p95_latency": 9167.45,
+      "sum_totalCost": 741.193484986279
     },
     {
       "providedModelName": "gpt-5.2",
-      "count_count": "14445",
-      "p95_latency": 24638.85,
-      "sum_totalCost": 152.75657354818
+      "count_count": "16022",
+      "p95_latency": 24614.6,
+      "sum_totalCost": 169.614440447976
     },
     {
       "providedModelName": null,

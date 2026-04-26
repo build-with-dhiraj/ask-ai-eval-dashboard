@@ -1,4 +1,170 @@
 {
-  "data": [],
-  "note": "Awaiting paste. Run queries/02_chapter_csat.sql."
+  "fetchedAt": "2026-04-26T17:35:00.000Z",
+  "source": "metabase-raven",
+  "databaseId": 894,
+  "queryFile": "queries/02_chapter_csat.sql",
+  "rowCount": 20,
+  "note": "Fetched through authenticated Raven Metabase /api/dataset. Top 20 of 73 returned rows retained in this snapshot for dashboard readability.",
+  "data": [
+    {
+      "subject": "Physics",
+      "chapter": "Electrostatics",
+      "queries": 166123,
+      "ratings": 10771,
+      "csat_pct": 94.55946523071209,
+      "downvotes": 586
+    },
+    {
+      "subject": "Physical Chemistry",
+      "chapter": "Solutions",
+      "queries": 149582,
+      "ratings": 9344,
+      "csat_pct": 94.12457191780823,
+      "downvotes": 551
+    },
+    {
+      "subject": "Physical Chemistry",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "queries": 82906,
+      "ratings": 5476,
+      "csat_pct": 94.5945945945946,
+      "downvotes": 296
+    },
+    {
+      "subject": "Physics",
+      "chapter": "Physical World and Measurement",
+      "queries": 86575,
+      "ratings": 5227,
+      "csat_pct": 92.59613545054525,
+      "downvotes": 387
+    },
+    {
+      "subject": "Maths",
+      "chapter": "Set Theory and Relations",
+      "queries": 77153,
+      "ratings": 4822,
+      "csat_pct": 93.28079635006222,
+      "downvotes": 325
+    },
+    {
+      "subject": "Maths",
+      "chapter": "Matrices and Determinants",
+      "queries": 72780,
+      "ratings": 3738,
+      "csat_pct": 90.4226859283039,
+      "downvotes": 358
+    },
+    {
+      "subject": "SST",
+      "chapter": "The Rise of Nationalism in Europe",
+      "queries": 58851,
+      "ratings": 3615,
+      "csat_pct": 95.76763485477179,
+      "downvotes": 153
+    },
+    {
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "queries": 57719,
+      "ratings": 3457,
+      "csat_pct": 94.15678333815447,
+      "downvotes": 202
+    },
+    {
+      "subject": "Physics",
+      "chapter": "Light - Reflection & Refraction",
+      "queries": 53362,
+      "ratings": 3239,
+      "csat_pct": 95.15282494597098,
+      "downvotes": 157
+    },
+    {
+      "subject": "Zoology",
+      "chapter": "Animal Kingdom",
+      "queries": 36462,
+      "ratings": 2802,
+      "csat_pct": 96.43112062812277,
+      "downvotes": 100
+    },
+    {
+      "subject": "Biology",
+      "chapter": "Life Processes",
+      "queries": 37441,
+      "ratings": 2453,
+      "csat_pct": 95.35262943334692,
+      "downvotes": 114
+    },
+    {
+      "subject": "Chemistry",
+      "chapter": "Chemical Reactions and Equations",
+      "queries": 39689,
+      "ratings": 2446,
+      "csat_pct": 94.19460343417825,
+      "downvotes": 142
+    },
+    {
+      "subject": "Zoology",
+      "chapter": "Human Reproduction",
+      "queries": 27470,
+      "ratings": 2174,
+      "csat_pct": 96.36614535418583,
+      "downvotes": 79
+    },
+    {
+      "subject": "Botany",
+      "chapter": "Cell : The Unit of Life",
+      "queries": 26498,
+      "ratings": 2100,
+      "csat_pct": 96.61904761904762,
+      "downvotes": 71
+    },
+    {
+      "subject": "Physics",
+      "chapter": "Basic Maths",
+      "queries": 26825,
+      "ratings": 1750,
+      "csat_pct": 93.02857142857142,
+      "downvotes": 122
+    },
+    {
+      "subject": "Physics",
+      "chapter": "Mathematical Tools",
+      "queries": 22287,
+      "ratings": 1544,
+      "csat_pct": 96.37305699481865,
+      "downvotes": 56
+    },
+    {
+      "subject": "Botany",
+      "chapter": "Sexual Reproduction in Flowering Plants",
+      "queries": 18602,
+      "ratings": 1417,
+      "csat_pct": 95.62455892731123,
+      "downvotes": 62
+    },
+    {
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "queries": 20323,
+      "ratings": 1380,
+      "csat_pct": 95.57971014492753,
+      "downvotes": 61
+    },
+    {
+      "subject": "Science",
+      "chapter": "Light-Reflection & Refraction",
+      "queries": 23312,
+      "ratings": 1358,
+      "csat_pct": 92.41531664212077,
+      "downvotes": 103
+    },
+    {
+      "subject": "हिंदी",
+      "chapter": "रचना के आधार पर वाक्य रूपांतरण",
+      "queries": 16434,
+      "ratings": 1000,
+      "csat_pct": 94.4,
+      "downvotes": 56
+    }
+  ]
 }

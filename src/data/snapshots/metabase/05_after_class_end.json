@@ -1,4 +1,25 @@
 {
-  "data": [],
-  "note": "Awaiting paste. Run queries/05_after_class_end.sql."
+  "fetchedAt": "2026-04-26T17:35:00.000Z",
+  "source": "metabase-raven",
+  "databaseId": 894,
+  "queryFile": "queries/05_after_class_end.sql",
+  "rowCount": 3,
+  "note": "Fetched through authenticated Raven Metabase /api/dataset.",
+  "data": [
+    {
+      "bucket": "recorded",
+      "queries": 1176408,
+      "image_missing_pct": 0.103110485477827
+    },
+    {
+      "bucket": "live_during_class",
+      "queries": 364976,
+      "image_missing_pct": 3.72654640305116
+    },
+    {
+      "bucket": "live_after_endtime",
+      "queries": 40414,
+      "image_missing_pct": 11.931508883060326
+    }
+  ]
 }

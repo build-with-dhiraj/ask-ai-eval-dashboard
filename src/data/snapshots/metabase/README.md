@@ -3,7 +3,9 @@
 The dashboard reads two kinds of snapshots:
 
 - `langfuse/` — populated automatically by `npm run lf:fetch`
-- `metabase/` — populated **manually** by you. Run each `.sql` against your existing Metabase / Trino, copy the results as JSON, and paste them into the matching `.json` file.
+- `metabase/` — populated either manually or by `npm run mb:fetch`.
+  - Manual: run each `.sql` in Metabase / Raven, download JSON, paste into the matching `.json` file.
+  - Automated: `mb:fetch` posts whitelisted SQL files to Raven Metabase `/api/dataset` and writes the matching `.json`.
 
 If a `.json` file is missing or empty, the dashboard falls back to the mock data and shows a `MOCK` badge on that panel. As soon as you paste real data in, the badge flips to `MB` (Metabase) and the panel goes live.
 
@@ -21,6 +23,31 @@ For each query below:
 6. Refresh the dashboard tab.
 
 The dashboard auto-imports any new JSON you drop in via Vite's HMR.
+
+---
+
+## How to refresh with `mb:fetch`
+
+Use this only with an approved auth value. The browser can call `/api/dataset`
+because it has your authenticated Metabase cookie; this Node script needs the
+same permission server-side.
+
+```bash
+export METABASE_BASE_URL="https://metabase-raven-data.penpencil.co"
+export METABASE_DATABASE_ID=894 # Trino-Prod
+export METABASE_SESSION_COOKIE='metabase.SESSION=...; metabase.TIMEOUT=...'
+
+npm run mb:fetch -- --list
+npm run mb:fetch -- --smoke
+npm run mb:fetch -- --only 02_chapter_csat
+npm run mb:fetch -- --all
+```
+
+Blocked snapshots stay empty until their upstream data exists:
+
+- `06_image_needed_split.json` needs the image-needed classifier.
+- `07_behavioural_signals.json` needs FE events in the warehouse.
+- `08_sme_queue.json` needs the SME workbook summarized manually or ingested.
 
 ---
 

@@ -6,7 +6,7 @@ import { LayerTag } from './LayerTag'
 import { ArrowRight } from 'lucide-react'
 
 const layerRoutes: Record<string, string | null> = {
-  engineering: null, // linked-out (Metabase / Langfuse)
+  engineering: '/engineering',
   behavioural: '/behavioural',
   quality: '/quality',
   'production-eval': '/production-eval',
@@ -29,8 +29,6 @@ function LayerTile({ status }: { status: LayerStatus }) {
   const isLinked = !!route
   const handleClick = () => {
     if (route) navigate(route)
-    else if (status.layer === 'engineering')
-      window.open('https://metabase.pwapp.in/dashboard/ask-ai', '_blank', 'noreferrer')
   }
   return (
     <button

@@ -2,10 +2,10 @@
   "data": [
     {
       "time_dimension": "2026-04-12",
-      "sum_inputTokens": "75708347",
-      "sum_outputTokens": "2803356",
-      "sum_totalTokens": "78511703",
-      "count_count": "13143"
+      "sum_inputTokens": "20348534",
+      "sum_outputTokens": "789085",
+      "sum_totalTokens": "21137619",
+      "count_count": "3547"
     },
     {
       "time_dimension": "2026-04-13",
@@ -100,10 +100,10 @@
     },
     {
       "time_dimension": "2026-04-26",
-      "sum_inputTokens": "267472391",
-      "sum_outputTokens": "9705302",
-      "sum_totalTokens": "277177693",
-      "count_count": "45173"
+      "sum_inputTokens": "358260450",
+      "sum_outputTokens": "12974251",
+      "sum_totalTokens": "371234701",
+      "count_count": "60439"
     }
   ]
 }

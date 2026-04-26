@@ -1,4 +1,22 @@
 {
-  "data": [],
-  "note": "Awaiting paste. Run queries/01_three_bucket_csat.sql in Metabase, paste JSON here. Until then, dashboard shows mock with MOCK badge."
+  "fetchedAt": "2026-04-26T17:35:00.000Z",
+  "source": "metabase-raven",
+  "databaseId": 894,
+  "queryFile": "queries/01_three_bucket_csat.sql",
+  "rowCount": 2,
+  "note": "Fetched through authenticated Raven Metabase /api/dataset. Image-needed classifier is not wired yet, so missing-image rows collapse into image_missing_not_needed.",
+  "data": [
+    {
+      "bucket": "image_missing_not_needed",
+      "queries": 19636,
+      "rated": 1249,
+      "csat_pct": 93.99519615692554
+    },
+    {
+      "bucket": "with_image",
+      "queries": 1562162,
+      "rated": 96342,
+      "csat_pct": 94.09707085175728
+    }
+  ]
 }

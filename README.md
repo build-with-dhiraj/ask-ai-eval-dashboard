@@ -29,6 +29,31 @@ npm run dev
 Re-run `npm run lf:fetch` whenever you want to refresh the Langfuse numbers.
 The dashboard tab will hot-reload with the new data.
 
+### Refresh Metabase / Raven snapshots
+
+The Metabase-backed panels read JSON files from `src/data/snapshots/metabase/`.
+You can still paste JSON manually, but the repo also has a direct Metabase API
+fetcher for the Raven fork:
+
+```bash
+export METABASE_BASE_URL="https://metabase-raven-data.penpencil.co"
+export METABASE_DATABASE_ID=894 # Trino-Prod
+export METABASE_SESSION_COOKIE='metabase.SESSION=...'
+
+npm run mb:fetch
+```
+
+Useful variants:
+
+```bash
+npm run mb:fetch -- --only 02_chapter_csat
+npm run mb:fetch -- --include-blocked
+```
+
+The script calls Metabase's deterministic `POST /api/dataset` endpoint. Raven is
+still useful for validating and improving SQL, but deterministic dashboard
+refreshes should run the checked-in SQL files directly.
+
 ### Wire the Master Judge eval rule (the BLOCKER)
 
 ```bash
@@ -80,6 +105,23 @@ Pulled by `npm run lf:fetch`:
 Run the SQL in `src/data/snapshots/metabase/queries/*.sql`, paste the JSON
 results into the matching `*.json` file. See
 [`src/data/snapshots/metabase/README.md`](src/data/snapshots/metabase/README.md).
+
+You can also refresh the paste-target JSON files through the Raven Metabase fork
+once you have an approved server-side auth value:
+
+```bash
+export METABASE_BASE_URL="https://metabase-raven-data.penpencil.co"
+export METABASE_DATABASE_ID=894 # Trino-Prod
+export METABASE_SESSION_COOKIE='metabase.SESSION=...; metabase.TIMEOUT=...'
+
+npm run mb:fetch -- --smoke
+npm run mb:fetch -- --only 02_chapter_csat
+npm run mb:fetch -- --all
+```
+
+`mb:fetch` posts the whitelisted SQL files to Metabase `/api/dataset` and writes
+only sanitized JSON snapshots into `src/data/snapshots/metabase/*.json`.
+Do not commit auth values.
 
 | Panel | SQL file | Required? |
 |---|---|---|

@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom'
-import { Activity, Sparkles, Footprints, Workflow, FileSearch } from 'lucide-react'
+import { Activity, Sparkles, Footprints, Workflow, FileSearch, Gauge } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 type NavItem = {
@@ -7,7 +7,7 @@ type NavItem = {
   label: string
   icon: typeof Activity
   hint: string
-  layer?: 'quality' | 'behavioural' | 'production-eval'
+  layer?: 'engineering' | 'quality' | 'behavioural' | 'production-eval'
 }
 
 const groups: { id: string; label: string; items: NavItem[] }[] = [
@@ -20,6 +20,7 @@ const groups: { id: string; label: string; items: NavItem[] }[] = [
     id: 'layers',
     label: 'Layers',
     items: [
+      { to: '/engineering', label: 'Engineering', icon: Gauge, hint: 'Is the system healthy?', layer: 'engineering' },
       { to: '/quality', label: 'Quality', icon: Sparkles, hint: 'Was the answer good?', layer: 'quality' },
       { to: '/behavioural', label: 'Behavioural', icon: Footprints, hint: 'What did students do?', layer: 'behavioural' },
       { to: '/production-eval', label: 'Production Eval', icon: Workflow, hint: 'Is the loop closing?', layer: 'production-eval' },
@@ -33,6 +34,7 @@ const groups: { id: string; label: string; items: NavItem[] }[] = [
 ]
 
 const layerColor: Record<NonNullable<NavItem['layer']>, string> = {
+  engineering: 'oklch(0.65 0.22 25)',
   quality: 'oklch(0.72 0.18 145)',
   behavioural: 'oklch(0.78 0.15 78)',
   'production-eval': 'oklch(0.65 0.19 280)',

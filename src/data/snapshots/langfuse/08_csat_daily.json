@@ -2,8 +2,8 @@
   "data": [
     {
       "time_dimension": "2026-04-12",
-      "count_count": "2089",
-      "avg_value": 3.4777405457156534
+      "count_count": "554",
+      "avg_value": 3.4386281588447654
     },
     {
       "time_dimension": "2026-04-13",
@@ -72,8 +72,8 @@
     },
     {
       "time_dimension": "2026-04-26",
-      "count_count": "6446",
-      "avg_value": 3.220601923673596
+      "count_count": "8558",
+      "avg_value": 3.2040196307548494
     }
   ]
 }

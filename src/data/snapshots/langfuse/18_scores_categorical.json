@@ -286,11 +286,6 @@
       "count_count": "2"
     },
     {
-      "name": "academic_issues",
-      "stringValue": "A2, A3, A4, A5",
-      "count_count": "2"
-    },
-    {
       "name": "experience_issues",
       "stringValue": "B3 - Pedagogical Fit, B5 - Conciseness, B6 - Minor Missing Details",
       "count_count": "2"
@@ -316,6 +311,11 @@
       "count_count": "2"
     },
     {
+      "name": "academic_issues",
+      "stringValue": "A2, A3, A4, A5",
+      "count_count": "2"
+    },
+    {
       "name": "explanation_academic",
       "stringValue": "The AI answer correctly identifies the error in the slide's calculation of the sum of roots (α + β). It applies the correct formula for the sum of roots of a quadratic equation, substitutes the correct values, and arrives at the correct final answer of -22, matching the IDEAL ANSWER. All steps are logically sound and independently verified.",
       "count_count": "2"
@@ -331,13 +331,13 @@
       "count_count": "2"
     },
     {
-      "name": "experience_issues",
-      "stringValue": "B1: Intent Binding (Student Doubt Clarity Handling), B5: Conciseness (Unnecessarily brief, lacks engagement), B3: Pedagogical Fit (No educational value provided)",
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, concise, and well-structured. It uses simple language appropriate for the student level, directly addresses the doubt, and presents the three conditions logically. Equations and expressions are formatted clearly, and the tone is natural and friendly. No minor missing details or presentation issues are found.",
       "count_count": "1"
     },
     {
       "name": "explanation_academic",
-      "stringValue": "The AI answer correctly explains how to find the maximum and minimum values (range) of a quadratic function f(x) = ax^2 + bx + c on a closed interval [k1, k2]. It accurately describes the dependence on the vertex's position relative to the interval, matches the slide's cases, and uses the correct formulas (vertex at x = -b/2a, min = -D/4a when vertex is inside, otherwise endpoints). There are no conceptual, calculation, or factual errors.",
+      "stringValue": "The AI answer correctly explains the process of taking the LCM of the denominators, adjusting the numerators, and combining the terms over a common denominator. It matches the steps shown in the IDEAL ANSWER and the slide: the LCM is αβγ, numerators are multiplied appropriately, and the final expression is simplified to (α^3 + β^3 + γ^3 - 3(α + β + γ)) / (αβγ). The AI also notes the use of the condition α + β + γ = 0, which is the next step in the slide. There are no conceptual, calculation, or completeness errors.",
       "count_count": "1"
     },
     {
@@ -501,8 +501,8 @@
       "count_count": "1"
     },
     {
-      "name": "explanation_experience",
-      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the student level. Equations are formatted correctly, and the reasoning is logical and easy to follow. The answer directly addresses the student's doubt, avoids unnecessary verbosity, and includes a relevant follow-up question to reinforce understanding.",
+      "name": "experience_issues",
+      "stringValue": "B5: Conciseness – The explanation, while correct, is somewhat wordy and includes motivational/extra lines beyond what is needed to answer the specific sign question., B4: Tone & Naturalness – Use of informal address and emoji may be slightly distracting in a strict academic context, though not offensive.",
       "count_count": "1"
     },
     {
@@ -586,8 +586,8 @@
       "count_count": "1"
     },
     {
-      "name": "experience_issues",
-      "stringValue": "B5: Conciseness – The explanation, while correct, is somewhat wordy and includes motivational/extra lines beyond what is needed to answer the specific sign question., B4: Tone & Naturalness – Use of informal address and emoji may be slightly distracting in a strict academic context, though not offensive.",
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the student level. Equations are formatted correctly, and the reasoning is logical and easy to follow. The answer directly addresses the student's doubt, avoids unnecessary verbosity, and includes a relevant follow-up question to reinforce understanding.",
       "count_count": "1"
     },
     {
@@ -611,13 +611,13 @@
       "count_count": "1"
     },
     {
-      "name": "explanation_academic",
-      "stringValue": "The AI answer correctly explains why the coefficient 'a' in the quadratic equation ax^2 + bx + c = 0 cannot be zero. It states that if a = 0, the x^2 term vanishes, reducing the equation to a linear one, which is conceptually accurate and matches the standard definition of a quadratic equation. The explanation is consistent with the IDEAL ANSWER and the slide, which also states a ≠ 0.",
+      "name": "experience_issues",
+      "stringValue": "B1: Intent Binding (Student Doubt Clarity Handling), B5: Conciseness (Unnecessarily brief, lacks engagement), B3: Pedagogical Fit (No educational value provided)",
       "count_count": "1"
     },
     {
       "name": "explanation_experience",
-      "stringValue": "The explanation is clear, concise, and well-structured. It uses simple language appropriate for the student level, directly addresses the doubt, and presents the three conditions logically. Equations and expressions are formatted clearly, and the tone is natural and friendly. No minor missing details or presentation issues are found.",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate formatting for equations and steps. The reasoning is at the right level for the question, and the answer is concise without unnecessary elaboration. The tone is natural and supportive, and all relevant details are included.",
       "count_count": "1"
     },
     {
@@ -652,7 +652,7 @@
     },
     {
       "name": "explanation_experience",
-      "stringValue": "The explanation is clear, well-structured, and uses appropriate formatting for equations and steps. The reasoning is at the right level for the question, and the answer is concise without unnecessary elaboration. The tone is natural and supportive, and all relevant details are included.",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the likely student level. Equations and terms are presented clearly, and the answer is concise without unnecessary elaboration. The tone is natural and engaging, and the answer directly addresses the likely student doubt about the existence of roots for quadratic equations.",
       "count_count": "1"
     },
     {
@@ -672,7 +672,7 @@
     },
     {
       "name": "explanation_academic",
-      "stringValue": "The AI answer correctly explains that negative numbers can be classified as even or odd, which is consistent with the mathematical definition of even and odd integers. The explanation is accurate: even numbers are those divisible by 2 (including negatives), and odd numbers are those that leave a remainder of 1 or -1 when divided by 2. The answer also references the slide's note that 0 is an even integer, which is correct. There are no conceptual, calculation, or factual errors.",
+      "stringValue": "The AI answer correctly states that Newton's Formula (Newton's identities) can be applied regardless of whether the roots are real or complex. It explains that the formula is an algebraic identity relating the coefficients and the sums of powers of the roots, and does not depend on the nature (real or complex) of the roots. This matches the IDEAL ANSWER and is consistent with standard mathematical knowledge. No conceptual, calculation, or validation errors are present.",
       "count_count": "1"
     },
     {
@@ -752,7 +752,7 @@
     },
     {
       "name": "explanation_academic",
-      "stringValue": "The AI answer correctly states that Newton's Formula (Newton's identities) can be applied regardless of whether the roots are real or complex. It explains that the formula is an algebraic identity relating the coefficients and the sums of powers of the roots, and does not depend on the nature (real or complex) of the roots. This matches the IDEAL ANSWER and is consistent with standard mathematical knowledge. No conceptual, calculation, or validation errors are present.",
+      "stringValue": "The AI answer correctly explains why D > 0 is used instead of D ≥ 0 for the discriminant of the second equation. It notes that b ∈ R - {0}, so b^2 > 0, and since (b^2 - 4ac) ≥ 0, the sum b^2 + 8(b^2 - 4ac) is always strictly positive, never zero. This matches the logic in the IDEAL ANSWER and is mathematically sound.",
       "count_count": "1"
     },
     {
@@ -761,8 +761,8 @@
       "count_count": "1"
     },
     {
-      "name": "explanation_experience",
-      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the student level. Equations are formatted correctly, and the reasoning is logical and easy to follow. No ambiguity or missing minor details are present.",
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains why zero is excluded from the domain of 1/x, and why open brackets are used at zero. However, it makes a calculation error regarding the range for 1/x when x ∈ [-1, 5]. The correct range should be (-∞, -1] ∪ [0.2, ∞), since 1/5 = 0.2, not [1/5, ∞) as stated. Additionally, the answer omits the explicit calculation of the range endpoints and does not clarify the range for negative values (should be (-∞, -1] for x ∈ [-1, 0)). The explanation is incomplete as it does not show the step-by-step mapping from x to 1/x for the given interval.",
       "count_count": "1"
     },
     {
@@ -776,8 +776,8 @@
       "count_count": "1"
     },
     {
-      "name": "explanation_academic",
-      "stringValue": "The AI answer correctly explains why D > 0 is used instead of D ≥ 0 for the discriminant of the second equation. It notes that b ∈ R - {0}, so b^2 > 0, and since (b^2 - 4ac) ≥ 0, the sum b^2 + 8(b^2 - 4ac) is always strictly positive, never zero. This matches the logic in the IDEAL ANSWER and is mathematically sound.",
+      "name": "experience_issues",
+      "stringValue": "B2: Presentation & Formatting – Uses emojis and a very informal, chatty style that may distract from the core explanation in an academic evaluation context., B3: Pedagogical Fit – While conceptually correct, it could more explicitly tie to the multiple refractions at each medium change (air → cornea/aqueous → lens → vitreous → retina) shown in the slide/transcript, which would better match the specific teaching context., B5: Conciseness – Includes extra stylistic phrases and engagement fluff (e.g., “Wah, Tariq!”, “magic decode karte hain”, emojis) beyond what is needed to answer the doubt academically.",
       "count_count": "1"
     },
     {
@@ -817,12 +817,12 @@
     },
     {
       "name": "experience_issues",
-      "stringValue": "B2: Presentation & Formatting – Uses emojis and a very informal, chatty style that may distract from the core explanation in an academic evaluation context., B3: Pedagogical Fit – While conceptually correct, it could more explicitly tie to the multiple refractions at each medium change (air → cornea/aqueous → lens → vitreous → retina) shown in the slide/transcript, which would better match the specific teaching context., B5: Conciseness – Includes extra stylistic phrases and engagement fluff (e.g., “Wah, Tariq!”, “magic decode karte hain”, emojis) beyond what is needed to answer the doubt academically.",
+      "stringValue": "B1 - Intent Binding: The assistant does not check whether the student has any remaining academic doubt or need for clarification, even though the context is an educational session., B3 - Pedagogical Fit: The response is entirely social/banter and does not attempt to add even minimal educational value or closure to the lesson context., B5 - Conciseness: The message includes extra flattering and generic lines that do not serve any instructional purpose.",
       "count_count": "1"
     },
     {
       "name": "experience_issues",
-      "stringValue": "B1 - Intent Binding: The assistant does not check whether the student has any remaining academic doubt or need for clarification, even though the context is an educational session., B3 - Pedagogical Fit: The response is entirely social/banter and does not attempt to add even minimal educational value or closure to the lesson context., B5 - Conciseness: The message includes extra flattering and generic lines that do not serve any instructional purpose.",
+      "stringValue": "B4: Tone & Naturalness – Uses very informal slang (e.g., 'Bhai') and an emoji, which may be less appropriate for a strictly academic explanation., B5: Conciseness – The core idea could be conveyed more briefly; the answer repeats the same point in multiple ways and adds extra commentary beyond what is needed to resolve the specific doubt.",
       "count_count": "1"
     },
     {
@@ -887,7 +887,7 @@
     },
     {
       "name": "experience_issues",
-      "stringValue": "B4: Tone & Naturalness – Uses very informal slang (e.g., 'Bhai') and an emoji, which may be less appropriate for a strictly academic explanation., B5: Conciseness – The core idea could be conveyed more briefly; the answer repeats the same point in multiple ways and adds extra commentary beyond what is needed to resolve the specific doubt.",
+      "stringValue": "B4: Tone & Naturalness – Uses a casual, personalized tone and an emoji that may be slightly out of place for a strict academic explanation., B5: Conciseness – Includes extra pedagogical framing (e.g., invitation to practice) beyond what is needed to answer the specific doubt about planarity.",
       "count_count": "1"
     },
     {
@@ -896,13 +896,13 @@
       "count_count": "1"
     },
     {
-      "name": "experience_issues",
-      "stringValue": "B4: Tone & Naturalness – Uses a casual, personalized tone and an emoji that may be slightly out of place for a strict academic explanation., B5: Conciseness – Includes extra pedagogical framing (e.g., invitation to practice) beyond what is needed to answer the specific doubt about planarity.",
+      "name": "explanation_academic",
+      "stringValue": "A1 (Conceptual Error): The AI answer incorrectly claims that if two quadratics with rational coefficients have a common root and one has irrational (here, imaginary) roots, then both roots must be common and the equations must be proportional. This is not a general rule; the correct approach is to set up the common root condition and solve for a and b. A4 (Calculation Error): The proportionality a/1 = b/3 = 1/3 is not justified and leads to incorrect values for a and b. The correct method is to let the common root be one of the roots of x^2 + 3x + 3 = 0, substitute it into ax^2 + bx + 1 = 0, and use the fact that a, b are rational. A5 (Incomplete): The answer does not show the correct process for finding a and b, nor does it justify why (3a + b) = 2 is correct. The answer is incomplete and based on a faulty shortcut.",
       "count_count": "1"
     },
     {
       "name": "explanation_academic",
-      "stringValue": "A1 (Conceptual Error): The AI answer incorrectly claims that if two quadratics with rational coefficients have a common root and one has irrational (here, imaginary) roots, then both roots must be common and the equations must be proportional. This is not a general rule; the correct approach is to set up the common root condition and solve for a and b. A4 (Calculation Error): The proportionality a/1 = b/3 = 1/3 is not justified and leads to incorrect values for a and b. The correct method is to let the common root be one of the roots of x^2 + 3x + 3 = 0, substitute it into ax^2 + bx + 1 = 0, and use the fact that a, b are rational. A5 (Incomplete): The answer does not show the correct process for finding a and b, nor does it justify why (3a + b) = 2 is correct. The answer is incomplete and based on a faulty shortcut.",
+      "stringValue": "The AI answer correctly explains why the coefficient 'a' in the quadratic equation ax^2 + bx + c = 0 cannot be zero. It states that if a = 0, the x^2 term vanishes, reducing the equation to a linear one, which is conceptually accurate and matches the standard definition of a quadratic equation. The explanation is consistent with the IDEAL ANSWER and the slide, which also states a ≠ 0.",
       "count_count": "1"
     },
     {
@@ -926,8 +926,8 @@
       "count_count": "1"
     },
     {
-      "name": "explanation_academic",
-      "stringValue": "The AI answer correctly explains why zero is excluded from the domain of 1/x, and why open brackets are used at zero. However, it makes a calculation error regarding the range for 1/x when x ∈ [-1, 5]. The correct range should be (-∞, -1] ∪ [0.2, ∞), since 1/5 = 0.2, not [1/5, ∞) as stated. Additionally, the answer omits the explicit calculation of the range endpoints and does not clarify the range for negative values (should be (-∞, -1] for x ∈ [-1, 0)). The explanation is incomplete as it does not show the step-by-step mapping from x to 1/x for the given interval.",
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the student level. Equations are formatted correctly, and the reasoning is logical and easy to follow. No ambiguity or missing minor details are present.",
       "count_count": "1"
     },
     {
@@ -976,13 +976,13 @@
       "count_count": "1"
     },
     {
-      "name": "explanation_experience",
-      "stringValue": "The answer is clear, well-structured, and uses appropriate language for the student. Equations and concepts are presented in a logical order, and the explanation is concise without unnecessary repetition. The tone is natural and supportive. No minor details are missing, and the explanation fits the pedagogical context.",
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains why the '4' disappears in the discriminant equation. It shows that after setting the discriminant to zero and substituting the values, the equation 4 + 4*(2/(12-k)) = 0 can be divided by 4 on both sides, resulting in 1 + 2/(12-k) = 0. This matches the step shown on the slide and the IDEAL ANSWER. The explanation is mathematically sound and addresses the student's specific doubt about the disappearance of '4'.",
       "count_count": "1"
     },
     {
       "name": "explanation_experience",
-      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the student level. Equations are formatted correctly, and the reasoning is logical. The answer is concise and directly addresses the doubt about the vertex formula, without unnecessary elaboration. The tone is natural and friendly, and there are no missing minor details.",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the likely student level. Equations and cases are presented in a readable manner. The answer is concise and directly addresses the doubt, with no unnecessary verbosity or missing minor details. The tone is natural and supportive.",
       "count_count": "1"
     },
     {
@@ -992,12 +992,12 @@
     },
     {
       "name": "explanation_experience",
-      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the likely student level. Equations and cases are presented in a readable manner. The answer is concise and directly addresses the doubt, with no unnecessary verbosity or missing minor details. The tone is natural and supportive.",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the student level. Equations are formatted correctly, and the reasoning is logical. The answer is concise and directly addresses the doubt about the vertex formula, without unnecessary elaboration. The tone is natural and friendly, and there are no missing minor details.",
       "count_count": "1"
     },
     {
-      "name": "explanation_experience",
-      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the likely student level. Equations and terms are presented clearly, and the answer is concise without unnecessary elaboration. The tone is natural and engaging, and the answer directly addresses the likely student doubt about the existence of roots for quadratic equations.",
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains that negative numbers can be classified as even or odd, which is consistent with the mathematical definition of even and odd integers. The explanation is accurate: even numbers are those divisible by 2 (including negatives), and odd numbers are those that leave a remainder of 1 or -1 when divided by 2. The answer also references the slide's note that 0 is an even integer, which is correct. There are no conceptual, calculation, or factual errors.",
       "count_count": "1"
     }
   ]

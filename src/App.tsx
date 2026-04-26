@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import { Layout } from '@/components/Layout'
 import { Pulse } from '@/pages/Pulse'
+import { Engineering } from '@/pages/Engineering'
 import { Quality } from '@/pages/Quality'
 import { Behavioural } from '@/pages/Behavioural'
 import { ProductionEval } from '@/pages/ProductionEval'
@@ -12,6 +13,7 @@ export default function App() {
       <Layout>
         <Routes>
           <Route path="/" element={<Pulse />} />
+          <Route path="/engineering" element={<Engineering />} />
           <Route path="/quality" element={<Quality />} />
           <Route path="/behavioural" element={<Behavioural />} />
           <Route path="/production-eval" element={<ProductionEval />} />
