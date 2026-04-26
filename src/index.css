@@ -4,6 +4,9 @@
   /* Brand */
   --color-pw-indigo: oklch(0.55 0.19 280);
   --color-pw-indigo-soft: oklch(0.40 0.13 280);
+  --logo-gradient-from: #3d3b8b;
+  --logo-gradient-mid: #615cdc;
+  --logo-gradient-to: #0000fe;
   --color-accent-electric: #0000fe;
   --color-accent-electric-muted: rgb(0 0 254 / 0.38);
   --color-accent-electric-soft: rgb(0 0 254 / 0.12);

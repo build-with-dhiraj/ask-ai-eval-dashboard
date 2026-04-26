@@ -63,7 +63,10 @@ export function Sidebar() {
       <div className="flex items-center gap-3 px-5 py-5">
         <div
           className="flex h-9 w-9 items-center justify-center rounded-md text-white"
-          style={{ background: 'linear-gradient(135deg, var(--color-pw-indigo), var(--color-pw-indigo-soft))' }}
+          style={{
+            background:
+              'linear-gradient(135deg, var(--logo-gradient-from) 0%, var(--logo-gradient-mid) 48%, var(--logo-gradient-to) 100%)',
+          }}
         >
           <span className="text-sm font-bold">PW</span>
         </div>
