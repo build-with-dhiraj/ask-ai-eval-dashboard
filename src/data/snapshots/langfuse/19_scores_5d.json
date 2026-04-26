@@ -1,0 +1,46 @@
+{
+  "data": [
+    {
+      "name": "D1",
+      "count_count": "1095",
+      "avg_value": 0.5744292237442923,
+      "min_value": 0,
+      "max_value": 1
+    },
+    {
+      "name": "D2",
+      "count_count": "1095",
+      "avg_value": 1.7552511415525114,
+      "min_value": 0,
+      "max_value": 3
+    },
+    {
+      "name": "D3",
+      "count_count": "1095",
+      "avg_value": 1.9461187214611873,
+      "min_value": 0,
+      "max_value": 3
+    },
+    {
+      "name": "D4",
+      "count_count": "1095",
+      "avg_value": 2.4575342465753423,
+      "min_value": 0,
+      "max_value": 3
+    },
+    {
+      "name": "D5",
+      "count_count": "1095",
+      "avg_value": 2.5141552511415526,
+      "min_value": 0,
+      "max_value": 3
+    },
+    {
+      "name": "overall_score",
+      "count_count": "1095",
+      "avg_value": 2.87207305936073,
+      "min_value": 0,
+      "max_value": 5
+    }
+  ]
+}

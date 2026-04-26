@@ -1,0 +1,184 @@
+{
+  "data": [
+    {
+      "name": "csat",
+      "count_count": "263628",
+      "avg_value": 3.3021568270441684
+    },
+    {
+      "name": "final_score",
+      "count_count": "6380",
+      "avg_value": 0.7636363636363637
+    },
+    {
+      "name": "factual_correctness",
+      "count_count": "5145",
+      "avg_value": 0.8487852283770652
+    },
+    {
+      "name": "semantic_alignment",
+      "count_count": "5145",
+      "avg_value": 2.520505344995141
+    },
+    {
+      "name": "conciseness",
+      "count_count": "5145",
+      "avg_value": 0.7319727891156462
+    },
+    {
+      "name": "completeness",
+      "count_count": "5145",
+      "avg_value": 2.5514091350826043
+    },
+    {
+      "name": "user_feedback",
+      "count_count": "2123",
+      "avg_value": 0.927461139896373
+    },
+    {
+      "name": "judge_user_agreement",
+      "count_count": "2121",
+      "avg_value": 0.7185289957567186
+    },
+    {
+      "name": "experience_quality",
+      "count_count": "1601",
+      "avg_value": 0.5128044971892567
+    },
+    {
+      "name": "academic_correctness",
+      "count_count": "1601",
+      "avg_value": 0.6801998750780762
+    },
+    {
+      "name": "D5",
+      "count_count": "1095",
+      "avg_value": 2.5141552511415526
+    },
+    {
+      "name": "D2",
+      "count_count": "1095",
+      "avg_value": 1.7552511415525114
+    },
+    {
+      "name": "D4",
+      "count_count": "1095",
+      "avg_value": 2.4575342465753423
+    },
+    {
+      "name": "D3",
+      "count_count": "1095",
+      "avg_value": 1.9461187214611873
+    },
+    {
+      "name": "overall_score",
+      "count_count": "1095",
+      "avg_value": 2.872073059360731
+    },
+    {
+      "name": "D1",
+      "count_count": "1095",
+      "avg_value": 0.5744292237442923
+    },
+    {
+      "name": "judge_band_agreement_v1",
+      "count_count": "991",
+      "avg_value": 0.29364278506559033
+    },
+    {
+      "name": "band_match_sme",
+      "count_count": "874",
+      "avg_value": 0.41647597254004576
+    },
+    {
+      "name": "sme_band",
+      "count_count": "764",
+      "avg_value": 0.8115183246073299
+    },
+    {
+      "name": "sme_pass",
+      "count_count": "576",
+      "avg_value": 0.921875
+    },
+    {
+      "name": "academic_issues",
+      "count_count": "168",
+      "avg_value": 0.23809523809523808
+    },
+    {
+      "name": "experience_issues",
+      "count_count": "168",
+      "avg_value": 0.30357142857142855
+    },
+    {
+      "name": "final_score_pass",
+      "count_count": "168",
+      "avg_value": 0.8690476190476191
+    },
+    {
+      "name": "judge_tag_overlap_v1",
+      "count_count": "146",
+      "avg_value": 0.12349315068493151
+    },
+    {
+      "name": "extract_D1_academic_accuracy_gate",
+      "count_count": "142",
+      "avg_value": 0.8028169014084507
+    },
+    {
+      "name": "extract_D3_intent_binding_completeness",
+      "count_count": "142",
+      "avg_value": 2.591549295774648
+    },
+    {
+      "name": "extract_D2_pedagogical_fit",
+      "count_count": "142",
+      "avg_value": 2.528169014084507
+    },
+    {
+      "name": "SME tags missed by Judge",
+      "count_count": "142",
+      "avg_value": 1.0211267605633803
+    },
+    {
+      "name": "extract_D4_presentation_formatting",
+      "count_count": "142",
+      "avg_value": 2.676056338028169
+    },
+    {
+      "name": "Judge extra tags vs SME",
+      "count_count": "142",
+      "avg_value": 0.38028169014084506
+    },
+    {
+      "name": "extract_D5_tone_experience",
+      "count_count": "141",
+      "avg_value": 2.872340425531915
+    },
+    {
+      "name": "extract_overall_score_5d",
+      "count_count": "140",
+      "avg_value": 4.051857142857144
+    },
+    {
+      "name": "Hallucination",
+      "count_count": "122",
+      "avg_value": 0.01639344262295082
+    },
+    {
+      "name": "Answer Critic",
+      "count_count": "70",
+      "avg_value": 0.5714285714285714
+    },
+    {
+      "name": "judge_error",
+      "count_count": "1",
+      "avg_value": 0
+    },
+    {
+      "name": "parse_error",
+      "count_count": "1",
+      "avg_value": 1
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "data": [
+    {
+      "time_dimension": "2026-04-12",
+      "count_count": "2089",
+      "avg_value": 3.4777405457156534
+    },
+    {
+      "time_dimension": "2026-04-13",
+      "count_count": "9176",
+      "avg_value": 3.300675675675676
+    },
+    {
+      "time_dimension": "2026-04-14",
+      "count_count": "14276",
+      "avg_value": 3.380919024936957
+    },
+    {
+      "time_dimension": "2026-04-15",
+      "count_count": "12333",
+      "avg_value": 3.3675504743371443
+    },
+    {
+      "time_dimension": "2026-04-16",
+      "count_count": "15132",
+      "avg_value": 3.312318265926513
+    },
+    {
+      "time_dimension": "2026-04-17",
+      "count_count": "13705",
+      "avg_value": 3.264866836920832
+    },
+    {
+      "time_dimension": "2026-04-18",
+      "count_count": "10460",
+      "avg_value": 3.305831739961759
+    },
+    {
+      "time_dimension": "2026-04-19",
+      "count_count": "9749",
+      "avg_value": 3.359318904503026
+    },
+    {
+      "time_dimension": "2026-04-20",
+      "count_count": "11763",
+      "avg_value": 3.2032644733486357
+    },
+    {
+      "time_dimension": "2026-04-21",
+      "count_count": "13140",
+      "avg_value": 3.2312785388127856
+    },
+    {
+      "time_dimension": "2026-04-22",
+      "count_count": "15097",
+      "avg_value": 3.219447572365371
+    },
+    {
+      "time_dimension": "2026-04-23",
+      "count_count": "18425",
+      "avg_value": 3.368629579375848
+    },
+    {
+      "time_dimension": "2026-04-24",
+      "count_count": "16071",
+      "avg_value": 3.3045859000684463
+    },
+    {
+      "time_dimension": "2026-04-25",
+      "count_count": "12758",
+      "avg_value": 3.199404295344098
+    },
+    {
+      "time_dimension": "2026-04-26",
+      "count_count": "6446",
+      "avg_value": 3.220601923673596
+    }
+  ]
+}

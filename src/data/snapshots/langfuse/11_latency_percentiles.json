@@ -1,0 +1,324 @@
+{
+  "data": [
+    {
+      "name": "ai_tutor_stream_v4",
+      "p50_latency": 12783,
+      "p90_latency": 18100,
+      "p95_latency": 19866,
+      "p99_latency": 22880,
+      "count_count": "301"
+    },
+    {
+      "name": "stream_tutor_response",
+      "p50_latency": 11487,
+      "p90_latency": 17583.3,
+      "p95_latency": 18969.149999999994,
+      "p99_latency": 24365.62000000003,
+      "count_count": "692"
+    },
+    {
+      "name": "ai_tutor_stream",
+      "p50_latency": 9661,
+      "p90_latency": 16105,
+      "p95_latency": 18248,
+      "p99_latency": 27868.500000000007,
+      "count_count": "391"
+    },
+    {
+      "name": "run_academic_tool",
+      "p50_latency": 7753,
+      "p90_latency": 12510.9,
+      "p95_latency": 14584.9,
+      "p99_latency": 20564.180000000015,
+      "count_count": "408167"
+    },
+    {
+      "name": "RunnableSequence",
+      "p50_latency": 6660.5,
+      "p90_latency": 11714.8,
+      "p95_latency": 13626.9,
+      "p99_latency": 19102.870000000006,
+      "count_count": "484738"
+    },
+    {
+      "name": "AsyncGenerateContentStream",
+      "p50_latency": 5462.5,
+      "p90_latency": 8077.800000000001,
+      "p95_latency": 9111.45,
+      "p99_latency": 13604.170000000002,
+      "count_count": "119633"
+    },
+    {
+      "name": "run_non_academic_tool",
+      "p50_latency": 3171,
+      "p90_latency": 5800.200000000004,
+      "p95_latency": 6900.149999999999,
+      "p99_latency": 9769.010000000013,
+      "count_count": "145098"
+    },
+    {
+      "name": "AzureChatOpenAI",
+      "p50_latency": 3027,
+      "p90_latency": 9613.900000000001,
+      "p95_latency": 11446.699999999999,
+      "p99_latency": 15901.810000000001,
+      "count_count": "1090776"
+    },
+    {
+      "name": "AsyncCaches.create",
+      "p50_latency": 2963,
+      "p90_latency": 4195.400000000001,
+      "p95_latency": 8056.349999999988,
+      "p99_latency": 15117.129999999968,
+      "count_count": "1814"
+    },
+    {
+      "name": "tts_stream",
+      "p50_latency": 2538,
+      "p90_latency": 4259.8,
+      "p95_latency": 4862.5999999999985,
+      "p99_latency": 7170.960000000004,
+      "count_count": "1933"
+    },
+    {
+      "name": "classify_doubt",
+      "p50_latency": 2493,
+      "p90_latency": 3194,
+      "p95_latency": 3485.45,
+      "p99_latency": 4395.360000000001,
+      "count_count": "611541"
+    },
+    {
+      "name": "tts_generate",
+      "p50_latency": 1877,
+      "p90_latency": 3589.8,
+      "p95_latency": 4514.599999999999,
+      "p99_latency": 13950.24,
+      "count_count": "245"
+    },
+    {
+      "name": "add_message",
+      "p50_latency": 1411,
+      "p90_latency": 2610.5999999999995,
+      "p95_latency": 3270.7999999999993,
+      "p99_latency": 7159.139999999999,
+      "count_count": "687"
+    },
+    {
+      "name": "get_product_rag_context",
+      "p50_latency": 895.5,
+      "p90_latency": 1064,
+      "p95_latency": 1178,
+      "p99_latency": 2014.170000000002,
+      "count_count": "36005"
+    },
+    {
+      "name": "run_out_of_scope_tool",
+      "p50_latency": 531,
+      "p90_latency": 613.8,
+      "p95_latency": 647.5999999999999,
+      "p99_latency": 737.6800000000001,
+      "count_count": "37"
+    },
+    {
+      "name": "crop_and_upload_image",
+      "p50_latency": 223,
+      "p90_latency": 460,
+      "p95_latency": 538,
+      "p99_latency": 706.0900000000001,
+      "count_count": "612203"
+    },
+    {
+      "name": "video_co_pilot",
+      "p50_latency": 40,
+      "p90_latency": 10391.7,
+      "p95_latency": 12382.399999999998,
+      "p99_latency": 16804.160000000003,
+      "count_count": "2235091"
+    },
+    {
+      "name": "save_ai_response",
+      "p50_latency": 23,
+      "p90_latency": 35,
+      "p95_latency": 71,
+      "p99_latency": 140,
+      "count_count": "1114529"
+    },
+    {
+      "name": "get_chapter_details_from_ids",
+      "p50_latency": 22,
+      "p90_latency": 29,
+      "p95_latency": 33.199999999999996,
+      "p99_latency": 71.25999999999992,
+      "count_count": "27"
+    },
+    {
+      "name": "fetch_transcript",
+      "p50_latency": 21,
+      "p90_latency": 30,
+      "p95_latency": 34,
+      "p99_latency": 80,
+      "count_count": "430851"
+    },
+    {
+      "name": "fetch_ott_transcript",
+      "p50_latency": 20,
+      "p90_latency": 37,
+      "p95_latency": 43,
+      "p99_latency": 68.09000000000015,
+      "count_count": "543360"
+    },
+    {
+      "name": "generate_co_pilot_response",
+      "p50_latency": 3,
+      "p90_latency": 5,
+      "p95_latency": 13,
+      "p99_latency": 18,
+      "count_count": "1128638"
+    },
+    {
+      "name": "ai_tutor",
+      "p50_latency": 2,
+      "p90_latency": 2,
+      "p95_latency": 4,
+      "p99_latency": 15.93999999999994,
+      "count_count": "807"
+    },
+    {
+      "name": "get_recent_history",
+      "p50_latency": 2,
+      "p90_latency": 5,
+      "p95_latency": 56.25,
+      "p99_latency": 787.8500000000001,
+      "count_count": "806"
+    },
+    {
+      "name": "get_chat_prompt_template",
+      "p50_latency": 1,
+      "p90_latency": 1,
+      "p95_latency": 859,
+      "p99_latency": 997.4500000000007,
+      "count_count": "606027"
+    },
+    {
+      "name": "ChatPromptTemplate",
+      "p50_latency": 1,
+      "p90_latency": 1,
+      "p95_latency": 1,
+      "p99_latency": 2,
+      "count_count": "484830"
+    },
+    {
+      "name": "check_doubt_enabled",
+      "p50_latency": 1,
+      "p90_latency": 29,
+      "p95_latency": 30,
+      "p99_latency": 61.599999999999945,
+      "count_count": "61"
+    },
+    {
+      "name": "_retry_chain_stream",
+      "p50_latency": 0,
+      "p90_latency": 0,
+      "p95_latency": 1,
+      "p99_latency": 1,
+      "count_count": "605812"
+    },
+    {
+      "name": "stream_audio_enabled_flow",
+      "p50_latency": 0,
+      "p90_latency": 0,
+      "p95_latency": 1,
+      "p99_latency": 1,
+      "count_count": "327481"
+    },
+    {
+      "name": "gather_prompt_metadata",
+      "p50_latency": 0,
+      "p90_latency": 0,
+      "p95_latency": 1,
+      "p99_latency": 1,
+      "count_count": "606027"
+    },
+    {
+      "name": "astream",
+      "p50_latency": 0,
+      "p90_latency": 0,
+      "p95_latency": 1,
+      "p99_latency": 1,
+      "count_count": "122573"
+    },
+    {
+      "name": "video_co_pilot_stream",
+      "p50_latency": 0,
+      "p90_latency": 0,
+      "p95_latency": 1,
+      "p99_latency": 1,
+      "count_count": "1128623"
+    },
+    {
+      "name": "stream_co_pilot_llm_response",
+      "p50_latency": 0,
+      "p90_latency": 0,
+      "p95_latency": 1,
+      "p99_latency": 1,
+      "count_count": "36005"
+    },
+    {
+      "name": "askai_agent.stream",
+      "p50_latency": 0,
+      "p90_latency": 0,
+      "p95_latency": 0.34999999999999964,
+      "p99_latency": 0.8699999999999992,
+      "count_count": "14"
+    },
+    {
+      "name": "stream_product_json_flow",
+      "p50_latency": 0,
+      "p90_latency": 1,
+      "p95_latency": 1,
+      "p99_latency": 1,
+      "count_count": "22697"
+    },
+    {
+      "name": "stream_out_of_scope_response",
+      "p50_latency": 0,
+      "p90_latency": 1,
+      "p95_latency": 1,
+      "p99_latency": 1,
+      "count_count": "37"
+    },
+    {
+      "name": "stream_onboarding_response",
+      "p50_latency": 0,
+      "p90_latency": 0,
+      "p95_latency": 1,
+      "p99_latency": 1,
+      "count_count": "1032814"
+    },
+    {
+      "name": "stream_text_only_flow",
+      "p50_latency": 0,
+      "p90_latency": 0,
+      "p95_latency": 1,
+      "p99_latency": 1,
+      "count_count": "255645"
+    },
+    {
+      "name": "video_co_pilot_endpoint",
+      "p50_latency": null,
+      "p90_latency": null,
+      "p95_latency": null,
+      "p99_latency": null,
+      "count_count": "1133702"
+    },
+    {
+      "name": "ai_tutor_endpoint",
+      "p50_latency": null,
+      "p90_latency": null,
+      "p95_latency": null,
+      "p99_latency": null,
+      "count_count": "807"
+    }
+  ]
+}

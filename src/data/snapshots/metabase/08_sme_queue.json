@@ -1,0 +1,4 @@
+{
+  "data": [],
+  "note": "Awaiting paste. Pull the latest SME audit XLSX, summarise per chapter, paste here. Or run queries/08_sme_queue.sql if you've ingested the workbook into Trino."
+}

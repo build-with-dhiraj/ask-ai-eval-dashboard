@@ -1,0 +1,4 @@
+{
+  "data": [],
+  "note": "Blocked on L1.13 image-needed classifier. Skip until Deepesh wires the classifier output into trace metadata."
+}

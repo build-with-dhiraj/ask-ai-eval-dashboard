@@ -1,0 +1,220 @@
+{
+  "data": [
+    {
+      "id": "a616215f-33ab-47ba-a065-026fe1ef6fb9",
+      "name": "gemini-3-flash-preview_judged_by_gpt-4.1",
+      "description": "4-dim rubric eval | answers: gemini-3-flash-preview | judge: gpt-4.1",
+      "metadata": {},
+      "datasetId": "cmn5p55z8014uad08fyp6u2y4",
+      "createdAt": "2026-03-25T11:20:36.248Z",
+      "updatedAt": "2026-03-25T11:20:36.248Z",
+      "datasetName": "JEE_Physics_5Chapters_4D_Eval",
+      "datasetDescription": "JEE Physics 5 chapters 4D eval — SME-answered doubts with GPT-5.2 category + Gemini Flash AI answer"
+    },
+    {
+      "id": "ad230509-7d22-449d-98d9-07ef5be52bfe",
+      "name": "prod-feedback_17Mar2026_judged_by_gpt-5.1",
+      "description": "Judge-only eval on prod feedback | Judge: gpt-5.1 | prompt: chakra_master_judge_test_5D | upvotes=481 downvotes=19",
+      "metadata": {},
+      "datasetId": "cmmw8gpij09gcad07fnfav6ml",
+      "createdAt": "2026-03-24T09:56:30.806Z",
+      "updatedAt": "2026-03-24T09:56:30.806Z",
+      "datasetName": "Video_CoPilot_Prod_Feedback_17Mar2026_500",
+      "datasetDescription": "Video Co-Pilot prod feedback (upvotes + downvotes) — 500 items, 17 Mar 2026. Models: gpt-4.1 + gemini-3-flash-preview."
+    },
+    {
+      "id": "f5db7507-6999-4a5b-807a-e0ff06756345",
+      "name": "prod-feedback_17Mar2026_judged_by_gpt-4.1-v2",
+      "description": "Judge-only eval on prod feedback | Judge: gpt-4.1 | prompt: chakra_master_judge_test_5D | upvotes=481 downvotes=19",
+      "metadata": {},
+      "datasetId": "cmmw8gpij09gcad07fnfav6ml",
+      "createdAt": "2026-03-19T10:23:48.934Z",
+      "updatedAt": "2026-03-19T10:23:48.934Z",
+      "datasetName": "Video_CoPilot_Prod_Feedback_17Mar2026_500",
+      "datasetDescription": "Video Co-Pilot prod feedback (upvotes + downvotes) — 500 items, 17 Mar 2026. Models: gpt-4.1 + gemini-3-flash-preview."
+    },
+    {
+      "id": "33179598-fce3-4da1-9e3d-218fa2ec8d3f",
+      "name": "gemini-12mar-judged-by-gpt-4.1-chakra-v2",
+      "description": "Judge-only eval on prod feedback | Judge: gpt-4.1 | prompt: chakra_master_judge_test_5D | upvotes=74 downvotes=18",
+      "metadata": {},
+      "datasetId": "cmmnmgsfv00jrad07gjukfh2q",
+      "createdAt": "2026-03-19T10:45:24.751Z",
+      "updatedAt": "2026-03-19T10:45:24.751Z",
+      "datasetName": "Gemini_Prod_Feedback_Till_12Mar2026",
+      "datasetDescription": "Gemini prod feedback (upvotes + downvotes) — 92 items with transcripts"
+    },
+    {
+      "id": "24e093ec-6851-4daf-b0cb-e20e2528ef7b",
+      "name": "gemini-12mar-judged-by-gpt-4.1-chakra",
+      "description": "Judge-only eval on prod feedback | Judge: gpt-4.1 | prompt: chakra_master_judge_test_5D | upvotes=74 downvotes=18",
+      "metadata": {},
+      "datasetId": "cmmnmgsfv00jrad07gjukfh2q",
+      "createdAt": "2026-03-19T10:22:49.963Z",
+      "updatedAt": "2026-03-19T10:22:49.963Z",
+      "datasetName": "Gemini_Prod_Feedback_Till_12Mar2026",
+      "datasetDescription": "Gemini prod feedback (upvotes + downvotes) — 92 items with transcripts"
+    },
+    {
+      "id": "754842a9-9f84-46c0-a187-ef2143b4f913",
+      "name": "gemini-3-flash-preview_judged_by_chakra_5D_v2",
+      "description": "chakra_master_judge_test_5D on ai_answer_with_image_eval_and_categorization_gemini_3_flash_preview_None",
+      "metadata": {},
+      "datasetId": "cmmkuhzmr0006ad0782letp2f",
+      "createdAt": "2026-03-11T05:37:44.946Z",
+      "updatedAt": "2026-03-11T05:37:44.946Z",
+      "datasetName": "QE_Quadratic_Equations_With_AI_Answer",
+      "datasetDescription": "Quadratic Equations downvote eval — 84 items"
+    },
+    {
+      "id": "ace42c4c-0dc7-4395-9b77-b034cb9958ce",
+      "name": "gemini-3-flash-preview_judged_by_chakra_5D",
+      "description": "chakra_master_judge_test_5D on ai_answer_with_image_eval_and_categorization_gemini_3_flash_preview_None",
+      "metadata": {},
+      "datasetId": "cmmkuhzmr0006ad0782letp2f",
+      "createdAt": "2026-03-11T05:17:05.049Z",
+      "updatedAt": "2026-03-11T05:17:05.049Z",
+      "datasetName": "QE_Quadratic_Equations_With_AI_Answer",
+      "datasetDescription": "Quadratic Equations downvote eval — 84 items"
+    },
+    {
+      "id": "132e0e8a-75f3-485e-8c55-1f725924b26b",
+      "name": "gemini-3-flash-preview_judged_by_gpt-4.1-v2",
+      "description": "Generate: gemini-3-flash-preview | Judge: gpt-4.1 | audio=False sme_alloc=True structured_output=True",
+      "metadata": {},
+      "datasetId": "cmmjh5t3z0bpfad07pdn695m0",
+      "createdAt": "2026-03-10T09:48:33.224Z",
+      "updatedAt": "2026-03-10T09:48:33.224Z",
+      "datasetName": "QE_Quadratic_Equations_Sheet1",
+      "datasetDescription": "Quadratic Equations downvote eval — 84 items"
+    },
+    {
+      "id": "c401cb9b-b700-4b53-84d1-68797b049133",
+      "name": "gemini-3-flash-preview_judged_by_gpt-4.1",
+      "description": "Generate: gemini-3-flash-preview | Judge: gpt-4.1 | audio=False sme_alloc=True structured_output=True",
+      "metadata": {},
+      "datasetId": "cmmjh5t3z0bpfad07pdn695m0",
+      "createdAt": "2026-03-10T09:11:49.727Z",
+      "updatedAt": "2026-03-10T09:11:49.727Z",
+      "datasetName": "QE_Quadratic_Equations_Sheet1",
+      "datasetDescription": "Quadratic Equations downvote eval — 84 items"
+    },
+    {
+      "id": "21b0b3a6-c44b-492d-9740-ae523077f2b0",
+      "name": "gpt-5.2_judged_by_gpt-4.1",
+      "description": "4-dim rubric eval — answers from gpt-5.2_judged_by_gpt-4.1, judge: gpt-4.1",
+      "metadata": {},
+      "datasetId": "cmme9wpqn01u3ad07fin2fkke",
+      "createdAt": "2026-03-09T09:39:28.550Z",
+      "updatedAt": "2026-03-09T09:39:28.550Z",
+      "datasetName": "GD_12th_Organic Chemistry_Alcohols, Phenols and Ethers",
+      "datasetDescription": null
+    },
+    {
+      "id": "979fe719-08f4-4151-895c-7e31f312a0d5",
+      "name": "gpt-4.1_judged_by_gpt-4.1",
+      "description": "4-dim rubric eval — answers from gpt-4.1_judged_by_gpt-4.1, judge: gpt-4.1",
+      "metadata": {},
+      "datasetId": "cmme9wpqn01u3ad07fin2fkke",
+      "createdAt": "2026-03-09T09:39:28.473Z",
+      "updatedAt": "2026-03-09T09:39:28.473Z",
+      "datasetName": "GD_12th_Organic Chemistry_Alcohols, Phenols and Ethers",
+      "datasetDescription": null
+    },
+    {
+      "id": "3b1cf792-bdbe-4fff-9f64-5ace067fd8a4",
+      "name": "gpt-5.1_judged_by_gpt-4.1",
+      "description": "4-dim rubric eval — answers from gpt-5.1_judged_by_gpt-4.1, judge: gpt-4.1",
+      "metadata": {},
+      "datasetId": "cmme9wpqn01u3ad07fin2fkke",
+      "createdAt": "2026-03-09T09:39:28.457Z",
+      "updatedAt": "2026-03-09T09:39:28.457Z",
+      "datasetName": "GD_12th_Organic Chemistry_Alcohols, Phenols and Ethers",
+      "datasetDescription": null
+    },
+    {
+      "id": "8136ca00-7b33-441b-b8ce-119611a52783",
+      "name": "gemini-3-flash-preview_judged_by_gpt-4.1",
+      "description": "4-dim rubric eval — answers from gemini-3-flash-preview_judged_by_gpt-4.1, judge: gpt-4.1",
+      "metadata": {},
+      "datasetId": "cmme9wpqn01u3ad07fin2fkke",
+      "createdAt": "2026-03-09T09:39:27.778Z",
+      "updatedAt": "2026-03-09T09:39:27.778Z",
+      "datasetName": "GD_12th_Organic Chemistry_Alcohols, Phenols and Ethers",
+      "datasetDescription": null
+    },
+    {
+      "id": "7a31bef9-de54-48eb-bd20-6a46142c5122",
+      "name": "chakra-eval-w08-v9-image",
+      "description": "5D rubric evaluation with image context (openai native)",
+      "metadata": {},
+      "datasetId": "cmm1ci09404nnad077rp8qiml",
+      "createdAt": "2026-03-05T12:03:26.110Z",
+      "updatedAt": "2026-03-05T12:03:26.110Z",
+      "datasetName": "W08_downvotes_academic_normalized",
+      "datasetDescription": null
+    },
+    {
+      "id": "92a1a735-d973-4210-9865-b55dd4497fbf",
+      "name": "chakra-eval-w08-v4-image",
+      "description": "5D rubric evaluation with image context (openai native)",
+      "metadata": {},
+      "datasetId": "cmm1ci09404nnad077rp8qiml",
+      "createdAt": "2026-02-26T13:44:15.675Z",
+      "updatedAt": "2026-02-26T13:44:15.675Z",
+      "datasetName": "W08_downvotes_academic_normalized",
+      "datasetDescription": null
+    },
+    {
+      "id": "23e607ed-06ed-44f6-838c-348faf890385",
+      "name": "chakra-eval-w08-v3-image",
+      "description": "5D rubric evaluation with image context + Langfuse OAI tracing",
+      "metadata": {},
+      "datasetId": "cmm1ci09404nnad077rp8qiml",
+      "createdAt": "2026-02-26T13:14:55.836Z",
+      "updatedAt": "2026-02-26T13:14:55.836Z",
+      "datasetName": "W08_downvotes_academic_normalized",
+      "datasetDescription": null
+    },
+    {
+      "id": "0b2fca60-ceb0-4b71-804c-94dc092f1e9f",
+      "name": "chakra-eval-w08-v2-image",
+      "description": "5D rubric evaluation with image context (slide screenshot)",
+      "metadata": {},
+      "datasetId": "cmm1ci09404nnad077rp8qiml",
+      "createdAt": "2026-02-26T06:11:08.679Z",
+      "updatedAt": "2026-02-26T06:11:08.679Z",
+      "datasetName": "W08_downvotes_academic_normalized",
+      "datasetDescription": null
+    },
+    {
+      "id": "fa3ef3ed-d5f5-47e4-aed7-63d06eb91ead",
+      "name": "chakra-eval-w08-v1",
+      "description": "5D rubric evaluation of downvoted academic answers",
+      "metadata": {},
+      "datasetId": "cmm1ci09404nnad077rp8qiml",
+      "createdAt": "2026-02-26T05:46:11.524Z",
+      "updatedAt": "2026-02-26T05:46:11.524Z",
+      "datasetName": "W08_downvotes_academic_normalized",
+      "datasetDescription": null
+    },
+    {
+      "id": "cmm1d11yi0013ad077i72ep9x",
+      "name": "Prompt chakra_master_judge_test_5D-v1 on dataset W08_downvotes_academic_normalized - 2026-02-25T01:25:35.851Z",
+      "description": "Experiment run of prompt chakra_master_judge_test_5D-v1 on dataset W08_downvotes_academic_normalized",
+      "metadata": {
+        "model": "gpt-4.1",
+        "provider": "azure-australia",
+        "prompt_id": "ccef341e-c787-48a8-84d6-60b4f0e0acf1",
+        "model_params": {},
+        "experiment_name": "Prompt chakra_master_judge_test_5D-v1 on dataset W08_downvotes_academic_normalized",
+        "experiment_run_name": "Prompt chakra_master_judge_test_5D-v1 on dataset W08_downvotes_academic_normalized - 2026-02-25T01:25:35.851Z"
+      },
+      "datasetId": "cmm1ci09404nnad077rp8qiml",
+      "createdAt": "2026-02-25T01:32:51.883Z",
+      "updatedAt": "2026-02-25T01:32:51.883Z",
+      "datasetName": "W08_downvotes_academic_normalized",
+      "datasetDescription": null
+    }
+  ]
+}

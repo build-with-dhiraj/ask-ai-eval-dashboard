@@ -1,0 +1,1004 @@
+{
+  "data": [
+    {
+      "name": "doubt_category",
+      "stringValue": "valid_doubt",
+      "count_count": "4483"
+    },
+    {
+      "name": "judge_verdict",
+      "stringValue": "pass",
+      "count_count": "1320"
+    },
+    {
+      "name": "confusion_cell",
+      "stringValue": "TP",
+      "count_count": "1275"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "none",
+      "count_count": "866"
+    },
+    {
+      "name": "overall_band",
+      "stringValue": "PASS",
+      "count_count": "711"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "none",
+      "count_count": "601"
+    },
+    {
+      "name": "overall_band",
+      "stringValue": "FAIL",
+      "count_count": "540"
+    },
+    {
+      "name": "judge_verdict",
+      "stringValue": "fail",
+      "count_count": "528"
+    },
+    {
+      "name": "confusion_cell",
+      "stringValue": "FN",
+      "count_count": "476"
+    },
+    {
+      "name": "doubt_category",
+      "stringValue": "non_academic_doubt",
+      "count_count": "362"
+    },
+    {
+      "name": "judge_verdict",
+      "stringValue": "neutral",
+      "count_count": "273"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A2, A5",
+      "count_count": "229"
+    },
+    {
+      "name": "doubt_category",
+      "stringValue": "doubt_not_related_to_slide",
+      "count_count": "213"
+    },
+    {
+      "name": "overall_band",
+      "stringValue": "NEUTRAL",
+      "count_count": "174"
+    },
+    {
+      "name": "judge_error",
+      "stringValue": "'AzureOpenAI' object has no attribute 'chat'",
+      "count_count": "116"
+    },
+    {
+      "name": "doubt_category",
+      "stringValue": "unclear_doubt",
+      "count_count": "87"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1, B3, B5",
+      "count_count": "82"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3, B5",
+      "count_count": "80"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A2",
+      "count_count": "65"
+    },
+    {
+      "name": "confusion_cell",
+      "stringValue": "FP",
+      "count_count": "60"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A1, A2",
+      "count_count": "60"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3, B5, B6",
+      "count_count": "57"
+    },
+    {
+      "name": "judge_error",
+      "stringValue": "'AzureChatOpenAI' object has no attribute 'chat'",
+      "count_count": "46"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3: Pedagogical Fit, B5: Conciseness",
+      "count_count": "40"
+    },
+    {
+      "name": "confusion_cell",
+      "stringValue": "TN",
+      "count_count": "39"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A1, A2, A5",
+      "count_count": "37"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1, B5",
+      "count_count": "37"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B5: Conciseness, B6: Minor Missing Details",
+      "count_count": "34"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1, B5, B6",
+      "count_count": "32"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3, B6",
+      "count_count": "32"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A5",
+      "count_count": "30"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2, B3, B5",
+      "count_count": "19"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2, B5, B6",
+      "count_count": "17"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1, B3",
+      "count_count": "15"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1, B3, B6",
+      "count_count": "13"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A1, A5",
+      "count_count": "13"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2, B3, B5, B6",
+      "count_count": "12"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1, B3, B5, B6",
+      "count_count": "10"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3: Pedagogical Fit, B5: Conciseness, B6: Minor Missing Details",
+      "count_count": "9"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B4_Tone_Naturalness, B5_Conciseness",
+      "count_count": "9"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2, B3, B6",
+      "count_count": "8"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A1, A4, A5",
+      "count_count": "7"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A2, A5, A6",
+      "count_count": "5"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A4, A5",
+      "count_count": "5"
+    },
+    {
+      "name": "judge_error",
+      "stringValue": "Error code: 500 - {'error': {'message': 'The service hit an internal error to process the request. Sorry about that.', 'type': 'internal_server_error', 'code': 'InternalServerError'}}",
+      "count_count": "5"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2, B5",
+      "count_count": "5"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A1, A4",
+      "count_count": "4"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1 (Intent Binding - Clarity Handling), B5 (Conciseness)",
+      "count_count": "4"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A5, A2",
+      "count_count": "4"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A1, A2, A5, A6",
+      "count_count": "4"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1, B6",
+      "count_count": "4"
+    },
+    {
+      "name": "judge_error",
+      "stringValue": "Error code: 404 - {'error': {'type': 'invalid_request_error', 'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}",
+      "count_count": "4"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B6: Minor Missing Details",
+      "count_count": "3"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A1, A2, A6",
+      "count_count": "3"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3: Pedagogical Fit, B6: Minor Missing Details",
+      "count_count": "3"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2_Presentation_Formatting, B5_Conciseness",
+      "count_count": "3"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2, B3",
+      "count_count": "2"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A2, A3, A4, A5",
+      "count_count": "2"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3 - Pedagogical Fit, B5 - Conciseness, B6 - Minor Missing Details",
+      "count_count": "2"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A3, A4, A2",
+      "count_count": "2"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1 (Intent Binding - Clarity Handling), B5 (Conciseness - Unnecessary elaboration)",
+      "count_count": "2"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate examples. The language and tone are natural and student-friendly. The answer is concise and directly addresses the doubt. Mathematical terms are used correctly and formatted clearly. No minor details are missing that would enhance understanding.",
+      "count_count": "2"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A1, A5, A6",
+      "count_count": "2"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly identifies the error in the slide's calculation of the sum of roots (α + β). It applies the correct formula for the sum of roots of a quadratic equation, substitutes the correct values, and arrives at the correct final answer of -22, matching the IDEAL ANSWER. All steps are logically sound and independently verified.",
+      "count_count": "2"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the likely student level. Equations are presented in a readable way, and the answer is concise without unnecessary elaboration. The AI also engages the student with a relevant follow-up question, which is pedagogically sound. There are no formatting, tone, or minor detail issues.",
+      "count_count": "2"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2, B6",
+      "count_count": "2"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1: Intent Binding (Student Doubt Clarity Handling), B5: Conciseness (Unnecessarily brief, lacks engagement), B3: Pedagogical Fit (No educational value provided)",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains how to find the maximum and minimum values (range) of a quadratic function f(x) = ax^2 + bx + c on a closed interval [k1, k2]. It accurately describes the dependence on the vertex's position relative to the interval, matches the slide's cases, and uses the correct formulas (vertex at x = -b/2a, min = -D/4a when vertex is inside, otherwise endpoints). There are no conceptual, calculation, or factual errors.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains that the x-coordinate of the vertex of a quadratic equation ax^2 + bx + c = 0 is -b/2a, and that this formula is valid regardless of whether the parabola opens upwards (a > 0) or downwards (a < 0). The explanation is mathematically sound, referencing the derivative and the process for finding the vertex. There are no conceptual, calculation, or factual errors, and the answer is relevant to the context of the slide, which discusses the location of roots and the vertex.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1: Intent Binding (Student Doubt Clarity Handling), B5: Conciseness (Unnecessary elaboration), B6: Minor Missing Details (Could mention the specific question related to electron in electric field)",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains that the direction in which the parabola opens for the quadratic equation x^2 + (3 - 2a)x + a = 0 depends on the sign of the coefficient of x^2, which is 1 (positive). Therefore, the parabola always opens upwards, matching the explanation and the graph shown on the slide. There are no conceptual, calculation, or factual errors in the explanation.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B5: Conciseness – The explanation, while correct, is somewhat more verbose and conversational than necessary for the specific doubt, including extra rhetorical flourishes that are not essential to resolving the concept., B6: Minor Missing Details – The answer mentions 'even-odd ka ratio' and patterns in uniformly accelerated motion but does not explicitly connect it to the standard textbook result (e.g., distances in successive equal time intervals being in the ratio 1:3:5:… or positions at t = 1,2,3… being proportional to 1:4:9:…), which could have made the contrast even clearer.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2: Presentation & Formatting – The response mixes informal chat style, emojis, and NCERT quotation without clear separation or explicit line‑by‑line mapping, which reduces clarity for a textbook‑style explanation request., B3: Pedagogical Fit – The student explicitly asked for a line‑by‑line NCERT explanation; the answer gives a good summary but does not actually go line by line through the NCERT text, so it only partially matches the requested format., B5: Conciseness – Includes casual asides and conversational fillers that are not necessary for addressing the academic doubt., B6: Minor Missing Details – NCERT typically emphasizes that these are produced on an industrial scale and may mention them under 'microbes in industrial products'; the answer could more systematically mirror the NCERT sequence and wording to fully satisfy a line‑by‑line breakdown.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses accessible language appropriate for the likely student level. Equations and terms are presented clearly, and the analogy of a mirror helps with conceptual understanding. The answer is concise and directly addresses the doubt, with no unnecessary verbosity or missing minor details.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains why n=8 is chosen when applying the recurrence relation to the terms a10, a9, and a8. It matches the IDEAL ANSWER's logic and reasoning, showing that substituting n=8 into the recurrence gives the required terms. There are no conceptual, calculation, or validation errors, and the explanation is aligned with the correct approach shown on the slide and in the IDEAL ANSWER.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3 - Pedagogical Fit: The response only shows the algebraic solving of the two lines and does not connect back to the geometric context (orthocenter) or explain that this point is H, which might be expected from the transcript context., B5 - Conciseness: The explanation includes some conversational fluff that is not necessary for the mathematical solution.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3: Pedagogical Fit - Uses informal, nickname-based language that may not be appropriate in all academic contexts, though the physics explanation is logically ordered., B4: Tone & Naturalness - Tone is overly casual and personalized (e.g., addressing a specific name, use of emoji) which may not align with a neutral academic style requested by the rubric.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "Since the student's doubt is not provided, the AI should have asked for clarification but did not. The explanation is somewhat verbose and includes tangential information about the vertex form and repeated roots without directly addressing a specific question. Minor details, such as explicit connection to the slide's equations or graphs, are missing.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains why the y-intercept of the quadratic equation y = ax^2 + bx + c is at (0, c), and why c is positive in this context. The explanation is mathematically sound and matches the IDEAL ANSWER, which is to comment on the sign of c based on the graph shown. The calculation and reasoning are correct, and no conceptual, calculation, or validation errors are present.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains the process of analyzing the discriminant D = 25a^2 + 25c^2 - 34ac, breaking it into terms involving perfect squares and positive terms. It shows the step-by-step transformation to D = 8(a^2 + c^2) + 17(a - c)^2, and correctly concludes that both terms are always non-negative (and positive unless a = c = 0, which is not possible here), so D > 0. This matches the IDEAL ANSWER and the slide's correct solution, confirming the roots are real and distinct.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1: Intent Binding (Student doubt is extremely vague; AI should have asked for clarification), B5: Conciseness (Explanation includes extra details about all PGRs, while the slide and visual context focus specifically on auxin), B6: Minor Missing Details (Did not connect explanation to the specific slide content or visual context, e.g., auxin's role in shoot tip bending)",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1: Intent Binding – The AI assumes the student is mixing topics rather than considering that the student might simply be asking for an explanation of reproduction as a biology topic, independent of the transcript; it does not attempt to answer that or ask a clarifying question specifically about what aspect of reproduction is confusing., B3: Pedagogical Fit – The response focuses on redirecting to Bohr model/physics sessions instead of addressing the stated topic \"Reproduction\" at the level of a basic definition or brief explanation, which would better match the doubt., B5: Conciseness – The explanation is somewhat verbose relative to the very short and simple doubt; a shorter clarification plus a direct question about whether the student wants biology reproduction would suffice.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains why k=0 and k=1 are rejected: for k=0, the second equation becomes 1=0 (impossible), and for k=1, both equations become identical, so both roots are common (not exactly one). The answer also correctly states that k=-1/2 is the only valid value for exactly one common root, matching the slide's derivation and the SME's answer. All steps are logically sound and independently verifiable.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains that for the quadratic function f(x) = x^2 + x - 12, the vertex (minimum point) occurs at x = -b/(2a). It correctly identifies a = 1 and b = 1, and calculates x = -1/2. This matches the calculation on the slide and the IDEAL ANSWER. The explanation is conceptually accurate, uses the correct formula, and there are no calculation or conceptual errors.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly follows the logic shown in the IDEAL ANSWER and the slide. It starts by using the fact that 1 is a root of ax^2 + bx + c = 0, so a + b + c = 0. It then correctly computes the discriminant of the second equation, 4ax^2 + 3bx + 2c = 0, as D2 = 9b^2 - 32ac. The AI then rewrites this as D2 = b^2 + 8(b^2 - 4ac), and since b^2 - 4ac ≥ 0 (from the first equation's discriminant), D2 > 0, so the roots are real and distinct. All steps are mathematically sound and match the IDEAL ANSWER.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B5: Conciseness - The answer includes tangential information about apple size and shape improvement, which is not relevant to the student's specific doubt about '20ton/acare' in sugarcane., B6: Minor Missing Details - The answer could have briefly mentioned that the 20 tons per acre refers to the increase in yield, not the total yield, for absolute clarity.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3: Pedagogical Fit (not academic), B5: Conciseness (irrelevant content)",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1 - Intent Binding: The AI did not explicitly offer to restate or transcribe the visible question from the slide, which would be a more helpful way to support the student’s intent to \"solve it later.\", B6 - Minor Missing Details: It could have added that the student can manually capture the screen on their device or that the AI can rewrite the problem statement in text form for later use.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate formatting for equations. The language is accessible and matches the likely student level. All steps are logically ordered, and the answer is concise without unnecessary elaboration. No minor details are missing, and the tone is natural and supportive.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1: Did not resolve ambiguity or clarify intent, B5: Contains unnecessary general information, B6: Misses minor details about the specific question context",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly identifies the conditions for the quadratic function: the root at x=3 (touches x-axis, so repeated root), and the y-intercept at (0, -2). It sets up the equations properly, solves for a and b, and finds the final quadratic equation. The calculation for f(7) is also correct and matches the slide's answer. All steps are mathematically sound and independently verifiable.",
+      "count_count": "1"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A2, A3, A4",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer discusses the conditions for the roots of a quadratic equation to lie between 0 and 1, which is unrelated to the actual question shown on the slide. The slide asks for the maximum value of the rational expression (3x^2 + 9x + 17)/(3x^2 + 9x + 7) for real x, not about the location of roots of a quadratic. Thus, the answer is not relevant to the student's doubt (A2) and does not address the required solution steps or final answer for the given problem (A5).",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains the application of Newton's Formula to the given recurrence relation derived from the characteristic equation x^2 - x - 1 = 0. It accurately identifies the recurrence S_{n+2} = S_{n+1} + S_n and justifies why n = 10 is chosen to match the options, leading to S_{12} = S_{11} + S_{10}, which corresponds to option B. This matches the IDEAL ANSWER and is mathematically sound.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains how the sign of the coefficient 'a' in the quadratic equation y = ax^2 + bx + c determines whether the parabola opens upward (a > 0) or downward (a < 0). This matches the explanation and examples given on the slide (see point 9 and the handwritten notes). The reasoning about the dominance of the x^2 term for large |x| is also accurate. There are no conceptual, calculation, or factual errors.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "B3 (Pedagogical Fit): The explanation is not appropriate for the context, as it does not address the actual mathematical problem or visual content the student is likely asking about. B5 (Conciseness): The answer provides extraneous information about discriminants and integer roots, which is irrelevant to the slide's content and the likely student doubt, making the explanation unnecessarily verbose for the context.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains the distinction between 'real linear' and 'non-real coefficient' in the context of expressing P(x) = a(x-α)^2. It accurately describes that when a > 0, the square root is real and the linear factor has real coefficients, and when a < 0, the square root is imaginary, resulting in a linear factor with non-real (complex) coefficients. This matches the explanation and examples shown on the slide and aligns with standard mathematical reasoning.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B5: Conciseness – The explanation, while correct, is somewhat more elaborate than necessary for such a very short, basic doubt; it goes beyond a minimal clear definition into extra classification and formula details that were not explicitly requested.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1: Intent Binding - Did not ask any clarifying question, though the doubt is somewhat vague (e.g., which class, which batch, which course)., B5: Conciseness - The answer is concise but could be slightly more tailored (e.g., mention checking schedule/portal/app) without being generic., B6: Minor Missing Details - Could have suggested checking the official schedule/portal/app in addition to contact details, which would improve usefulness.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B5: Conciseness – The answer includes an emoji and some extra filler phrases that are not strictly necessary for addressing the core doubt., B6: Minor Missing Details – The advice is somewhat generic; it could be slightly more concrete (e.g., naming specific types of bilingual resources or stepwise plan) to better support the student.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the student level. Equations are formatted correctly, and the reasoning is logical and easy to follow. The answer directly addresses the student's doubt, avoids unnecessary verbosity, and includes a relevant follow-up question to reinforce understanding.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly uses the general quadratic form f(x) = ax^2 + bx + c, applies the conditions for a repeated root at x = 3 (touches x-axis), and the y-intercept at (0, -2). The discriminant is set to zero for a repeated root, and the values are substituted and solved step-by-step. The calculation for f(7) is correct and matches the IDEAL ANSWER (-32/9). All steps are logically sound and independently verified.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is generally clear and at an appropriate level, but it lacks a step-by-step calculation for the range of 1/x, which would help the student understand the process. There is a minor missing detail in not explicitly showing how the range is derived from the domain split. The answer could be improved by including the calculation steps and clarifying the final range.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B5: Conciseness - The answer includes tangential information about the Manzil series and revision strategy, which is not directly relevant to the student's specific doubt about chapters for the April attempt., B6: Minor Missing Details - The answer could have briefly mentioned that the official syllabus is available on the NTA/JEE Main website for full accuracy, and could have clarified that the listed chapters are based on historical trends, not the official list.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains why the cases for a > 0 and a < 0 can be merged into a single condition a*f(d) < 0. It accurately describes the sign of f(d) and f(e) in both cases, and how multiplying by 'a' leads to a negative product in both scenarios, thus justifying the union of cases. This matches the logic shown on the slide and is mathematically sound. No conceptual, calculation, or validation errors are present.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The answer is somewhat verbose, discussing multiple methods and general strategies rather than focusing directly on the specific question. It also omits a brief summary of the final discriminant form and does not explicitly connect the discriminant to the answer choices shown on the slide, which would enhance clarity.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B5: Conciseness – includes some extra conversational fluff and repetition (e.g., repeated addressing of the student, closing line) beyond what is needed to explain the concept., B6: Minor Missing Details – could briefly mention explicitly that oxidation of NADH/FADH2 provides the energy for proton pumping and that oxygen is the final electron acceptor to fully round out the definition, though this is not essential for correctness.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is not pedagogically fit for the question at hand, as it does not address the actual mathematical problem the student is facing. It is also verbose in the context of the actual question, since none of the explanation is relevant to the required solution.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains that the direction in which the parabola opens for the quadratic equation x^2 + (3 - 2a)x + a = 0 depends on the sign of the coefficient of x^2, which is 1 (positive). This means the parabola always opens upwards, matching the explanation and the graph shown on the slide. There are no conceptual, calculation, or factual errors in the explanation.",
+      "count_count": "1"
+    },
+    {
+      "name": "judge_error",
+      "stringValue": "Error code: 400 - {'error': {'message': 'Timed out while downloading image from https://d2bps9p1kiy4ka.cloudfront.net/5eb393ee95fab7468a79d189/34593a70-62cd-4b90-baf1-cf259ec28976.jpg.', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B5: Conciseness - The answer includes extra information (such as the AP formula and a reference to the teacher in the image) that is not required for simply providing the Hindi meaning., B6: Minor Missing Details - The answer could have included the Hindi terms for both 'sequence' (अनुक्रम) and 'progression' (प्रगति or श्रेणी) more clearly, and avoided mixing in the AP formula unless specifically asked.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3 Pedagogical Fit, B5 Conciseness, B6 Minor Missing Details",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains the impact of the word 'only' in the context of the quadratic equation p(x). It clarifies that 'only' means x = -1 is a repeated root, leading to p(x) = A(x+1)^2, and that without 'only', there could be two distinct roots, making the problem unsolvable with the given information. This matches the IDEAL ANSWER and is consistent with domain knowledge. No conceptual, calculation, or completeness errors are present.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "A2 (Answer Relevance): The student's doubt is about the 'sum of roots', but the context of the slide and the equations provided is about finding the value of |a| given that the two cubic equations have exactly one common root. The AI answer explains how to find the sum of roots for a cubic equation, but does not address the actual problem of finding |a|, which is the main question on the slide. A5 (Answer Incomplete): The answer does not solve for |a| or discuss the condition for exactly one common root, which is the core requirement of the problem. The explanation about the sum of roots is correct in isolation, but it is not the answer to the question being asked.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1: Intent Binding (Student doubt is 'Mix' and ambiguous, but AI does not ask for clarification), B5: Conciseness (Some repetition and extra detail not strictly needed for such a vague doubt)",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3 Pedagogical Fit, B5 Conciseness",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B5: Conciseness – The explanation, while correct, is somewhat wordy and includes motivational/extra lines beyond what is needed to answer the specific sign question., B4: Tone & Naturalness – Use of informal address and emoji may be slightly distracting in a strict academic context, though not offensive.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1: Did not handle intent/clarity, B3: Pedagogical fit (did not address slide content), B5: Conciseness (irrelevant extra content)",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains the relationship between the discriminant (D) of a quadratic equation and the intersection of its graph (parabola) with the x-axis. It accurately describes all three cases: D > 0 (cuts at two points), D = 0 (touches at one point), and D < 0 (does not touch or cut, no real roots). The explanation is consistent with standard mathematical principles and matches the context of the slide, which discusses discriminant and real roots. There are no conceptual, calculation, or factual errors.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains the step-by-step reasoning for finding the value of β using the properties of quadratic equations, matches the logic and calculations shown in the IDEAL ANSWER and slide, and correctly justifies the selection of β = 1 based on the integer root condition. All steps, including the use of sum and product of roots, substitution, and solving the quadratic, are accurate and complete. The final answer (common root α = 2) is consistent with the IDEAL ANSWER and the slide's solution.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains that a negative product of roots (c/a < 0) guarantees real roots (one positive, one negative), but a positive product does not guarantee real roots—it could be real and equal, real and distinct, or imaginary depending on the discriminant (D = b^2 - 4ac). The AI independently checks the discriminant for x^2 + 4x + 4 = 0, finds D = 0, and correctly concludes the roots are real and equal. The answer also clarifies the slide's statement is a specific condition, not a general rule, matching the IDEAL ANSWER and domain knowledge.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains why the coefficient 'a' in the quadratic equation ax^2 + bx + c = 0 cannot be zero. It states that if a = 0, the x^2 term vanishes, reducing the equation to a linear one, which is conceptually accurate and matches the standard definition of a quadratic equation. The explanation is consistent with the IDEAL ANSWER and the slide, which also states a ≠ 0.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, concise, and well-structured. It uses simple language appropriate for the student level, directly addresses the doubt, and presents the three conditions logically. Equations and expressions are formatted clearly, and the tone is natural and friendly. No minor missing details or presentation issues are found.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains the meaning of 'exceed' in the context of the quadratic equation and accurately summarizes the three conditions required for both roots to be greater than 3: (1) f(3) > 0, (2) D ≥ 0, and (3) -b/2a > 3. These match the conditions shown in the IDEAL ANSWER and on the slide. No conceptual, calculation, or validation errors are present.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3: Pedagogical Fit – The explanation is correct but could more explicitly connect each algebraic step to the appearance of v/3 and 2v/3, which is the core of the doubt., B5: Conciseness – The answer includes some informal, chatty language and extra framing that are not needed to explain how v/3 and 2v/3 are obtained.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The answer is clear, well-structured, and uses appropriate language for the student's level. Equations are presented in a readable manner, and the explanation is concise without unnecessary repetition. The tone is natural and supportive, and all relevant details are included.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2: Presentation & Formatting – The answer includes an emoji despite general instructions to avoid them unless asked., B5: Conciseness – The response adds extra chit-chat (asking favourite language, playful tone) beyond what is needed to answer the simple question.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains why the condition a * f(d) < 0 (and similarly a * f(e) < 0) is used to merge the two cases (a > 0 and a < 0) for the quadratic, as shown on the slide. It accurately describes the logic for both upward and downward opening parabolas and how the sign of a * f(d) captures both scenarios in a single condition. There are no conceptual, calculation, or validation errors, and the explanation matches the logic on the slide and standard mathematical reasoning.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1: Intent Binding - The student effectively declined further help; an additional message, while polite, is not strictly necessary., B5: Conciseness - Even though brief, the response adds extra phrasing instead of simply acknowledging the closure.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate formatting for equations and steps. The reasoning is at the right level for the question, and the answer is concise without unnecessary elaboration. The tone is natural and supportive, and all relevant details are included.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2: Presentation & Formatting – Minor notation issues (e.g., writing CH3-CHCl-CH2-CH3 inline without clearer structural formatting) could be improved for readability, though understandable., B5: Conciseness – The explanation includes some extra conversational padding and repetition relative to the very short request \"Aur example do\"; it could be more concise while still giving the examples., B6: Minor Missing Details – It could briefly connect back to the type of structure shown on the slide (an aromatic ring with substituents) to make the example more context-specific, which would enhance understanding.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, uses appropriate language for the student, and directly addresses the specific doubt. The reasoning is logically structured, equations are presented clearly, and the answer is concise without unnecessary elaboration. The tone is natural and supportive, and there are no missing minor details that would enhance understanding.",
+      "count_count": "1"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A1, A2, A4, A5",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains that negative numbers can be classified as even or odd, which is consistent with the mathematical definition of even and odd integers. The explanation is accurate: even numbers are those divisible by 2 (including negatives), and odd numbers are those that leave a remainder of 1 or -1 when divided by 2. The answer also references the slide's note that 0 is an even integer, which is correct. There are no conceptual, calculation, or factual errors.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2_Presentation_Formatting, B3_Pedagogical_Fit, B5_Conciseness, B6_Minor_Missing_Details",
+      "count_count": "1"
+    },
+    {
+      "name": "academic_issues",
+      "stringValue": "A1, A2, A4, A5, A6",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, stepwise, and directly addresses the student's doubt about the calculation of 'a'. Equations are presented in a readable manner, and the explanation is at an appropriate level. The answer is concise and does not include unnecessary information. The tone is natural and supportive.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains that the sign of the vertex's y-coordinate (-D/4a) depends on both D (the discriminant) and a, not just a. It accurately describes the cases for a > 0 and a < 0, and how D > 0 or D < 0 affects the sign of -D/4a. The explanation matches the SME's ideal answer and is consistent with the formulas and graphs shown on the slide. There are no conceptual, calculation, or validation errors.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains why the minimum value of the quadratic (vertex) must be set to -1, not just y ≥ -1, and why the condition a > 3 is required for the parabola to open upwards. It also clarifies that simply writing y ≥ -1 is insufficient for finding the exact value of 'a', and that the equation -D/4A = -1 must be solved. This matches the IDEAL ANSWER and the correct mathematical reasoning shown on the slide. No conceptual, calculation, or validation errors are present.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses accessible language. Equations are formatted correctly and the reasoning is appropriate for the student level. The answer is concise and directly addresses the doubt without unnecessary elaboration. No minor missing details or presentation issues.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate examples. Equations and mathematical notation are presented in a readable way. The answer is concise, directly addresses the student's doubt, and the tone is natural and supportive. No minor details are missing that would enhance understanding.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the likely student level. Equations and mathematical terms are presented correctly. The answer is concise and directly addresses the likely student doubt about why real coefficients are assumed. There are no missing minor details or formatting issues.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains the process of taking the LCM of the denominators, adjusting the numerators, and combining the terms over a common denominator. It matches the steps shown in the IDEAL ANSWER and slide: expressing the sum over a common denominator, simplifying the numerator, and referencing the condition α + β + γ = 0. There are no conceptual, calculation, or validation errors.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "B3 (Pedagogical Fit): The answer is not tailored to the specific context of the slide or any visible problem, making it unhelpful for a student trying to understand the material shown. B5 (Conciseness): The explanation is verbose and includes general information about quadratic equations and discriminants that is not relevant to the slide. B6 (Minor Missing Details): The answer does not reference or explain any of the intervals, unions, or boxed expressions visible in the image, missing opportunities to clarify the actual mathematical content presented.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3: Pedagogical Fit – The explanation is correct but could be slightly clearer by explicitly stating that Q is the foot of the segment measured parallel to the given line and that this is why it must lie on 2x − 3y + 28 = 0., B5: Conciseness – The answer includes some conversational fluff and repetition that are not necessary to address the specific doubt about why substitution is done.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B5: Conciseness – The explanation, while correct, is somewhat more verbose and conversational than necessary for a very small doubt ('3^6 hoga na'), including generalization and extra commentary beyond what is strictly needed.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer contains a calculation error in the final step. The equation S5 - 5(23) + 7(20) = 0 is correctly set up, but the solution proceeds as S5 - 115 + 140 = 0, then S5 = 115 - 140 = -25. This is incorrect. The correct algebraic manipulation should be: S5 - 115 + 140 = 0 => S5 + 25 = 0 => S5 = -25. The AI answer's step S5 = 115 - 140 = -25 is mathematically incorrect, as it does not follow from the previous equation. This is a calculation error (A4). Additionally, the AI validates the slide's calculation without independently verifying the steps, thus failing to catch the error (A6).",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer only explains the factorization process for the quartic equation and how to find its roots, which is just the first part of the problem. The actual question asks for the value of m given a specific symmetric expression involving the roots, but the AI answer does not address this at all. The IDEAL ANSWER (slide) proceeds to use the roots in the given symmetric product to find m, but the AI answer stops after listing the roots. Thus, the answer is incomplete (A5) and does not address the student's actual intent (A2), which is to find the value of m.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1 (Intent Binding - partial): The student specifically asked about Physics and also implicitly about balancing between just notes+PYQs vs adding extra question sources; the AI answered this but did not probe further into the student's current stage (e.g., syllabus completion, time left for exam), which would refine the advice., B3 (Pedagogical Fit - minor): The advice is generally good but remains somewhat generic; it does not tailor the plan to the student's current progress, weak areas, or the fact that the class context in the transcript is Chemistry, while the doubt is about Physics strategy., B5 (Conciseness): The core guidance could be given in fewer lines; the answer includes some repetition and motivational framing that is not strictly necessary to resolve the strategy question., B6 (Minor Missing Details): The answer could be slightly more actionable by specifying, for example, how many rounds of PYQs, how to interleave revision with practice, or how to schedule Physics alongside other subjects, which would improve practical usefulness without changing the core strategy.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly states that Newton's Formula (Newton's identities) can be applied regardless of whether the roots are real or complex. It explains that the formula is an algebraic identity relating the coefficients and the sums of powers of the roots, and does not depend on the nature (real or complex) of the roots. This matches the IDEAL ANSWER and is consistent with standard mathematical knowledge. No conceptual, calculation, or validation errors are present.",
+      "count_count": "1"
+    },
+    {
+      "name": "judge_error",
+      "stringValue": "Error code: 400 - {'error': {'message': 'Timed out while downloading image from https://d2bps9p1kiy4ka.cloudfront.net/5eb393ee95fab7468a79d189/40f03606-d819-4d12-a7bf-7c2fb127f07c.jpeg.', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the student level. Equations are formatted correctly, and the reasoning is logical and easy to follow. No ambiguity or missing minor details are present.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3: Pedagogical Fit – The explanation is mostly correct and structured, but it does not explicitly connect back to the student's somewhat unclear phrasing of the doubt, nor does it clarify the problem statement from the slide., B5: Conciseness – The core explanation includes some informal, conversational filler that is not necessary for conveying the physics solution.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains why D > 0 is used instead of D ≥ 0 for the discriminant of the second equation. It notes that b ∈ R - {0}, so b^2 > 0, and since (b^2 - 4ac) ≥ 0, the sum b^2 + 8(b^2 - 4ac) is always strictly positive, never zero. This matches the logic in the IDEAL ANSWER and is mathematically sound.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B5: Conciseness – The explanation, while correct, is somewhat more verbose and general than necessary for the simple question, and could be made more compact without losing value., B6: Minor Missing Details – It could briefly mention concrete examples of spaced repetition intervals or a simple routine (e.g., 1-3-7-14 days) to make the advice more actionable.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2_Presentation_Formatting, B4_Tone_Naturalness, B5_Conciseness",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses accessible language appropriate for the likely student level. Equations and terms are presented clearly, and the answer directly addresses the student's likely doubt about symmetry. There are no formatting, tone, or conciseness issues, and the explanation is pedagogically sound.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B5: Conciseness – The explanation, while correct, is somewhat more verbose and conversational than necessary for a very focused yes/no conceptual doubt., B6: Minor Missing Details – It could briefly mention semi-open intervals like [2,4) or (2,4] to fully connect with the slide content, though this is not essential for correctness.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1 - Intent Binding: The student declined further help (\"No thanks\"), but the AI continued with a follow-up style response instead of simply acknowledging and ending the interaction., B5 - Conciseness: Even though brief, the response adds unnecessary commentary given that the student indicated they did not need anything further.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly calculates α⁴ + β⁴ for the given quadratic equation x² - 4x - 8 = 0. It uses the correct formulas: α + β = 4, αβ = -8, then α² + β² = (α + β)² - 2αβ = 32, and finally α⁴ + β⁴ = (α² + β²)² - 2(αβ)² = 1024 - 128 = 896. This matches the IDEAL ANSWER and is mathematically sound. No conceptual, calculation, or validation errors are present.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B5: Conciseness – The explanation, while correct, is somewhat wordy and repetitive for a very small conceptual doubt; it could be expressed more briefly without loss of clarity.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2: Presentation & Formatting – Uses emojis and a very informal, chatty style that may distract from the core explanation in an academic evaluation context., B3: Pedagogical Fit – While conceptually correct, it could more explicitly tie to the multiple refractions at each medium change (air → cornea/aqueous → lens → vitreous → retina) shown in the slide/transcript, which would better match the specific teaching context., B5: Conciseness – Includes extra stylistic phrases and engagement fluff (e.g., “Wah, Tariq!”, “magic decode karte hain”, emojis) beyond what is needed to answer the doubt academically.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1 - Intent Binding: The assistant does not check whether the student has any remaining academic doubt or need for clarification, even though the context is an educational session., B3 - Pedagogical Fit: The response is entirely social/banter and does not attempt to add even minimal educational value or closure to the lesson context., B5 - Conciseness: The message includes extra flattering and generic lines that do not serve any instructional purpose.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains why simplification of the given equation is necessary before forming the new equation with the transformed roots. It accurately references the use of logarithmic properties to simplify the coefficients, as shown on the slide, and justifies that this makes the subsequent calculations manageable. The answer also outlines the correct steps: finding the sum and product of the original roots, transforming to the new roots, and forming the new quadratic equation. There are no conceptual, calculation, or validation errors, and the explanation aligns with the ideal answer and the slide's solution.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "B3 (Pedagogical Fit): The explanation is based on a faulty shortcut and does not walk through the correct logical steps, which would be confusing for a student trying to learn the method. B6 (Minor Missing Details): The answer skips the actual process of substituting the root and solving for a and b, which is essential for understanding.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, stepwise, and directly addresses the student's doubt about the disappearance of '4'. Equations are formatted well, the tone is natural and friendly, and the answer is concise without unnecessary elaboration. The explanation is pedagogically appropriate for the student's level and context.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3: No academic explanation, B5: No content, B6: No details",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1: Intent Binding (Student Doubt Clarity Handling), B5: Conciseness (Unnecessary Engagement Opener)",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains that knowing only the sum and product of roots is not always sufficient to determine if the roots are integers. It highlights the necessity for the discriminant to be a perfect square, which is a crucial and correct condition. The answer provides accurate examples to illustrate the point. There are no conceptual, calculation, or validation errors.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains why we cannot 'cut' or divide by (b-c) when b = c, as this would mean dividing by zero, which is undefined. It also accurately points out that if b = c, the two quadratic equations become identical, contradicting the problem's requirement for uncommon roots. This matches the reasoning in the IDEAL ANSWER and is consistent with mathematical principles.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate notation. The answer is at the right level for the student, directly addresses the question, and includes all necessary steps. There are no formatting or clarity issues, and the explanation is concise without unnecessary elaboration.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B5: Conciseness - The explanation includes extra information about NEET/JEE, HC Verma, and general exam advice, which is not directly relevant to the student's specific doubt about the physics concept., B6: Minor Missing Details - The answer does not provide a specific formula or quantitative example, which would enhance clarity, especially since the student asked for a question involving parallel plates.",
+      "count_count": "1"
+    },
+    {
+      "name": "judge_error",
+      "stringValue": "Error code: 400 - {'error': {'message': 'Timed out while downloading image from https://d2bps9p1kiy4ka.cloudfront.net/5eb393ee95fab7468a79d189/f8dae80b-846e-452a-82ca-654e16c6949f.jpg.', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains that the y-coordinate of the vertex (-D/4a) is not always negative; its sign depends on both D (the discriminant) and a. The explanation matches the IDEAL ANSWER and is consistent with the formulas and graphs shown on the slide. The AI also correctly distinguishes between cases where D > 0 and D < 0, and how this affects the vertex's position relative to the x-axis. No conceptual, calculation, or completeness errors are present.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains that the x-coordinate of the vertex of a quadratic equation ax^2 + bx + c = 0 is -b/2a, and that this formula is valid regardless of whether the parabola opens upwards (a > 0) or downwards (a < 0). The explanation uses the derivative to justify the formula, which is mathematically sound. The answer also briefly connects to the slide's topic ('Location of Roots') and the role of coefficients. There are no conceptual, calculation, or completeness errors.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B4: Tone & Naturalness – Uses very informal slang (e.g., 'Bhai') and an emoji, which may be less appropriate for a strictly academic explanation., B5: Conciseness – The core idea could be conveyed more briefly; the answer repeats the same point in multiple ways and adds extra commentary beyond what is needed to resolve the specific doubt.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B3: Pedagogical Fit – The explanation is generally clear and correct, but it does not connect to the specific context of the transcript (stability of conjugate base, resonance, etc.), which could have enriched understanding given the class discussion., B5: Conciseness – The answer includes some extra conversational/engagement content and an emoji that are not necessary for the core academic explanation.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B4: Tone & Naturalness – Uses a casual, personalized tone and an emoji that may be slightly out of place for a strict academic explanation., B5: Conciseness – Includes extra pedagogical framing (e.g., invitation to practice) beyond what is needed to answer the specific doubt about planarity.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "A1 (Conceptual Error): The AI answer incorrectly claims that if two quadratics with rational coefficients have a common root and one has irrational (here, imaginary) roots, then both roots must be common and the equations must be proportional. This is not a general rule; the correct approach is to set up the common root condition and solve for a and b. A4 (Calculation Error): The proportionality a/1 = b/3 = 1/3 is not justified and leads to incorrect values for a and b. The correct method is to let the common root be one of the roots of x^2 + 3x + 3 = 0, substitute it into ax^2 + bx + 1 = 0, and use the fact that a, b are rational. A5 (Incomplete): The answer does not show the correct process for finding a and b, nor does it justify why (3a + b) = 2 is correct. The answer is incomplete and based on a faulty shortcut.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains that a quadratic equation always has two roots (real or complex) according to the Fundamental Theorem of Algebra. It accurately describes the discriminant's role in determining the nature of the roots and clarifies that 'no root' only refers to 'no real root,' not the absence of roots altogether. There are no conceptual, calculation, or factual errors present.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1 - Intent Binding: The student's doubt text is just 'How', and the slide/transcript context is about shells and the nth, (n−1)th, etc. cells and naming the outermost/ultimate shell. The AI answer launches into a generic explanation of shells and subshells without trying to clarify what 'How' refers to or tying the explanation to the specific point in the transcript., B3 - Pedagogical Fit: The response is a broad mini-lesson on shells, subshells, and quantum numbers, but does not connect to the teacher’s immediate discussion (nth shell, outermost/ultimate shell) or to any specific 'how' question, so it is not well targeted to the actual doubt., B5 - Conciseness: Given the extremely vague doubt, a shorter, more focused response or a clarification request would have been more appropriate; the detailed explanation of subshell capacities etc. is somewhat tangential., B6 - Minor Missing Details: The teacher in the transcript is distinguishing between nth, (n−1)th shells and naming the outermost shell; the AI answer does not mention this or explain that context, which would help align with the slide.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate notation. It is at the right level for the student, referencing both the standard and alternative methods. The answer is concise and directly addresses the student's doubt, with no unnecessary verbosity or missing minor details.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains the discriminant condition for rational roots, derives the discriminant for the given quadratic, and shows how it must be a perfect square for integer n. The explanation matches the IDEAL ANSWER's approach and does not contain conceptual, calculation, or completeness errors. All steps are independently valid and align with domain knowledge.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains why zero is excluded from the domain of 1/x, and why open brackets are used at zero. However, it makes a calculation error regarding the range for 1/x when x ∈ [-1, 5]. The correct range should be (-∞, -1] ∪ [0.2, ∞), since 1/5 = 0.2, not [1/5, ∞) as stated. Additionally, the answer omits the explicit calculation of the range endpoints and does not clarify the range for negative values (should be (-∞, -1] for x ∈ [-1, 0)). The explanation is incomplete as it does not show the step-by-step mapping from x to 1/x for the given interval.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2: Minor formatting issues (equations are not clearly separated or formatted, e.g., S = 1/2 * a * t^2 is written inline and could be clearer), B6: Minor missing details (the answer could briefly clarify why displacement is zero in the lift frame and why gravity's work is negative, for completeness)",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B2: Presentation & Formatting - The answer contains some informal and confusing language at the start (\"Sulphur Potassium Graviton Skg! Nahi Sulphur Potassium Graviton Skg\"), which is irrelevant and may confuse the student., B5: Conciseness - The answer includes unnecessary informal banter and repetition that does not contribute to the academic explanation., B6: Minor Missing Details - The answer could briefly clarify why lone pairs are counted as pi electrons in the anion for completeness.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1: Intent Binding - Did not acknowledge the nature of the doubt explicitly or show any attempt to clarify context (e.g., which class, schedule source), though it redirected correctly., B6: Minor Missing Details - Could have briefly suggested checking the schedule/announcements or app/website status before contacting support, which would improve usefulness.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1 - Intent Binding: The rubric expects handling of academic doubts; here, the assistant does not clarify or redirect toward academic help, though the user message is purely social., B3 - Pedagogical Fit: No educational value or explanation is provided that could help the student learn, even though the surrounding context is an academic lecture.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1: Intent Binding - The user ended the conversation with 'Bye'; the assistant added an instruction-like sentence fragment about not mentioning the blurred face, which is extraneous to the user’s simple farewell., B5: Conciseness - For a simple 'Bye', a shorter farewell without extra commentary would have sufficed.",
+      "count_count": "1"
+    },
+    {
+      "name": "experience_issues",
+      "stringValue": "B1: Did not bind to student intent, B3: Pedagogical fit - Answer not relevant to context, B5: Conciseness - Unnecessary extra information",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly analyzes the sign of tanθ and secθ in the given interval (θ in the 4th quadrant), properly applies the modulus for tanθ, and accurately determines the roots for both quadratic equations. The assignment of α1, β1, α2, and β2 is consistent with the conditions α1 > β1 and α2 > β2. The calculation of α1 + β2 = -2tanθ matches the IDEAL ANSWER and the slide's solution. All steps are logically sound and mathematically correct.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains that the different cases shown on the slide are not 'double parabolas' but rather the same quadratic parabola with its vertex (minimum point) at different positions relative to the interval [0,2], depending on the value of p. It accurately describes the logic behind the three cases: vertex left of the interval, inside the interval, and right of the interval, and how the minimum value is determined in each scenario. This matches the IDEAL ANSWER's conceptual explanation and is consistent with standard quadratic analysis.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is not structured to solve the problem as asked (B3: Pedagogical Fit). It is verbose about the discriminant, which is not required for this question (B5: Conciseness). It also misses minor but important details, such as how to actually use the given quadratic equation to express higher powers of α and β and compute the required value (B6: Minor Missing Details).",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The answer is clear, well-structured, and uses appropriate language for the student. Equations and concepts are presented in a logical order, and the explanation is concise without unnecessary repetition. The tone is natural and supportive. No minor details are missing, and the explanation fits the pedagogical context.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the student level. Equations are formatted correctly, and the reasoning is logical. The answer is concise and directly addresses the doubt about the vertex formula, without unnecessary elaboration. The tone is natural and friendly, and there are no missing minor details.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_academic",
+      "stringValue": "The AI answer correctly explains that the three cases shown on the slide are not 'double parabolas' but rather the same quadratic parabola with its vertex in different positions relative to the interval [0,2], depending on the value of p. It accurately describes the logic for why the minimum occurs at x=0, x=2, or at the vertex, and how this is visualized in the graphs. The explanation is conceptually sound and matches the reasoning in the IDEAL ANSWER and the slide.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the likely student level. Equations and cases are presented in a readable manner. The answer is concise and directly addresses the doubt, with no unnecessary verbosity or missing minor details. The tone is natural and supportive.",
+      "count_count": "1"
+    },
+    {
+      "name": "explanation_experience",
+      "stringValue": "The explanation is clear, well-structured, and uses appropriate language for the likely student level. Equations and terms are presented clearly, and the answer is concise without unnecessary elaboration. The tone is natural and engaging, and the answer directly addresses the likely student doubt about the existence of roots for quadratic equations.",
+      "count_count": "1"
+    }
+  ]
+}

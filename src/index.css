@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Brand */
+  --color-pw-indigo: oklch(0.55 0.19 280);
+  --color-pw-indigo-soft: oklch(0.40 0.13 280);
+
+  /* Status */
+  --color-success: oklch(0.72 0.18 145);
+  --color-warning: oklch(0.78 0.15 78);
+  --color-danger: oklch(0.65 0.22 25);
+
+  /* Surfaces (zinc neutrals) */
+  --color-bg: oklch(0.13 0.005 285);
+  --color-bg-elevated: oklch(0.17 0.005 285);
+  --color-bg-card: oklch(0.18 0.005 285);
+  --color-bg-card-hover: oklch(0.21 0.005 285);
+  --color-border: oklch(0.27 0.005 285);
+  --color-border-strong: oklch(0.35 0.005 285);
+
+  /* Text */
+  --color-fg: oklch(0.96 0.005 285);
+  --color-fg-muted: oklch(0.71 0.005 285);
+  --color-fg-subtle: oklch(0.55 0.005 285);
+
+  /* Fonts */
+  --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+}
+
+html, body, #root {
+  height: 100%;
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Tabular figures for numeric KPIs */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}

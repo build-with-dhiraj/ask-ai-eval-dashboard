@@ -1,0 +1,280 @@
+{
+  "data": [
+    {
+      "name": "chakra_master_judge_test_5D",
+      "tags": [],
+      "lastUpdatedAt": "2026-03-10T11:03:08.063Z",
+      "versions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "labels": [
+        "development",
+        "latest",
+        "production",
+        "staging"
+      ],
+      "type": "chat",
+      "lastConfig": {}
+    },
+    {
+      "name": "intent-classification/prod-trace-fetch-summary",
+      "tags": [
+        "intent-classification",
+        "summary",
+        "langfuse-fetch"
+      ],
+      "lastUpdatedAt": "2026-04-25T17:07:10.094Z",
+      "versions": [
+        1
+      ],
+      "labels": [
+        "latest",
+        "summary"
+      ],
+      "type": "text",
+      "lastConfig": {}
+    },
+    {
+      "name": "video_co_pilot_academic_audio_disabled",
+      "tags": [],
+      "lastUpdatedAt": "2026-03-10T09:53:52.423Z",
+      "versions": [
+        1,
+        2
+      ],
+      "labels": [
+        "development",
+        "latest",
+        "production",
+        "staging"
+      ],
+      "type": "chat",
+      "lastConfig": {}
+    },
+    {
+      "name": "video_co_pilot_academic_audio_enabled",
+      "tags": [],
+      "lastUpdatedAt": "2026-03-10T10:02:32.176Z",
+      "versions": [
+        1,
+        2
+      ],
+      "labels": [
+        "development",
+        "latest",
+        "production",
+        "staging"
+      ],
+      "type": "chat",
+      "lastConfig": {}
+    },
+    {
+      "name": "video_co_pilot_academic_guardrails",
+      "tags": [],
+      "lastUpdatedAt": "2026-03-10T08:52:09.069Z",
+      "versions": [
+        1,
+        2
+      ],
+      "labels": [
+        "development",
+        "latest",
+        "production",
+        "staging"
+      ],
+      "type": "text",
+      "lastConfig": {}
+    },
+    {
+      "name": "video_co_pilot_academic_sme_audio_disabled",
+      "tags": [],
+      "lastUpdatedAt": "2026-03-10T09:56:46.919Z",
+      "versions": [
+        1,
+        2
+      ],
+      "labels": [
+        "development",
+        "latest",
+        "production",
+        "staging"
+      ],
+      "type": "chat",
+      "lastConfig": {}
+    },
+    {
+      "name": "video_co_pilot_academic_sme_audio_enabled",
+      "tags": [],
+      "lastUpdatedAt": "2026-03-10T09:57:51.929Z",
+      "versions": [
+        1,
+        2,
+        3
+      ],
+      "labels": [
+        "development",
+        "latest",
+        "production",
+        "staging"
+      ],
+      "type": "chat",
+      "lastConfig": {}
+    },
+    {
+      "name": "video_co_pilot_classifier",
+      "tags": [],
+      "lastUpdatedAt": "2026-03-10T08:51:35.918Z",
+      "versions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "labels": [
+        "development",
+        "latest",
+        "production",
+        "staging"
+      ],
+      "type": "text",
+      "lastConfig": {}
+    },
+    {
+      "name": "video-co-pilot-eval-pre-prod",
+      "tags": [],
+      "lastUpdatedAt": "2026-03-06T06:57:30.416Z",
+      "versions": [
+        1
+      ],
+      "labels": [
+        "development",
+        "latest",
+        "production",
+        "staging"
+      ],
+      "type": "chat",
+      "lastConfig": {}
+    },
+    {
+      "name": "video_co_pilot_non_academic_audio_disabled",
+      "tags": [],
+      "lastUpdatedAt": "2026-03-10T09:59:02.824Z",
+      "versions": [
+        1,
+        2
+      ],
+      "labels": [
+        "development",
+        "latest",
+        "production",
+        "staging"
+      ],
+      "type": "chat",
+      "lastConfig": {}
+    },
+    {
+      "name": "video_co_pilot_non_academic_audio_enabled",
+      "tags": [],
+      "lastUpdatedAt": "2026-03-10T10:00:13.557Z",
+      "versions": [
+        1,
+        2,
+        3
+      ],
+      "labels": [
+        "development",
+        "latest",
+        "production",
+        "staging"
+      ],
+      "type": "chat",
+      "lastConfig": {}
+    },
+    {
+      "name": "video_co_pilot_non_academic_guardrails",
+      "tags": [],
+      "lastUpdatedAt": "2026-03-10T08:53:02.951Z",
+      "versions": [
+        1
+      ],
+      "labels": [
+        "development",
+        "latest",
+        "production",
+        "staging"
+      ],
+      "type": "text",
+      "lastConfig": {}
+    },
+    {
+      "name": "video_co_pilot_pw_products_audio_disabled",
+      "tags": [],
+      "lastUpdatedAt": "2026-03-10T10:01:10.783Z",
+      "versions": [
+        1,
+        2
+      ],
+      "labels": [
+        "development",
+        "latest",
+        "production",
+        "staging"
+      ],
+      "type": "chat",
+      "lastConfig": {}
+    },
+    {
+      "name": "video_co_pilot_pw_products_audio_enabled",
+      "tags": [],
+      "lastUpdatedAt": "2026-03-10T10:01:45.615Z",
+      "versions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "labels": [
+        "development",
+        "latest",
+        "production",
+        "staging"
+      ],
+      "type": "chat",
+      "lastConfig": {}
+    },
+    {
+      "name": "video_co_pilot_pw_products_guardrails",
+      "tags": [],
+      "lastUpdatedAt": "2026-03-10T08:53:26.119Z",
+      "versions": [
+        1
+      ],
+      "labels": [
+        "development",
+        "latest",
+        "production",
+        "staging"
+      ],
+      "type": "text",
+      "lastConfig": {}
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 100,
+    "totalPages": 1,
+    "totalItems": 15
+  },
+  "pagination": {
+    "page": 1,
+    "limit": 100,
+    "totalPages": 1,
+    "totalItems": 15
+  }
+}

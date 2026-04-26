@@ -1,0 +1,4 @@
+{
+  "data": [],
+  "note": "Blocked on FE event instrumentation. Skip until events land in astracdc.silver_fe_events (or whatever the chosen sink is)."
+}
