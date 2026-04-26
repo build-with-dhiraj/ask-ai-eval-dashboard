@@ -1,5 +1,3 @@
-import { Area, AreaChart, ResponsiveContainer } from 'recharts'
-
 type SparklineProps = {
   data: number[]
   color?: string
@@ -8,27 +6,22 @@ type SparklineProps = {
 }
 
 export function Sparkline({ data, color = 'oklch(0.65 0.19 280)', height = 32 }: SparklineProps) {
-  const points = data.map((v, i) => ({ i, v }))
+  const width = 120
+  const min = Math.min(...data)
+  const max = Math.max(...data)
+  const span = max - min || 1
+  const points = data.map((value, index) => {
+    const x = data.length <= 1 ? 0 : (index / (data.length - 1)) * width
+    const y = height - ((value - min) / span) * (height - 4) - 2
+    return [x, y] as const
+  })
+  const line = points.map(([x, y]) => `${x.toFixed(2)},${y.toFixed(2)}`).join(' ')
+  const area = `0,${height} ${line} ${width},${height}`
+
   return (
-    <div style={{ width: '100%', height }}>
-      <ResponsiveContainer>
-        <AreaChart data={points} margin={{ top: 2, right: 0, left: 0, bottom: 2 }}>
-          <defs>
-            <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor={color} stopOpacity={0.35} />
-              <stop offset="100%" stopColor={color} stopOpacity={0} />
-            </linearGradient>
-          </defs>
-          <Area
-            type="monotone"
-            dataKey="v"
-            stroke={color}
-            strokeWidth={1.5}
-            fill="url(#sparkFill)"
-            isAnimationActive={false}
-          />
-        </AreaChart>
-      </ResponsiveContainer>
-    </div>
+    <svg viewBox={`0 0 ${width} ${height}`} width="100%" height={height} role="img" aria-label="Trend sparkline">
+      <polygon points={area} fill={color} opacity={0.12} />
+      <polyline points={line} fill="none" stroke={color} strokeWidth="1.6" strokeLinejoin="round" strokeLinecap="round" />
+    </svg>
   )
 }

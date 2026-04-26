@@ -1,3 +1,6 @@
+import { useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
+import { FileUp } from 'lucide-react'
 import { Card, CardBody, CardHeader } from '@/components/Card'
 import { TrendChart } from '@/components/TrendChart'
 import { BehaviouralSignalCard } from '@/components/BehaviouralSignalCard'
@@ -17,6 +20,9 @@ import {
 
 export function Behavioural() {
   const behAnomalies = anomalies.filter((a) => a.layer === 'behavioural')
+  const researchInput = useRef<HTMLInputElement>(null)
+  const [researchFile, setResearchFile] = useState<string | null>(null)
+
   return (
     <div className="space-y-6">
       <div className="flex items-start justify-between gap-4">
@@ -34,6 +40,47 @@ export function Behavioural() {
           ]}
         />
       </div>
+
+      <Card>
+        <CardHeader
+          title="Student journey entry points"
+          hint="Behavioural metrics split into backend-derived signals we can light up now and instrumentation-required funnel steps."
+          action={
+            <div className="flex items-center gap-2">
+              <input
+                ref={researchInput}
+                type="file"
+                accept=".csv,text/csv"
+                className="hidden"
+                onChange={(event) => setResearchFile(event.target.files?.[0]?.name ?? null)}
+              />
+              <button
+                type="button"
+                onClick={() => researchInput.current?.click()}
+                className="inline-flex items-center gap-1.5 rounded border border-[var(--color-border)] bg-[var(--color-bg-elevated)] px-2 py-1 text-[11px] text-[var(--color-fg-muted)] transition-colors hover:text-[var(--color-fg)]"
+              >
+                <FileUp className="h-3 w-3" />
+                Upload User Research CSV
+              </button>
+              <Link
+                to="/student-voice"
+                className="inline-flex items-center rounded border border-[var(--color-border)] bg-[var(--color-bg-elevated)] px-2 py-1 text-[11px] text-[var(--color-fg-muted)] transition-colors hover:text-[var(--color-fg)]"
+              >
+                Open Student Voice
+              </Link>
+            </div>
+          }
+        />
+        <CardBody className="grid gap-3 md:grid-cols-3">
+          <BehaviourStat label="Backend-now signals" value="14" />
+          <BehaviourStat label="Instrumentation-required funnel" value="13" />
+          <BehaviourStat label="Research CSV" value={researchFile ? 'selected' : 'not uploaded'} />
+          <p className="md:col-span-3 text-xs leading-relaxed text-[var(--color-fg-muted)]">
+            First prompt, follow-up, feedback, transcript, annotation, lecture/OTT, hotspots, and high-cost low-CSAT can be built from backend data.
+            Impressions, CTA clicks, panel opens, typed-but-not-submitted, and abandonment require session/FE events.
+          </p>
+        </CardBody>
+      </Card>
 
       {/* Signals header with provenance */}
       <Card>

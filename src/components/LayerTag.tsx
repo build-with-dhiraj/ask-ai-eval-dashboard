@@ -37,6 +37,20 @@ const layerMeta: Record<Layer, { label: string; tone: string; bg: string; border
     border: 'border-[oklch(0.72_0.07_230_/_0.30)]',
     text: 'text-[oklch(0.80_0.06_230)]',
   },
+  experiments: {
+    label: 'Experiments',
+    tone: 'oklch(0.70 0.14 35)',
+    bg: 'bg-[oklch(0.70_0.14_35_/_0.10)]',
+    border: 'border-[oklch(0.70_0.14_35_/_0.30)]',
+    text: 'text-[oklch(0.82_0.12_35)]',
+  },
+  research: {
+    label: 'Student Voice',
+    tone: 'oklch(0.68 0.12 315)',
+    bg: 'bg-[oklch(0.68_0.12_315_/_0.10)]',
+    border: 'border-[oklch(0.68_0.12_315_/_0.30)]',
+    text: 'text-[oklch(0.82_0.10_315)]',
+  },
 }
 
 export function LayerTag({ layer, size = 'sm' }: { layer: Layer; size?: 'sm' | 'xs' }) {

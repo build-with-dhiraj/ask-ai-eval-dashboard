@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom'
-import { Activity, Sparkles, Footprints, Workflow, FileSearch, Gauge } from 'lucide-react'
+import { Activity, Sparkles, Footprints, Workflow, FileSearch, Gauge, FlaskConical, MessageSquareText, Image } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 type NavItem = {
@@ -7,29 +7,44 @@ type NavItem = {
   label: string
   icon: typeof Activity
   hint: string
-  layer?: 'engineering' | 'quality' | 'behavioural' | 'production-eval'
+  layer?: 'engineering' | 'quality' | 'behavioural' | 'production-eval' | 'experiments' | 'research'
 }
 
 const groups: { id: string; label: string; items: NavItem[] }[] = [
   {
-    id: 'pulse',
-    label: 'Pulse',
+    id: 'overview',
+    label: 'Overview',
     items: [{ to: '/', label: 'Pulse', icon: Activity, hint: '10s triage' }],
   },
   {
-    id: 'layers',
-    label: 'Layers',
+    id: 'student',
+    label: 'Student Journey',
     items: [
-      { to: '/engineering', label: 'Engineering', icon: Gauge, hint: 'Is the system healthy?', layer: 'engineering' },
-      { to: '/quality', label: 'Quality', icon: Sparkles, hint: 'Was the answer good?', layer: 'quality' },
       { to: '/behavioural', label: 'Behavioural', icon: Footprints, hint: 'What did students do?', layer: 'behavioural' },
-      { to: '/production-eval', label: 'Production Eval', icon: Workflow, hint: 'Is the loop closing?', layer: 'production-eval' },
+      { to: '/student-voice', label: 'Student Voice', icon: MessageSquareText, hint: 'What did students say?', layer: 'research' },
     ],
   },
   {
-    id: 'cross',
-    label: 'Cross',
-    items: [{ to: '/trace', label: 'Trace forensics', icon: FileSearch, hint: 'Live production traces' }],
+    id: 'quality',
+    label: 'Quality System',
+    items: [
+      { to: '/quality', label: 'Quality', icon: Sparkles, hint: 'Was the answer good?', layer: 'quality' },
+      { to: '/production-eval', label: 'Production Eval', icon: Workflow, hint: 'Is the loop closing?', layer: 'production-eval' },
+      { to: '/context-health', label: 'Context Health', icon: Image, hint: 'Did AI get the needed context?', layer: 'quality' },
+    ],
+  },
+  {
+    id: 'experiments',
+    label: 'Experiments',
+    items: [{ to: '/experiments', label: 'DS Experiments', icon: FlaskConical, hint: 'Ship, hold, rollback?', layer: 'experiments' }],
+  },
+  {
+    id: 'debug',
+    label: 'Debug / Ops',
+    items: [
+      { to: '/engineering', label: 'Cost + Latency', icon: Gauge, hint: 'Is the system healthy?', layer: 'engineering' },
+      { to: '/trace', label: 'Trace forensics', icon: FileSearch, hint: 'Debug one bad answer' },
+    ],
   },
 ]
 
@@ -38,6 +53,8 @@ const layerColor: Record<NonNullable<NavItem['layer']>, string> = {
   quality: 'oklch(0.72 0.18 145)',
   behavioural: 'oklch(0.78 0.15 78)',
   'production-eval': 'oklch(0.65 0.19 280)',
+  experiments: 'oklch(0.70 0.14 35)',
+  research: 'oklch(0.68 0.12 315)',
 }
 
 export function Sidebar() {

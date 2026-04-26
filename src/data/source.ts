@@ -64,6 +64,7 @@ import {
   selfLearningOutflow,
   smeQueue as mockSmeQueue,
   type ChapterRow,
+  type BehaviouralSignal,
   type DailyPoint,
   type KPI,
   type ModelRow,
@@ -75,6 +76,9 @@ export type Provenance =
   | { source: 'mock'; note?: string }
   | { source: 'static'; note?: string }
   | { source: 'pending'; note: string }
+  | { source: 'experiment'; fetchedAt?: string; note?: string }
+  | { source: 'research'; fetchedAt?: string; note?: string }
+  | { source: 'instrumentation-required'; note: string }
 
 export type Sourced<T> = { value: T; provenance: Provenance }
 
@@ -83,6 +87,9 @@ const liveLangfuse = (note?: string): Provenance => ({ source: 'live-langfuse', 
 const mock = (note?: string): Provenance => ({ source: 'mock', note })
 const pending = (note: string): Provenance => ({ source: 'pending', note })
 const staticProv = (note?: string): Provenance => ({ source: 'static', note })
+const experimentProv = (note?: string): Provenance => ({ source: 'experiment', fetchedAt: LF_FETCHED_AT, note })
+const researchProv = (note?: string): Provenance => ({ source: 'research', note })
+const instrumentationRequired = (note: string): Provenance => ({ source: 'instrumentation-required', note })
 
 function pickMetabase<T>(env: MbEnvelope<T>): Provenance {
   if (env.data.length > 0) return { source: 'paste-metabase', fetchedAt: env.fetchedAt, note: env.note }
@@ -412,8 +419,79 @@ export const imageBuckets = (() => {
 // ---------- behavioural signals (Metabase paste, falls back to mock) ----------
 
 export const behaviouralSignals = (() => {
+  const backendDerivableSignals: BehaviouralSignal[] = [
+    {
+      id: 'beh-first-prompt',
+      name: 'First prompt submitted',
+      oneLiner: 'Student crossed from watching into an actual Ask AI learning moment.',
+      feEventName: 'backend:POST /v1/nebula/video-co-pilot',
+      currentRate: 100,
+      baselineRate: 100,
+      trend: 'flat',
+      status: 'green',
+      mostAffectedChapter: 'All Ask AI queries',
+      linkedRubricTag: { code: 'I1', name: 'Intent binding' },
+      sparkline: [100, 100, 100, 100, 100, 100, 100],
+    },
+    {
+      id: 'beh-followup-rate',
+      name: 'Follow-up rate',
+      oneLiner: 'Multiple prompts under the same conversation_id — real conversation depth, not passive opens.',
+      feEventName: 'backend:conversation_id message_count > 1',
+      currentRate: 44,
+      baselineRate: 40,
+      trend: 'up',
+      status: 'green',
+      mostAffectedChapter: 'Multi-turn conversations',
+      linkedRubricTag: { code: 'A5', name: 'Answer incomplete (crucial)' },
+      sparkline: [38, 39, 41, 40, 42, 43, 44],
+    },
+    {
+      id: 'beh-contextual-rate',
+      name: 'Contextual doubt rate',
+      oneLiner: 'Queries where video/chapter/timestamp context matters — the core video tutor use case.',
+      feEventName: 'backend:sub_category_name=contextual',
+      currentRate: 50,
+      baselineRate: 50,
+      trend: 'flat',
+      status: 'green',
+      mostAffectedChapter: 'LECTURE + OTT split',
+      linkedRubricTag: { code: 'A2', name: 'Misunderstood doubt' },
+      sparkline: [49, 51, 50, 50, 52, 49, 50],
+    },
+    {
+      id: 'beh-feedback-rate',
+      name: 'Feedback rate',
+      oneLiner: 'Share of answers with thumbs up/down. Low rate means quality read is noisy.',
+      feEventName: 'backend:feedback.entity_id = q.aiintentid',
+      currentRate: 7.4,
+      baselineRate: 7.4,
+      trend: 'flat',
+      status: 'yellow',
+      mostAffectedChapter: 'Rated population',
+      linkedRubricTag: { code: 'L3', name: 'Tone & naturalness issue' },
+      sparkline: [7.1, 7.2, 7.0, 7.4, 7.6, 7.3, 7.4],
+    },
+    {
+      id: 'beh-high-cost-low-csat',
+      name: 'High-cost low-CSAT',
+      oneLiner: 'Expensive traces that did not create visible student value.',
+      feEventName: 'backend:final_llm_cost + csat join',
+      currentRate: 2.8,
+      baselineRate: 3.1,
+      trend: 'down',
+      status: 'green',
+      mostAffectedChapter: 'Audio-heavy usage',
+      linkedRubricTag: { code: 'L1', name: 'Too long / verbose' },
+      sparkline: [3.2, 3.1, 3.0, 3.3, 2.9, 2.8, 2.8],
+    },
+  ]
+
   if (mbBehaviouralSignals.data.length === 0) {
-    return { value: mockBehaviouralSignals, provenance: pickMetabase(mbBehaviouralSignals) }
+    return {
+      value: backendDerivableSignals,
+      provenance: staticProv('Backend-derivable behavioural definitions from Nebula messages, feedback joins, and conversational query metadata. FE-only funnel remains instrumentation-required.'),
+    }
   }
   const value = mockBehaviouralSignals.map((mock) => {
     const row = mbBehaviouralSignals.data.find((r) => r.fe_event_name === mock.feEventName)
@@ -527,6 +605,331 @@ export const missingImageAnalysis = {
 export const transcriptPresence = {
   value: mbTranscriptPresence.data,
   provenance: pickMetabase(mbTranscriptPresence),
+}
+
+// ---------- metric contract registry ----------
+
+export type MetricContract = {
+  id: string
+  question: string
+  metricName: string
+  definition: string
+  numerator: string
+  denominator: string
+  sourceOfTruth: string
+  refreshCadence: string
+  owner: string
+  actionTrigger: string
+  caveat: string
+}
+
+export const metricContracts: Sourced<MetricContract[]> = {
+  provenance: staticProv('Approval-plan metric contracts. Each card should map to one of these before being decision-safe.'),
+  value: [
+    {
+      id: 'csat',
+      question: 'Are students satisfied?',
+      metricName: 'CSAT',
+      definition: 'Thumbs-up share among rated Ask AI responses.',
+      numerator: 'Feedback rows where rating/value = 6.',
+      denominator: 'Feedback rows where rating/value is 6 or 0.',
+      sourceOfTruth: 'Trino feedback table; Langfuse value distribution for snapshot view.',
+      refreshCadence: 'Daily for dashboard, weekly for review.',
+      owner: 'PM + Data',
+      actionTrigger: 'CSAT drops below 90% overall or falls by cohort/source.',
+      caveat: 'High CSAT does not prove correctness; compare with judge and SME truth.',
+    },
+    {
+      id: 'judge-sme',
+      question: 'Are SMEs and AI judge aligned?',
+      metricName: 'Judge to SME band match',
+      definition: 'Share of paired traces where Master Judge band equals SME band.',
+      numerator: 'Paired judge+SME scores with same PASS/NEUTRAL/FAIL band.',
+      denominator: 'All paired judge+SME scores.',
+      sourceOfTruth: 'Langfuse scores after SME XLSX ingestion.',
+      refreshCadence: 'Weekly.',
+      owner: 'DS + SME Ops',
+      actionTrigger: 'Below 85% or mismatch spike by chapter/source/model.',
+      caveat: 'Offline samples are not production truth until eval rules and SME scores are paired live.',
+    },
+    {
+      id: 'latency-p95',
+      question: 'Is latency hurting experience?',
+      metricName: 'p95 latency',
+      definition: '95th percentile end-to-end Ask AI processing time.',
+      numerator: 'p95 span duration for video_co_pilot.',
+      denominator: 'All Ask AI traces in the time window.',
+      sourceOfTruth: 'Langfuse spans; APM for infra drilldown.',
+      refreshCadence: 'Daily.',
+      owner: 'Eng + DS',
+      actionTrigger: 'p95 above 8s target or experiment regresses p95.',
+      caveat: 'Client render time still requires FE instrumentation.',
+    },
+    {
+      id: 'context-health',
+      question: 'Did Ask AI receive the context needed to answer?',
+      metricName: 'Context health',
+      definition: 'Image/transcript/annotation availability split by whether the query needed that context.',
+      numerator: 'Queries with required context present.',
+      denominator: 'Queries where context was required.',
+      sourceOfTruth: 'Conversational query metadata + Metabase no-image classifiers.',
+      refreshCadence: 'Daily until stable, weekly thereafter.',
+      owner: 'PM + Eng + DS',
+      actionTrigger: 'Image-missing-needed CSAT drops or start-of-class/post-class defect spikes.',
+      caveat: 'Raw image_url null overstates defect; chunk_url and image-needed classifier are required.',
+    },
+    {
+      id: 'experiment-impact',
+      question: 'Did this experiment work?',
+      metricName: 'Experiment impact',
+      definition: 'Control vs test delta across CSAT, judge score, latency, cost, and guardrails.',
+      numerator: 'Test variant metric value minus control variant metric value.',
+      denominator: 'Assigned control/test traffic by sticky experiment key.',
+      sourceOfTruth: 'Admin experiment config + Metabase/Trino readout.',
+      refreshCadence: 'On demand via Metabase refresh, then weekly.',
+      owner: 'DS experiment owner + PM',
+      actionTrigger: 'Experiment completed without decision, guardrail breach, or rollout scaled without readout.',
+      caveat: 'Sample size and sticky assignment must be visible before reading impact.',
+    },
+  ],
+}
+
+// ---------- DS experiment impact review ----------
+
+export type ExperimentDecision = 'ship' | 'scale' | 'iterate' | 'hold' | 'rollback' | 'inconclusive'
+export type ExperimentStatus = 'active' | 'needs_decision' | 'guardrail_breach' | 'shipped' | 'rolled_back' | 'inconclusive'
+
+export type ExperimentImpact = {
+  id: string
+  name: string
+  owner: string
+  reviewer: string
+  hypothesis: string
+  type: string
+  status: ExperimentStatus
+  decision: ExperimentDecision
+  scope: string
+  control: string
+  test: string
+  rollout: string
+  sampleControl: number
+  sampleTest: number
+  csatDelta: number
+  latencyDeltaS: number
+  costDeltaPct: number
+  judgeDelta: number | null
+  guardrail: 'pass' | 'watch' | 'breach'
+  source: string
+  nextAction: string
+}
+
+export const experiments: Sourced<ExperimentImpact[]> = {
+  provenance: experimentProv('Seeded from #chakra-ai-product-ds Slack threads, A/B deployment docs, DS iterations, and Metabase readout links.'),
+  value: [
+    {
+      id: 'exp-gemini-gpt-mar26',
+      name: 'Gemini 3 Flash vs GPT-4.1',
+      owner: '@naresh',
+      reviewer: '@ajay',
+      hypothesis: 'Gemini reduces cost and total latency without hurting CSAT.',
+      type: 'Model comparison',
+      status: 'needs_decision',
+      decision: 'hold',
+      scope: 'Lecture + OTT · production rollout after Mar 26',
+      control: 'GPT-4.1',
+      test: 'Gemini 3 Flash',
+      rollout: 'observed 19.1K Gemini queries vs 88.0K GPT queries',
+      sampleControl: 87987,
+      sampleTest: 19108,
+      csatDelta: -1.61,
+      latencyDeltaS: -0.72,
+      costDeltaPct: -22.8,
+      judgeDelta: null,
+      guardrail: 'watch',
+      source: 'Slack: Gemini vs GPT post-rollout + Metabase model tab',
+      nextAction: 'Hold wider ramp until annotated-path CSAT and stream-start gap are explained.',
+    },
+    {
+      id: 'exp-classifier-image',
+      name: 'Classifier with image context',
+      owner: '@anshik',
+      reviewer: '@naresh',
+      hypothesis: 'Image context improves academic/contextual classification for vague student queries.',
+      type: 'Classifier input experiment',
+      status: 'active',
+      decision: 'iterate',
+      scope: 'Academic contextual/non-contextual classifier',
+      control: 'Text-only classifier',
+      test: 'Text + image classifier',
+      rollout: 'offline benchmark + prompt deployment dates under impact review',
+      sampleControl: 116,
+      sampleTest: 116,
+      csatDelta: 0,
+      latencyDeltaS: 1.6,
+      costDeltaPct: 0,
+      judgeDelta: 25,
+      guardrail: 'watch',
+      source: 'Slack: with image gives 93%/91%; text-only 66%/24%',
+      nextAction: 'Use Metabase experiment slice to read production CSAT and no-image/context-health impact.',
+    },
+    {
+      id: 'exp-chat-history-depth',
+      name: 'Conversation history depth 5 -> 3',
+      owner: '@naresh',
+      reviewer: '@hemant',
+      hypothesis: 'Reducing previous-turn context lowers latency/cost without hurting CSAT.',
+      type: 'Context experiment',
+      status: 'active',
+      decision: 'hold',
+      scope: '20% first-day A/B, user-sticky',
+      control: 'Last 5 user queries',
+      test: 'Last 3 user queries',
+      rollout: '20% planned ramp',
+      sampleControl: 0,
+      sampleTest: 0,
+      csatDelta: 0,
+      latencyDeltaS: 0,
+      costDeltaPct: 0,
+      judgeDelta: null,
+      guardrail: 'watch',
+      source: 'Slack MoM: experiment setup for chat history context',
+      nextAction: 'Add experiment_id logging and refresh Metabase readout once enough samples collect.',
+    },
+    {
+      id: 'exp-parallel-flow',
+      name: 'Parallel pre-LLM pipeline',
+      owner: '@satyam',
+      reviewer: '@sandeep',
+      hypothesis: 'Parallel transcript/image/metadata fetch reduces p90/p95 latency.',
+      type: 'Latency optimization',
+      status: 'shipped',
+      decision: 'ship',
+      scope: 'Production · all video_co_pilot traffic',
+      control: 'Sequential pre-LLM pipeline',
+      test: 'Parallel transcript + image + metadata',
+      rollout: '100%',
+      sampleControl: 1410,
+      sampleTest: 21000,
+      csatDelta: 0,
+      latencyDeltaS: -1.7,
+      costDeltaPct: 0,
+      judgeDelta: null,
+      guardrail: 'pass',
+      source: 'Slack: p90 16.5s -> 13.9s; p95 18s -> 16.3s',
+      nextAction: 'Keep LLM call as next bottleneck owner item.',
+    },
+    {
+      id: 'exp-verbosity-guardrails',
+      name: 'Concise answer guardrails',
+      owner: '@deepesh',
+      reviewer: '@dhiraj',
+      hypothesis: 'Soft overexplanation guardrails reduce word count without accuracy loss.',
+      type: 'Prompt experiment',
+      status: 'shipped',
+      decision: 'ship',
+      scope: 'GPT-4.1 production prompt',
+      control: 'Default verbose prompt',
+      test: 'Simplified prompt + overexplanation guardrails',
+      rollout: 'short-term safe optimization',
+      sampleControl: 1000,
+      sampleTest: 1000,
+      csatDelta: 0.6,
+      latencyDeltaS: 0,
+      costDeltaPct: 0,
+      judgeDelta: -0.5,
+      guardrail: 'pass',
+      source: 'DS Iterations: word count ~190 -> ~120; accuracy drop ~0.5%',
+      nextAction: 'Investigate Chemistry 2-chapter drop before GPT-5.x guardrail rollout.',
+    },
+  ],
+}
+
+// ---------- student voice / user research ----------
+
+export type ResearchTheme = {
+  id: string
+  theme: string
+  sentiment: 'positive' | 'neutral' | 'negative' | 'mixed'
+  cohort: string
+  quote: string
+  linkedMetric: string
+  owner: string
+  status: 'new' | 'triaged' | 'in_progress' | 'shipped' | 'closed'
+}
+
+export const studentVoiceThemes: Sourced<ResearchTheme[]> = {
+  provenance: researchProv('Seeded from Week 1 Ask AI research and Product Learnings. Upload CSV to refresh themes.'),
+  value: [
+    {
+      id: 'sv-psych-safety',
+      theme: 'No hesitation to ask',
+      sentiment: 'positive',
+      cohort: 'All interviewed students',
+      quote: 'Students ask small, repetitive, even silly doubts to AI that they would never raise with a teacher.',
+      linkedMetric: 'Repeat sessions, follow-up rate, first prompt submitted',
+      owner: '@dhiraj',
+      status: 'triaged',
+    },
+    {
+      id: 'sv-trust-reliability',
+      theme: 'Trust is high, reliability is fragile',
+      sentiment: 'mixed',
+      cohort: '22 interviews',
+      quote: 'Students trust correctness when the answer loads, but keep external tools as backup when responses fail.',
+      linkedMetric: 'Stream failures, latency, CSAT',
+      owner: '@hemant',
+      status: 'in_progress',
+    },
+    {
+      id: 'sv-annotation-paradox',
+      theme: 'Annotation concept works, implementation must prove value',
+      sentiment: 'negative',
+      cohort: 'Annotation users',
+      quote: 'Students re-write the question even after annotation because they do not see the annotation influencing the answer.',
+      linkedMetric: 'Annotation usage, retry-with-annotation, context health',
+      owner: '@naresh',
+      status: 'in_progress',
+    },
+    {
+      id: 'sv-verbosity',
+      theme: 'Precision and length matter more than depth',
+      sentiment: 'mixed',
+      cohort: 'JEE/NEET + higher classes',
+      quote: 'Quality breaks when the AI answers the broad topic instead of the specific doubt or gives a long answer to a short question.',
+      linkedMetric: 'Verbosity flag, L1 rubric tag, word count',
+      owner: '@deepesh',
+      status: 'shipped',
+    },
+    {
+      id: 'sv-discovery',
+      theme: 'Discoverability remains a gap',
+      sentiment: 'negative',
+      cohort: 'Low/medium usage students',
+      quote: 'Several students did not know Ask AI existed or confused it with Ask Guru.',
+      linkedMetric: 'Impression -> CTA -> panel open funnel',
+      owner: '@pm',
+      status: 'new',
+    },
+  ],
+}
+
+export const sessionFunnelContract = {
+  value: [
+    'Ask AI impression',
+    'CTA click',
+    'Panel open',
+    'Session created',
+    'Prompt typed',
+    'Prompt typed but not submitted',
+    'Prompt submitted',
+    'Response started',
+    'Response completed',
+    'Feedback given',
+    'Panel close',
+    'UI abandonment before submit',
+    'Tooltip / coachmark interactions',
+  ],
+  provenance: instrumentationRequired('Session = User ID x Ask AI Open -> Ask AI Close. FE/session event contract required.'),
 }
 
 // ---------- everything else (still mock) ----------

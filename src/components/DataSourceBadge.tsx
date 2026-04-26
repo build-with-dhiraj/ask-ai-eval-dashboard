@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { Database, ClipboardPaste, Beaker, Pause, Lock } from 'lucide-react'
+import { Database, ClipboardPaste, Beaker, Pause, Lock, FlaskConical, MessageSquareText, RadioTower } from 'lucide-react'
 import type { Provenance } from '@/data/source'
 import { cn } from '@/lib/utils'
 
@@ -37,6 +37,24 @@ const meta: Record<
     tone: 'border-[var(--color-border)] bg-[var(--color-bg-elevated)] text-[var(--color-fg-muted)]',
     icon: Lock,
   },
+  experiment: {
+    label: 'EXPERIMENT',
+    longLabel: 'Experiment · config + readout',
+    tone: 'border-[oklch(0.70_0.14_35_/_0.30)] bg-[oklch(0.70_0.14_35_/_0.10)] text-[oklch(0.82_0.12_35)]',
+    icon: FlaskConical,
+  },
+  research: {
+    label: 'RESEARCH',
+    longLabel: 'Student research upload',
+    tone: 'border-[oklch(0.68_0.12_315_/_0.30)] bg-[oklch(0.68_0.12_315_/_0.10)] text-[oklch(0.82_0.10_315)]',
+    icon: MessageSquareText,
+  },
+  'instrumentation-required': {
+    label: 'INSTRUMENTATION REQUIRED',
+    longLabel: 'Instrumentation required',
+    tone: 'border-[var(--color-warning)]/30 bg-[var(--color-warning)]/10 text-[var(--color-warning)]',
+    icon: RadioTower,
+  },
 }
 
 export function DataSourceBadge({
@@ -60,10 +78,7 @@ export function DataSourceBadge({
     return () => document.removeEventListener('mousedown', onDoc)
   }, [open])
 
-  const fetchedAt =
-    provenance.source === 'live-langfuse' || provenance.source === 'paste-metabase'
-      ? provenance.fetchedAt
-      : undefined
+  const fetchedAt = 'fetchedAt' in provenance ? provenance.fetchedAt : undefined
 
   return (
     <span ref={wrap} className="relative inline-flex">

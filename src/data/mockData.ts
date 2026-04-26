@@ -9,7 +9,7 @@
 
 export type Trend = 'up' | 'down' | 'flat'
 export type StatusColor = 'green' | 'yellow' | 'red'
-export type Layer = 'engineering' | 'behavioural' | 'quality' | 'production-eval' | 'models'
+export type Layer = 'engineering' | 'behavioural' | 'quality' | 'production-eval' | 'models' | 'experiments' | 'research'
 
 export type KPI = {
   id: string

@@ -12,9 +12,12 @@ import { DataSourceBadge } from '@/components/DataSourceBadge'
 import {
   alertProvenance,
   dailyTrend,
+  experiments,
+  metricContracts,
   productionKPIs,
   rubric,
   rubricBreakdown,
+  studentVoiceThemes,
 } from '@/data/source'
 import { Link } from 'react-router-dom'
 
@@ -32,6 +35,39 @@ export function Pulse() {
       </div>
 
       <SnapshotBanner />
+
+      <Card>
+        <CardHeader
+          title="Ask AI health: Needs attention"
+          hint="New here? Start with the role path that matches your job. Deep data is preserved, but the first read is plain English."
+          action={<DataSourceBadge provenance={metricContracts.provenance} />}
+        />
+        <CardBody className="grid gap-3 lg:grid-cols-[1.3fr_1fr]">
+          <div className="grid gap-2 md:grid-cols-3">
+            <RolePath title="Leadership" path="Pulse → Needs Decision → Experiments" to="/experiments" />
+            <RolePath title="PM" path="Pulse → Experiments → Behavioural → Student Voice" to="/student-voice" />
+            <RolePath title="DS / Eng" path="Quality → Experiments → Trace" to="/trace" />
+          </div>
+          <div className="rounded-md border border-[var(--color-border)] bg-[var(--color-bg-elevated)] p-3">
+            <div className="text-[10px] uppercase tracking-wider text-[var(--color-fg-subtle)]">This week’s so what</div>
+            <p className="mt-1 text-sm leading-relaxed text-[var(--color-fg)]">
+              CSAT is strong, but eval governance is not closed: production judge rules are still unwired, judge-SME match is below target,
+              and {experiments.value.filter((e) => e.status === 'needs_decision' || e.status === 'active').length} DS experiment(s) need impact review.
+            </p>
+            <div className="mt-3 flex flex-wrap gap-2 text-[11px]">
+              <Link to="/experiments" className="rounded border border-[var(--color-border)] bg-[var(--color-bg)] px-2 py-1 text-[var(--color-fg-muted)] hover:text-[var(--color-fg)]">
+                Open experiments
+              </Link>
+              <Link to="/student-voice" className="rounded border border-[var(--color-border)] bg-[var(--color-bg)] px-2 py-1 text-[var(--color-fg-muted)] hover:text-[var(--color-fg)]">
+                Open student voice
+              </Link>
+              <Link to="/production-eval" className="rounded border border-[var(--color-border)] bg-[var(--color-bg)] px-2 py-1 text-[var(--color-fg-muted)] hover:text-[var(--color-fg)]">
+                Open eval loop
+              </Link>
+            </div>
+          </div>
+        </CardBody>
+      </Card>
 
       {/* Layer status — the 10s answer */}
       <LayerStatusGrid />
@@ -102,6 +138,57 @@ export function Pulse() {
         </Card>
       </div>
 
+      <div className="grid gap-4 lg:grid-cols-2">
+        <Card>
+          <CardHeader
+            title="Experiments needing decision"
+            hint="Every DS experiment should end in ship, scale, iterate, hold, rollback, or inconclusive."
+            action={<DataSourceBadge provenance={experiments.provenance} />}
+          />
+          <CardBody className="space-y-2">
+            {experiments.value
+              .filter((e) => e.status === 'needs_decision' || e.status === 'active' || e.status === 'guardrail_breach')
+              .slice(0, 4)
+              .map((e) => (
+                <Link
+                  key={e.id}
+                  to="/experiments"
+                  className="block rounded-md border border-[var(--color-border)] bg-[var(--color-bg-elevated)] px-3 py-2 transition-colors hover:bg-[var(--color-bg-card-hover)]"
+                >
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="text-sm font-medium text-[var(--color-fg)]">{e.name}</span>
+                    <span className="tabular text-[11px] text-[var(--color-fg-muted)]">{e.csatDelta > 0 ? '+' : ''}{e.csatDelta.toFixed(2)}pp CSAT</span>
+                  </div>
+                  <p className="mt-1 text-[11px] leading-relaxed text-[var(--color-fg-muted)]">{e.nextAction}</p>
+                </Link>
+              ))}
+          </CardBody>
+        </Card>
+
+        <Card>
+          <CardHeader
+            title="Student Voice this week"
+            hint="Qualitative themes should connect to a metric or owner action."
+            action={<DataSourceBadge provenance={studentVoiceThemes.provenance} />}
+          />
+          <CardBody className="space-y-2">
+            {studentVoiceThemes.value.slice(0, 4).map((theme) => (
+              <Link
+                key={theme.id}
+                to="/student-voice"
+                className="block rounded-md border border-[var(--color-border)] bg-[var(--color-bg-elevated)] px-3 py-2 transition-colors hover:bg-[var(--color-bg-card-hover)]"
+              >
+                <div className="flex items-center justify-between gap-3">
+                  <span className="text-sm font-medium text-[var(--color-fg)]">{theme.theme}</span>
+                  <span className="text-[10px] uppercase tracking-wider text-[var(--color-fg-subtle)]">{theme.status}</span>
+                </div>
+                <p className="mt-1 line-clamp-2 text-[11px] leading-relaxed text-[var(--color-fg-muted)]">{theme.quote}</p>
+              </Link>
+            ))}
+          </CardBody>
+        </Card>
+      </div>
+
       {/* Top failure modes — rubric snippet */}
       <Card>
         <CardHeader
@@ -166,5 +253,17 @@ function Legend({ color, label, dashed = false }: { color: string; label: string
       />
       {label}
     </span>
+  )
+}
+
+function RolePath({ title, path, to }: { title: string; path: string; to: string }) {
+  return (
+    <Link
+      to={to}
+      className="rounded-md border border-[var(--color-border)] bg-[var(--color-bg-elevated)] p-3 transition-colors hover:bg-[var(--color-bg-card-hover)]"
+    >
+      <div className="text-sm font-medium text-[var(--color-fg)]">{title}</div>
+      <div className="mt-1 text-[11px] leading-relaxed text-[var(--color-fg-muted)]">{path}</div>
+    </Link>
   )
 }

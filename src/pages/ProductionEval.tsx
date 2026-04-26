@@ -11,6 +11,7 @@ import {
   judgeRunsProvenance,
   langfuseCatalogue,
   langfuseCatalogueProvenance,
+  metricContracts,
   sampleRunStatus,
   sampleRunStatusProvenance,
   selfLearningOutflow,
@@ -86,6 +87,38 @@ export function ProductionEval() {
             tone="ok"
           />
         </CardBody>
+      </Card>
+
+      <Card>
+        <CardHeader
+          title="Metric contract registry"
+          hint="Every decision-safe card needs a question, denominator, source of truth, owner, cadence, and action trigger."
+          action={<DataSourceBadge provenance={metricContracts.provenance} />}
+        />
+        <div className="overflow-x-auto">
+          <table className="w-full text-sm">
+            <thead>
+              <tr className="border-b border-[var(--color-border)] text-left text-[10px] uppercase tracking-wider text-[var(--color-fg-subtle)]">
+                <th className="px-5 py-3 font-medium">Question</th>
+                <th className="px-2 py-3 font-medium">Metric</th>
+                <th className="px-2 py-3 font-medium">Denominator</th>
+                <th className="px-2 py-3 font-medium">Owner</th>
+                <th className="px-5 py-3 font-medium">Action trigger</th>
+              </tr>
+            </thead>
+            <tbody>
+              {metricContracts.value.map((metric) => (
+                <tr key={metric.id} className="border-b border-[var(--color-border)] last:border-b-0 hover:bg-[var(--color-bg-card-hover)]">
+                  <td className="px-5 py-3 text-[var(--color-fg)]">{metric.question}</td>
+                  <td className="px-2 py-3 text-[var(--color-fg-muted)]">{metric.metricName}</td>
+                  <td className="px-2 py-3 text-[11px] text-[var(--color-fg-muted)]">{metric.denominator}</td>
+                  <td className="px-2 py-3 text-[var(--color-fg-muted)]">{metric.owner}</td>
+                  <td className="px-5 py-3 text-[11px] text-[var(--color-fg-muted)]">{metric.actionTrigger}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </Card>
 
       {/* Sampling pipeline */}
