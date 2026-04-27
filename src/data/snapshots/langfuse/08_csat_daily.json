@@ -1,14 +1,9 @@
 {
   "data": [
     {
-      "time_dimension": "2026-04-12",
-      "count_count": "554",
-      "avg_value": 3.4386281588447654
-    },
-    {
       "time_dimension": "2026-04-13",
-      "count_count": "9176",
-      "avg_value": 3.300675675675676
+      "count_count": "8873",
+      "avg_value": 3.286712498591232
     },
     {
       "time_dimension": "2026-04-14",
@@ -72,8 +67,13 @@
     },
     {
       "time_dimension": "2026-04-26",
-      "count_count": "8558",
-      "avg_value": 3.2040196307548494
+      "count_count": "9282",
+      "avg_value": 3.181318681318681
+    },
+    {
+      "time_dimension": "2026-04-27",
+      "count_count": "401",
+      "avg_value": 3.396508728179551
     }
   ]
 }

@@ -2,8 +2,8 @@
   "data": [
     {
       "name": "csat",
-      "count_count": "265740",
-      "avg_value": 3.300974636863099
+      "count_count": "266865",
+      "avg_value": 3.3000655762276807
     },
     {
       "name": "final_score",
@@ -73,7 +73,7 @@
     {
       "name": "overall_score",
       "count_count": "1095",
-      "avg_value": 2.872073059360731
+      "avg_value": 2.87207305936073
     },
     {
       "name": "D1",
@@ -158,7 +158,7 @@
     {
       "name": "extract_overall_score_5d",
       "count_count": "140",
-      "avg_value": 4.051857142857143
+      "avg_value": 4.051857142857144
     },
     {
       "name": "Hallucination",

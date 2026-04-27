@@ -12,13 +12,14 @@ import { DataSourceBadge } from '@/components/DataSourceBadge'
 import {
   anomalies,
   behaviouralSignals,
-  dailyTrend,
   missingImageAnalysis,
   promptTrainingFeedback,
   promptTrainingProvenance,
 } from '@/data/source'
+import { useSupabaseDailyTrend } from '@/data/supabaseSource'
 
 export function Behavioural() {
+  const dailyTrend = useSupabaseDailyTrend()
   const behAnomalies = anomalies.filter((a) => a.layer === 'behavioural')
   const researchInput = useRef<HTMLInputElement>(null)
   const [researchFile, setResearchFile] = useState<string | null>(null)

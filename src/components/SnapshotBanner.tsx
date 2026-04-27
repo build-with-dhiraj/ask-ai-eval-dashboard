@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Database, RefreshCcw } from 'lucide-react'
-import { snapshotMeta } from '@/data/source'
+import { useSupabaseSnapshotMeta } from '@/data/supabaseSource'
 
 export function SnapshotBanner() {
-  const fetched = useMemo(() => new Date(snapshotMeta.fetchedAt), [])
+  const snapshot = useSupabaseSnapshotMeta()
+  const fetched = useMemo(() => new Date(snapshot.value.fetchedAt), [snapshot.value.fetchedAt])
   const fmt = fetched.toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })
   const [ageH, setAgeH] = useState<number | null>(null)
   useEffect(() => {
@@ -29,7 +30,7 @@ export function SnapshotBanner() {
       <span className="tabular">{ageLabel}</span>
       <span className="ml-auto inline-flex items-center gap-1 text-[10px] uppercase tracking-wider text-[var(--color-fg-subtle)]">
         <RefreshCcw className="h-3 w-3" />
-        npm run lf:fetch to refresh
+        Supabase cron refresh
       </span>
     </div>
   )

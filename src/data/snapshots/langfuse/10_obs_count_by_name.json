@@ -2,135 +2,135 @@
   "data": [
     {
       "name": "video_co_pilot",
-      "count_count": "2243738"
+      "count_count": "2247873"
     },
     {
       "name": "video_co_pilot_endpoint",
-      "count_count": "1138114"
+      "count_count": "1140217"
     },
     {
       "name": "generate_co_pilot_response",
-      "count_count": "1133047"
+      "count_count": "1135150"
     },
     {
       "name": "video_co_pilot_stream",
-      "count_count": "1133032"
+      "count_count": "1135135"
     },
     {
       "name": "save_ai_response",
-      "count_count": "1118840"
+      "count_count": "1120901"
     },
     {
       "name": "AzureChatOpenAI",
-      "count_count": "1095855"
+      "count_count": "1098415"
     },
     {
       "name": "stream_onboarding_response",
-      "count_count": "1035832"
+      "count_count": "1037136"
     },
     {
       "name": "crop_and_upload_image",
-      "count_count": "615103"
+      "count_count": "616555"
     },
     {
       "name": "classify_doubt",
-      "count_count": "614438"
+      "count_count": "615887"
     },
     {
       "name": "get_chat_prompt_template",
-      "count_count": "608863"
+      "count_count": "610299"
     },
     {
       "name": "gather_prompt_metadata",
-      "count_count": "608863"
+      "count_count": "610299"
     },
     {
       "name": "_retry_chain_stream",
-      "count_count": "608647"
+      "count_count": "610083"
     },
     {
       "name": "fetch_ott_transcript",
-      "count_count": "547447"
+      "count_count": "549395"
     },
     {
       "name": "ChatPromptTemplate",
-      "count_count": "487067"
+      "count_count": "488190"
     },
     {
       "name": "RunnableSequence",
-      "count_count": "486982"
+      "count_count": "488105"
     },
     {
       "name": "fetch_transcript",
-      "count_count": "433750"
+      "count_count": "435182"
     },
     {
       "name": "run_academic_tool",
-      "count_count": "410223"
+      "count_count": "411334"
     },
     {
       "name": "stream_audio_enabled_flow",
-      "count_count": "329267"
+      "count_count": "330007"
     },
     {
       "name": "stream_text_only_flow",
-      "count_count": "256621"
+      "count_count": "257274"
     },
     {
       "name": "run_non_academic_tool",
-      "count_count": "145681"
+      "count_count": "145867"
     },
     {
       "name": "astream",
-      "count_count": "123172"
+      "count_count": "123486"
     },
     {
       "name": "AsyncGenerateContentStream",
-      "count_count": "120224"
+      "count_count": "120524"
     },
     {
       "name": "get_product_rag_context",
-      "count_count": "36097"
+      "count_count": "36182"
     },
     {
       "name": "stream_co_pilot_llm_response",
-      "count_count": "36097"
+      "count_count": "36182"
     },
     {
       "name": "stream_product_json_flow",
-      "count_count": "22770"
-    },
-    {
-      "name": "tts_stream",
-      "count_count": "1933"
+      "count_count": "22813"
     },
     {
       "name": "AsyncCaches.create",
-      "count_count": "1871"
+      "count_count": "2064"
+    },
+    {
+      "name": "tts_stream",
+      "count_count": "1937"
     },
     {
       "name": "ai_tutor",
-      "count_count": "807"
+      "count_count": "808"
     },
     {
       "name": "ai_tutor_endpoint",
-      "count_count": "807"
+      "count_count": "808"
     },
     {
       "name": "get_recent_history",
-      "count_count": "806"
+      "count_count": "807"
     },
     {
       "name": "stream_tutor_response",
-      "count_count": "692"
+      "count_count": "693"
     },
     {
       "name": "add_message",
-      "count_count": "687"
+      "count_count": "688"
     },
     {
       "name": "ai_tutor_stream",
-      "count_count": "391"
+      "count_count": "392"
     },
     {
       "name": "ai_tutor_stream_v4",

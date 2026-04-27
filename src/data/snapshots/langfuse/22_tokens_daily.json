@@ -1,18 +1,11 @@
 {
   "data": [
     {
-      "time_dimension": "2026-04-12",
-      "sum_inputTokens": "20348534",
-      "sum_outputTokens": "789085",
-      "sum_totalTokens": "21137619",
-      "count_count": "3547"
-    },
-    {
       "time_dimension": "2026-04-13",
-      "sum_inputTokens": "321606629",
-      "sum_outputTokens": "11963769",
-      "sum_totalTokens": "333570398",
-      "count_count": "61136"
+      "sum_inputTokens": "309653823",
+      "sum_outputTokens": "11487360",
+      "sum_totalTokens": "321141183",
+      "count_count": "59110"
     },
     {
       "time_dimension": "2026-04-14",
@@ -100,10 +93,17 @@
     },
     {
       "time_dimension": "2026-04-26",
-      "sum_inputTokens": "358260450",
-      "sum_outputTokens": "12974251",
-      "sum_totalTokens": "371234701",
-      "count_count": "60439"
+      "sum_inputTokens": "393329098",
+      "sum_outputTokens": "14282187",
+      "sum_totalTokens": "407611285",
+      "count_count": "66245"
+    },
+    {
+      "time_dimension": "2026-04-27",
+      "sum_inputTokens": "15675238",
+      "sum_outputTokens": "592172",
+      "sum_totalTokens": "16267410",
+      "count_count": "2627"
     }
   ]
 }

@@ -5,10 +5,13 @@ import { LinkedToolsStrip } from '@/components/LinkedToolsStrip'
 import { PageHeader } from '@/components/PageHeader'
 import { DataSourceBadge } from '@/components/DataSourceBadge'
 import { LayerTag } from '@/components/LayerTag'
-import { recentLiveTraces, snapshotMeta, type ExtractedTrace } from '@/data/source'
+import type { ExtractedTrace } from '@/data/source'
+import { useSupabaseRecentLiveTraces, useSupabaseSnapshotMeta } from '@/data/supabaseSource'
 
 export function Trace() {
-  const [selectedId, setSelectedId] = useState<string | null>(recentLiveTraces.value[0]?.id ?? null)
+  const recentLiveTraces = useSupabaseRecentLiveTraces()
+  const snapshotMeta = useSupabaseSnapshotMeta()
+  const [selectedId, setSelectedId] = useState<string | null>(null)
   const [filter, setFilter] = useState('')
 
   const traces = useMemo(() => {
@@ -21,7 +24,7 @@ export function Trace() {
         (t.chapter ?? '').toLowerCase().includes(q) ||
         (t.subject ?? '').toLowerCase().includes(q),
     )
-  }, [filter])
+  }, [filter, recentLiveTraces.value])
 
   const selected = traces.find((t) => t.id === selectedId) ?? traces[0] ?? null
 
@@ -30,7 +33,7 @@ export function Trace() {
       <div className="flex items-start justify-between gap-4">
         <PageHeader
           title="Trace forensics"
-          sub={`Live production traces — last 24h. Pulled from Langfuse via npm run lf:fetch.`}
+          sub="Live production traces — last 24h. Refreshed from Langfuse by Supabase cron."
         />
         <LinkedToolsStrip
           context="Trace drill-out"
@@ -52,7 +55,7 @@ export function Trace() {
         <Card>
           <CardHeader
             title={`${traces.length} live traces`}
-            hint={`Snapshot: ${new Date(snapshotMeta.fetchedAt).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })}`}
+            hint={`Snapshot: ${new Date(snapshotMeta.value.fetchedAt).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })}`}
             action={<DataSourceBadge provenance={recentLiveTraces.provenance} />}
           />
           <div className="border-b border-[var(--color-border)] px-3 py-2">

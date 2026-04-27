@@ -10,83 +10,83 @@
     },
     {
       "name": "stream_tutor_response",
-      "p50_latency": 11487,
-      "p90_latency": 17583.3,
-      "p95_latency": 18969.149999999994,
-      "p99_latency": 24365.62000000003,
-      "count_count": "692"
+      "p50_latency": 11479,
+      "p90_latency": 17580.600000000002,
+      "p95_latency": 18964.8,
+      "p99_latency": 24356.44000000004,
+      "count_count": "693"
     },
     {
       "name": "ai_tutor_stream",
-      "p50_latency": 9661,
-      "p90_latency": 16105,
-      "p95_latency": 18248,
-      "p99_latency": 27868.500000000007,
-      "count_count": "391"
+      "p50_latency": 9661.5,
+      "p90_latency": 16100.500000000002,
+      "p95_latency": 18247.5,
+      "p99_latency": 27866.149999999994,
+      "count_count": "392"
     },
     {
       "name": "run_academic_tool",
-      "p50_latency": 7713.5,
-      "p90_latency": 12262.400000000001,
-      "p95_latency": 14140.8,
-      "p99_latency": 19811.22000000001,
-      "count_count": "410223"
+      "p50_latency": 7772,
+      "p90_latency": 12391,
+      "p95_latency": 14388.349999999999,
+      "p99_latency": 20296.350000000002,
+      "count_count": "411334"
     },
     {
       "name": "RunnableSequence",
-      "p50_latency": 6750,
-      "p90_latency": 11897.600000000002,
-      "p95_latency": 13563.349999999995,
-      "p99_latency": 19492.29000000001,
-      "count_count": "486982"
+      "p50_latency": 6708,
+      "p90_latency": 11694.9,
+      "p95_latency": 13458.999999999996,
+      "p99_latency": 19066.980000000018,
+      "count_count": "488105"
     },
     {
       "name": "AsyncGenerateContentStream",
-      "p50_latency": 5419,
-      "p90_latency": 8057.800000000001,
-      "p95_latency": 9061.849999999999,
-      "p99_latency": 13731.690000000006,
-      "count_count": "120224"
+      "p50_latency": 5488.5,
+      "p90_latency": 8123.800000000001,
+      "p95_latency": 9187.05,
+      "p99_latency": 13603.36,
+      "count_count": "120524"
     },
     {
       "name": "run_non_academic_tool",
-      "p50_latency": 3150,
-      "p90_latency": 5770.700000000002,
-      "p95_latency": 6866.45,
-      "p99_latency": 9705.140000000007,
-      "count_count": "145681"
+      "p50_latency": 3167,
+      "p90_latency": 5794.500000000003,
+      "p95_latency": 6970.249999999999,
+      "p99_latency": 9659.18,
+      "count_count": "145867"
     },
     {
       "name": "AzureChatOpenAI",
-      "p50_latency": 3016,
-      "p90_latency": 9648.700000000003,
-      "p95_latency": 11513.9,
-      "p99_latency": 16646.63,
-      "count_count": "1095855"
+      "p50_latency": 3050,
+      "p90_latency": 9532.600000000002,
+      "p95_latency": 11343.8,
+      "p99_latency": 16281,
+      "count_count": "1098415"
     },
     {
       "name": "AsyncCaches.create",
-      "p50_latency": 2964,
-      "p90_latency": 4171,
-      "p95_latency": 7868,
-      "p99_latency": 14946.699999999986,
-      "count_count": "1871"
+      "p50_latency": 2956.5,
+      "p90_latency": 3997.7000000000003,
+      "p95_latency": 7016.549999999959,
+      "p99_latency": 14444.249999999996,
+      "count_count": "2064"
     },
     {
       "name": "tts_stream",
-      "p50_latency": 2538,
-      "p90_latency": 4259.8,
-      "p95_latency": 4862.5999999999985,
-      "p99_latency": 7170.960000000004,
-      "count_count": "1933"
+      "p50_latency": 2535,
+      "p90_latency": 4259.4,
+      "p95_latency": 4859.799999999997,
+      "p99_latency": 7169.0799999999945,
+      "count_count": "1937"
     },
     {
       "name": "classify_doubt",
-      "p50_latency": 2491,
-      "p90_latency": 3198,
-      "p95_latency": 3487.45,
-      "p99_latency": 4348.09,
-      "count_count": "614438"
+      "p50_latency": 2508.5,
+      "p90_latency": 3196,
+      "p95_latency": 3471,
+      "p99_latency": 4450.080000000002,
+      "count_count": "615887"
     },
     {
       "name": "tts_generate",
@@ -98,19 +98,19 @@
     },
     {
       "name": "add_message",
-      "p50_latency": 1411,
-      "p90_latency": 2610.5999999999995,
-      "p95_latency": 3270.7999999999993,
-      "p99_latency": 7159.139999999999,
-      "count_count": "687"
+      "p50_latency": 1412,
+      "p90_latency": 2609.2000000000007,
+      "p95_latency": 3270.0999999999995,
+      "p99_latency": 7158.63,
+      "count_count": "688"
     },
     {
       "name": "get_product_rag_context",
-      "p50_latency": 896,
-      "p90_latency": 1065,
-      "p95_latency": 1177.4499999999998,
-      "p99_latency": 1876.1800000000003,
-      "count_count": "36097"
+      "p50_latency": 894,
+      "p90_latency": 1077.9000000000005,
+      "p95_latency": 1180,
+      "p99_latency": 1974.2400000000052,
+      "count_count": "36182"
     },
     {
       "name": "run_out_of_scope_tool",
@@ -122,27 +122,27 @@
     },
     {
       "name": "crop_and_upload_image",
-      "p50_latency": 227,
-      "p90_latency": 460,
-      "p95_latency": 537.4499999999998,
-      "p99_latency": 716,
-      "count_count": "615103"
+      "p50_latency": 228,
+      "p90_latency": 457,
+      "p95_latency": 537,
+      "p99_latency": 687.0900000000001,
+      "count_count": "616555"
     },
     {
       "name": "video_co_pilot",
       "p50_latency": 41,
-      "p90_latency": 10403.900000000001,
-      "p95_latency": 12577.9,
-      "p99_latency": 16703.960000000006,
-      "count_count": "2243738"
+      "p90_latency": 10537.900000000005,
+      "p95_latency": 12751.099999999997,
+      "p99_latency": 16770.870000000006,
+      "count_count": "2247873"
     },
     {
       "name": "save_ai_response",
       "p50_latency": 23,
       "p90_latency": 33,
-      "p95_latency": 69,
-      "p99_latency": 138,
-      "count_count": "1118840"
+      "p95_latency": 70,
+      "p99_latency": 137.09000000000015,
+      "count_count": "1120901"
     },
     {
       "name": "get_chapter_details_from_ids",
@@ -156,17 +156,17 @@
       "name": "fetch_transcript",
       "p50_latency": 21,
       "p90_latency": 30,
-      "p95_latency": 33,
-      "p99_latency": 79,
-      "count_count": "433750"
+      "p95_latency": 33.44999999999982,
+      "p99_latency": 78.09000000000015,
+      "count_count": "435182"
     },
     {
       "name": "fetch_ott_transcript",
-      "p50_latency": 20,
+      "p50_latency": 19,
       "p90_latency": 37,
       "p95_latency": 43,
-      "p99_latency": 81,
-      "count_count": "547447"
+      "p99_latency": 56,
+      "count_count": "549395"
     },
     {
       "name": "generate_co_pilot_response",
@@ -174,31 +174,31 @@
       "p90_latency": 5,
       "p95_latency": 13,
       "p99_latency": 18,
-      "count_count": "1133047"
+      "count_count": "1135150"
     },
     {
       "name": "ai_tutor",
       "p50_latency": 2,
       "p90_latency": 2,
       "p95_latency": 4,
-      "p99_latency": 15.93999999999994,
-      "count_count": "807"
+      "p99_latency": 15.92999999999995,
+      "count_count": "808"
     },
     {
       "name": "get_recent_history",
       "p50_latency": 2,
       "p90_latency": 5,
-      "p95_latency": 56.25,
-      "p99_latency": 787.8500000000001,
-      "count_count": "806"
+      "p95_latency": 56.099999999999795,
+      "p99_latency": 787.8199999999998,
+      "count_count": "807"
     },
     {
       "name": "get_chat_prompt_template",
       "p50_latency": 1,
       "p90_latency": 1,
-      "p95_latency": 852,
-      "p99_latency": 963.0900000000001,
-      "count_count": "608863"
+      "p95_latency": 857,
+      "p99_latency": 955,
+      "count_count": "610299"
     },
     {
       "name": "ChatPromptTemplate",
@@ -206,7 +206,7 @@
       "p90_latency": 1,
       "p95_latency": 1,
       "p99_latency": 2,
-      "count_count": "487067"
+      "count_count": "488190"
     },
     {
       "name": "check_doubt_enabled",
@@ -222,7 +222,7 @@
       "p90_latency": 0,
       "p95_latency": 1,
       "p99_latency": 1,
-      "count_count": "608647"
+      "count_count": "610083"
     },
     {
       "name": "stream_audio_enabled_flow",
@@ -230,7 +230,7 @@
       "p90_latency": 0,
       "p95_latency": 1,
       "p99_latency": 1,
-      "count_count": "329267"
+      "count_count": "330007"
     },
     {
       "name": "gather_prompt_metadata",
@@ -238,7 +238,7 @@
       "p90_latency": 0,
       "p95_latency": 1,
       "p99_latency": 1,
-      "count_count": "608863"
+      "count_count": "610299"
     },
     {
       "name": "astream",
@@ -246,7 +246,7 @@
       "p90_latency": 0,
       "p95_latency": 1,
       "p99_latency": 1,
-      "count_count": "123172"
+      "count_count": "123486"
     },
     {
       "name": "video_co_pilot_stream",
@@ -254,7 +254,7 @@
       "p90_latency": 0,
       "p95_latency": 1,
       "p99_latency": 1,
-      "count_count": "1133032"
+      "count_count": "1135135"
     },
     {
       "name": "stream_co_pilot_llm_response",
@@ -262,7 +262,7 @@
       "p90_latency": 0,
       "p95_latency": 1,
       "p99_latency": 1,
-      "count_count": "36097"
+      "count_count": "36182"
     },
     {
       "name": "askai_agent.stream",
@@ -278,7 +278,7 @@
       "p90_latency": 1,
       "p95_latency": 1,
       "p99_latency": 1,
-      "count_count": "22770"
+      "count_count": "22813"
     },
     {
       "name": "stream_out_of_scope_response",
@@ -294,7 +294,7 @@
       "p90_latency": 0,
       "p95_latency": 1,
       "p99_latency": 1,
-      "count_count": "1035832"
+      "count_count": "1037136"
     },
     {
       "name": "stream_text_only_flow",
@@ -302,7 +302,7 @@
       "p90_latency": 0,
       "p95_latency": 1,
       "p99_latency": 1,
-      "count_count": "256621"
+      "count_count": "257274"
     },
     {
       "name": "video_co_pilot_endpoint",
@@ -310,7 +310,7 @@
       "p90_latency": null,
       "p95_latency": null,
       "p99_latency": null,
-      "count_count": "1138114"
+      "count_count": "1140217"
     },
     {
       "name": "ai_tutor_endpoint",
@@ -318,7 +318,7 @@
       "p90_latency": null,
       "p95_latency": null,
       "p99_latency": null,
-      "count_count": "807"
+      "count_count": "808"
     }
   ]
 }

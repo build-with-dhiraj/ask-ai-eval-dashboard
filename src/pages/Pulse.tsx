@@ -11,15 +11,15 @@ import { SnapshotBanner } from '@/components/SnapshotBanner'
 import { DataSourceBadge } from '@/components/DataSourceBadge'
 import {
   alertProvenance,
-  dailyTrend,
   rubric,
   rubricBreakdown,
 } from '@/data/source'
-import { useSupabaseExperiments, useSupabaseKpis, useSupabaseMetricContracts, useSupabaseStudentVoice } from '@/data/supabaseSource'
+import { useSupabaseDailyTrend, useSupabaseExperiments, useSupabaseKpis, useSupabaseMetricContracts, useSupabaseStudentVoice } from '@/data/supabaseSource'
 import { Link } from 'react-router-dom'
 
 export function Pulse() {
   const productionKPIs = useSupabaseKpis()
+  const dailyTrend = useSupabaseDailyTrend()
   const metricContracts = useSupabaseMetricContracts()
   const experiments = useSupabaseExperiments()
   const studentVoiceThemes = useSupabaseStudentVoice()

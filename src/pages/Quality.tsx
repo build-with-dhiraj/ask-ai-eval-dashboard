@@ -9,7 +9,6 @@ import { LayerTag } from '@/components/LayerTag'
 import { DataSourceBadge } from '@/components/DataSourceBadge'
 import {
   chapterHotspots,
-  dailyTrend,
   datasetRunsTable,
   imageBuckets,
   judgeRuns,
@@ -17,10 +16,12 @@ import {
   offlineVsProductionProvenance,
   rubric,
 } from '@/data/source'
+import { useSupabaseDailyTrend } from '@/data/supabaseSource'
 import { fmtCompact, fmtPct } from '@/lib/utils'
 import { ArrowDownRight, ArrowUpRight, Minus } from 'lucide-react'
 
 export function Quality() {
+  const dailyTrend = useSupabaseDailyTrend()
   return (
     <div className="space-y-6">
       <div className="flex items-start justify-between gap-4">

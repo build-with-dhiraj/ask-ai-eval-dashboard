@@ -9,14 +9,14 @@ import { PageHeader } from '@/components/PageHeader'
 import { RuleBadge } from '@/components/RuleBadge'
 import {
   afterClassEnd,
-  engineeringLatencySpans,
-  engineeringNorthStar,
   missingImageAnalysis,
   transcriptPresence,
 } from '@/data/source'
+import { useSupabaseEngineeringLangfuse } from '@/data/supabaseSource'
 import type { KPI } from '@/data/mockData'
 
 export function Engineering() {
+  const { northStar: engineeringNorthStar, latencySpans: engineeringLatencySpans } = useSupabaseEngineeringLangfuse()
   const northStar = [
     engineeringNorthStar.value.volume,
     engineeringNorthStar.value.latency,

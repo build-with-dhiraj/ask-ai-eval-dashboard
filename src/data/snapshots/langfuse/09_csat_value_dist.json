@@ -2,27 +2,27 @@
   "data": [
     {
       "value": 6,
-      "count_count": "74490"
+      "count_count": "74533"
     },
     {
       "value": -1,
-      "count_count": "54216"
+      "count_count": "54348"
     },
     {
       "value": 5,
-      "count_count": "31197"
+      "count_count": "31240"
     },
     {
       "value": 4,
-      "count_count": "8324"
+      "count_count": "8343"
     },
     {
       "value": 0,
-      "count_count": "4919"
+      "count_count": "4927"
     },
     {
       "value": 1,
-      "count_count": "4276"
+      "count_count": "4297"
     },
     {
       "value": 3,
@@ -30,7 +30,7 @@
     },
     {
       "value": 2,
-      "count_count": "1264"
+      "count_count": "1266"
     }
   ]
 }

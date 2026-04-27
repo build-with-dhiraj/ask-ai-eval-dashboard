@@ -1,14 +1,9 @@
 {
   "data": [
     {
-      "time_dimension": "2026-03-27",
-      "sum_totalCost": 0,
-      "count_count": "2547"
-    },
-    {
       "time_dimension": "2026-03-28",
       "sum_totalCost": 0,
-      "count_count": "23039"
+      "count_count": "21551"
     },
     {
       "time_dimension": "2026-03-29",
@@ -153,7 +148,12 @@
     {
       "time_dimension": "2026-04-26",
       "sum_totalCost": 0,
-      "count_count": "95358"
+      "count_count": "104191"
+    },
+    {
+      "time_dimension": "2026-04-27",
+      "sum_totalCost": 0,
+      "count_count": "4360"
     }
   ]
 }

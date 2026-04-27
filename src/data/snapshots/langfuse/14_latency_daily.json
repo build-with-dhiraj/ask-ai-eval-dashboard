@@ -1,20 +1,16 @@
 {
   "data": [
     {
-      "time_dimension": "2026-03-27",
-      "p95_latency": 15538.799999999996
-    },
-    {
       "time_dimension": "2026-03-28",
-      "p95_latency": 17323.399999999998
+      "p95_latency": 17714.45
     },
     {
       "time_dimension": "2026-03-29",
-      "p95_latency": 13372.349999999999
+      "p95_latency": 13264
     },
     {
       "time_dimension": "2026-03-30",
-      "p95_latency": 13932.25
+      "p95_latency": 13835.399999999998
     },
     {
       "time_dimension": "2026-03-31",
@@ -50,15 +46,15 @@
     },
     {
       "time_dimension": "2026-04-08",
-      "p95_latency": 12269.849999999999
+      "p95_latency": 11900.349999999999
     },
     {
       "time_dimension": "2026-04-09",
-      "p95_latency": 13411.45
+      "p95_latency": 13460.699999999999
     },
     {
       "time_dimension": "2026-04-10",
-      "p95_latency": 12243.349999999999
+      "p95_latency": 12447.9
     },
     {
       "time_dimension": "2026-04-11",
@@ -66,63 +62,67 @@
     },
     {
       "time_dimension": "2026-04-12",
-      "p95_latency": 12329.399999999998
+      "p95_latency": 12313.199999999997
     },
     {
       "time_dimension": "2026-04-13",
-      "p95_latency": 12472.199999999997
+      "p95_latency": 12436.25
     },
     {
       "time_dimension": "2026-04-14",
-      "p95_latency": 12115.25
+      "p95_latency": 11814.05
     },
     {
       "time_dimension": "2026-04-15",
-      "p95_latency": 12610.9
+      "p95_latency": 12494.649999999998
     },
     {
       "time_dimension": "2026-04-16",
-      "p95_latency": 12217.9
+      "p95_latency": 12075.25
     },
     {
       "time_dimension": "2026-04-17",
-      "p95_latency": 12391.149999999998
+      "p95_latency": 12311.25
     },
     {
       "time_dimension": "2026-04-18",
-      "p95_latency": 12525.9
+      "p95_latency": 12554.499999999998
     },
     {
       "time_dimension": "2026-04-19",
-      "p95_latency": 12470.149999999994
+      "p95_latency": 12634.949999999997
     },
     {
       "time_dimension": "2026-04-20",
-      "p95_latency": 12411
+      "p95_latency": 12483.8
     },
     {
       "time_dimension": "2026-04-21",
-      "p95_latency": 13814
+      "p95_latency": 13826.699999999999
     },
     {
       "time_dimension": "2026-04-22",
-      "p95_latency": 12753.099999999997
+      "p95_latency": 12884.05
     },
     {
       "time_dimension": "2026-04-23",
-      "p95_latency": 12363.699999999995
+      "p95_latency": 12151.25
     },
     {
       "time_dimension": "2026-04-24",
-      "p95_latency": 12711.25
+      "p95_latency": 12551.45
     },
     {
       "time_dimension": "2026-04-25",
-      "p95_latency": 13891.849999999999
+      "p95_latency": 13535.8
     },
     {
       "time_dimension": "2026-04-26",
-      "p95_latency": 14083.999999999996
+      "p95_latency": 14236.949999999997
+    },
+    {
+      "time_dimension": "2026-04-27",
+      "p95_latency": 14428.250000000004
     }
   ]
 }
