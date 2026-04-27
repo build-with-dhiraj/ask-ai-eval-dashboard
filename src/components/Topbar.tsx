@@ -1,4 +1,4 @@
-import { Calendar, ChevronDown, PanelLeftClose, PanelLeftOpen, RefreshCcw } from 'lucide-react'
+import { Calendar, ChevronDown, RefreshCcw } from 'lucide-react'
 import { useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { cn } from '@/lib/utils'
@@ -22,13 +22,7 @@ const filterOptions: Record<FilterKind, string[]> = {
   model: ['All models', 'GPT-4.1', 'Gemini 3 Flash', 'GPT-5.2'],
 }
 
-export function Topbar({
-  isSidePanelOpen,
-  onToggleSidePanel,
-}: {
-  isSidePanelOpen: boolean
-  onToggleSidePanel: () => void
-}) {
+export function Topbar() {
   const { pathname } = useLocation()
   const title = breadcrumbMap[pathname] ?? 'Ask AI Evals'
   const [openFilter, setOpenFilter] = useState<FilterKind | null>(null)
@@ -47,19 +41,6 @@ export function Topbar({
   return (
     <header className="relative flex h-14 items-center justify-between gap-4 border-b border-[var(--color-border)] bg-[var(--color-bg)] px-6">
       <div className="flex items-center gap-3">
-        <button
-          type="button"
-          aria-label={isSidePanelOpen ? 'Hide side panel' : 'Show side panel'}
-          aria-pressed={isSidePanelOpen}
-          onClick={onToggleSidePanel}
-          className={cn(
-            'inline-flex h-8 items-center gap-1.5 rounded-md border border-[var(--color-border)] bg-[var(--color-bg-card)] px-2.5',
-            'text-xs font-medium text-[var(--color-fg-muted)] transition-colors hover:text-[var(--color-fg)]',
-          )}
-        >
-          {isSidePanelOpen ? <PanelLeftClose className="h-3.5 w-3.5" /> : <PanelLeftOpen className="h-3.5 w-3.5" />}
-          <span>{isSidePanelOpen ? 'Hide panel' : 'Show panel'}</span>
-        </button>
         <span className="text-xs uppercase tracking-wider text-[var(--color-fg-subtle)]">Ask AI</span>
         <span className="text-[var(--color-accent-electric)]">/</span>
         <h1 className="text-sm font-medium text-[var(--color-fg)]">{title}</h1>

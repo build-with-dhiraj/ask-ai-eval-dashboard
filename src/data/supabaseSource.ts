@@ -508,7 +508,7 @@ function useSupabaseSourced<T>(fallback: Sourced<T>, loader: () => Promise<Sourc
         if (alive) setState(fallback)
       })
 
-    const channel = client.channel(`dashboard:${tables.join(':')}`)
+    const channel = client.channel(realtimeTopic(tables))
     for (const table of tables) {
       channel.on('postgres_changes', { event: '*', schema: 'public', table }, () => {
         loader()
@@ -550,7 +550,7 @@ function useSupabaseArray<T>(fallback: T[], loader: () => Promise<T[]>, tables: 
         if (alive) setState(fallback)
       })
 
-    const channel = client.channel(`dashboard:${tables.join(':')}`)
+    const channel = client.channel(realtimeTopic(tables))
     for (const table of tables) {
       channel.on('postgres_changes', { event: '*', schema: 'public', table }, () => {
         loader()
@@ -573,4 +573,11 @@ function useSupabaseArray<T>(fallback: T[], loader: () => Promise<T[]>, tables: 
   }, [fallback])
 
   return state
+}
+
+function realtimeTopic(tables: string[]): string {
+  // Multiple hooks can listen to the same table set. Supabase requires each
+  // subscribed channel instance to have its callbacks registered before
+  // subscribe(), so give every hook instance its own topic.
+  return `dashboard:${tables.join(':')}:${Math.random().toString(36).slice(2)}`
 }
