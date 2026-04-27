@@ -1,0 +1,4 @@
+{
+  "data": [],
+  "note": "Experiment-level production readouts require runtime metadata such as experiment_id, variant, and unleash_feature_name in conversational query output. Until those fields are present, show instrumentation missing rather than fake impact."
+}

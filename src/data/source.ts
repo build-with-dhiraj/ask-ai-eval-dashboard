@@ -38,6 +38,7 @@ import {
   mbBehaviouralSignals,
   mbChapterCsat,
   mbDownvoteReasons,
+  mbExperimentReadouts,
   mbImageNeededSplit,
   mbModelCsat,
   mbSmeQueue,
@@ -606,6 +607,11 @@ export const missingImageAnalysis = {
 export const transcriptPresence = {
   value: mbTranscriptPresence.data,
   provenance: pickMetabase(mbTranscriptPresence),
+}
+
+export const experimentReadouts = {
+  value: mbExperimentReadouts.data,
+  provenance: pickMetabase(mbExperimentReadouts),
 }
 
 // ---------- metric contract registry ----------

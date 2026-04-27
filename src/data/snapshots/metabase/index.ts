@@ -19,6 +19,7 @@ import imageNeededSplit from './06_image_needed_split.json' with { type: 'json' 
 import behaviouralSignalsRaw from './07_behavioural_signals.json' with { type: 'json' }
 import smeQueueRaw from './08_sme_queue.json' with { type: 'json' }
 import transcriptPresenceRaw from './09_transcript_presence.json' with { type: 'json' }
+import experimentReadoutsRaw from './10_experiment_readouts.json' with { type: 'json' }
 
 export type MbEnvelope<T> = { data: T[]; note?: string; fetchedAt?: string }
 
@@ -101,3 +102,18 @@ export type MbTranscriptPresenceRow = {
   downvote_pct: number | null
 }
 export const mbTranscriptPresence = asEnvelope<MbTranscriptPresenceRow>(transcriptPresenceRaw)
+
+export type MbExperimentReadoutRow = {
+  experiment_id: string
+  unleash_feature_name: string
+  variant: string
+  model: string
+  queries: number
+  rated: number
+  csat_pct: number | null
+  downvote_pct: number | null
+  avg_processing_s: number | null
+  avg_stream_start_s: number | null
+  avg_cost_inr: number | null
+}
+export const mbExperimentReadouts = asEnvelope<MbExperimentReadoutRow>(experimentReadoutsRaw)

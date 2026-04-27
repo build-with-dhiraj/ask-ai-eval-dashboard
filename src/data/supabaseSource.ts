@@ -3,6 +3,7 @@ import { requireSupabase, supabase } from '@/lib/supabase'
 import type { ExperimentImpact, MetricContract, Provenance, ResearchTheme, Sourced } from './source'
 import { experiments, metricContracts, productionKPIs, studentVoiceThemes } from './source'
 import type { KPI } from './mockData'
+import type { DsContract, ExperimentTags } from './experimentHub'
 
 type MetricCardRow = {
   id: string
@@ -55,6 +56,35 @@ type StudentVoiceRow = {
   linked_metric: string | null
   owner: string | null
   status: ResearchTheme['status']
+}
+
+export type ExperimentConfigRow = {
+  id: string
+  environment: 'stage' | 'prod'
+  name: string
+  experiment_type: string | null
+  product_type: string | null
+  status: string
+  source: string
+  unleash_feature_name: string | null
+  unleash_experiment_name: string | null
+  admin_experiment_id: string | null
+  admin_config_link: string | null
+  unleash_link: string | null
+  metabase_query_or_dashboard_link: string | null
+  stickiness: string | null
+  tags: ExperimentTags | null
+  ds_contract: DsContract | null
+  payload: Record<string, unknown> | null
+  updated_at: string | null
+  experiment_variants?: Array<{
+    id: string
+    variant_name: string
+    variant_role: 'control' | 'target' | 'other' | null
+    payload_value: string | null
+    traffic_percent: number | null
+    environment: 'stage' | 'prod'
+  }>
 }
 
 const sbProv = (note?: string, fetchedAt?: string | null): Provenance => ({
@@ -177,6 +207,18 @@ export function useSupabaseStudentVoice() {
       provenance: sbProv('Supabase student_voice_themes table'),
     }
   }, ['student_voice_themes'])
+}
+
+export function useSupabaseExperimentConfigs() {
+  return useSupabaseArray([] as ExperimentConfigRow[], async () => {
+    const client = requireSupabase()
+    const { data, error } = await client
+      .from('experiment_configs')
+      .select('*, experiment_variants(*)')
+      .order('updated_at', { ascending: false })
+    if (error) throw error
+    return (data ?? []) as ExperimentConfigRow[]
+  }, ['experiment_configs', 'experiment_variants'])
 }
 
 function useSupabaseSourced<T>(fallback: Sourced<T>, loader: () => Promise<Sourced<T>>, tables: string[]): Sourced<T> {

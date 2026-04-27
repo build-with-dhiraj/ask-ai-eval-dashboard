@@ -65,6 +65,7 @@ Blocked snapshots stay empty until their upstream data exists:
 | Behavioural FE-event proxies (Behavioural) | `queries/07_behavioural_signals.sql` | `07_behavioural_signals.json` | blocked on FE instrumentation; safe to skip |
 | SME portal queue (Production Eval) | `queries/08_sme_queue.sql` | `08_sme_queue.json` | manual — paste from SME XLSX or skip |
 | Transcript presence (Engineering) | `queries/09_transcript_presence.sql` | `09_transcript_presence.json` | useful grounding-quality signal |
+| Experiment impact readouts (Experiments) | `queries/10_experiment_readouts.sql` | `10_experiment_readouts.json` | requires experiment/variant metadata in runtime logs |
 
 Optional queries are safe to leave empty — those panels will show mock data with a `MOCK · pending` badge until paste arrives.
 
