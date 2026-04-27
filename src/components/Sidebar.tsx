@@ -97,8 +97,8 @@ export function Sidebar() {
                       cn(
                         'group flex items-center gap-3 rounded-md px-3 py-2.5 text-sm transition-colors',
                         isActive
-                          ? 'border border-[var(--color-accent-electric-muted)] bg-[var(--color-bg-card)] text-[var(--color-fg)] shadow-[inset_3px_0_0_var(--color-accent-electric)]'
-                          : 'text-[var(--color-fg-muted)] hover:bg-[var(--color-bg-card)]/60 hover:text-[var(--color-fg)]',
+                          ? 'nav-press-item border border-[var(--color-border)] bg-[var(--color-nav-selected)] text-[var(--color-fg)] shadow-[inset_0_1px_0_rgb(255_255_255_/_0.045),inset_0_2px_5px_rgb(0_0_0_/_0.55)]'
+                          : 'nav-press-item border border-transparent text-[var(--color-fg-muted)] hover:border-[var(--color-border)] hover:bg-[var(--color-nav-hover)] hover:text-[var(--color-fg)]',
                       )
                     }
                     style={
