@@ -1,3172 +1,1536 @@
 {
   "data": [
     {
-      "id": "77d6f8749d3484e86cb37100f3a51a0e",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
+      "id": "synthetic-trace-01",
+      "projectId": "synthetic-project",
       "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:55.925Z",
+      "timestamp": "2026-04-27T03:00:00.000Z",
       "environment": "production",
       "tags": [],
       "bookmarked": false,
       "release": null,
       "version": null,
-      "userId": "67e12edb33c6ab3b8a3d0fd3",
-      "sessionId": "87b67a90-b768-4caf-ac7a-9453f1210e69",
+      "userId": "synthetic-user-01",
+      "sessionId": "synthetic-session-01",
       "public": false,
       "input": {
         "args": [],
         "kwargs": {
-          "user_id": "67e12edb33c6ab3b8a3d0fd3",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "MOBILE",
-          "app_version": "154605",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154605\",\"APP_VERSION_NAME\":\"15.46.05\",\"DEVICE_MAKE\":\"Realme\",\"DEVICE_MODEL\":\"RMX3261\",\"OS_VERSION\":\"30\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"UNDEFINED\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 11; RMX3261 Build/RP1A.201005.001)",
+          "user_id": "synthetic-user-01",
+          "client_type": "WEB",
+          "app_version": "100000",
           "request": {
-            "text": "Interaction",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
+            "text": "Why does a rolling object's angular speed change on an incline?",
             "student_metadata": {
               "classes": "12",
               "exam": "IIT-JEE",
-              "first_name": "Arju Rajput",
-              "last_name": "",
-              "profile_pic": null
+              "first_name": "Student 01",
+              "last_name": ""
             },
-            "conversation_id": "87b67a90-b768-4caf-ac7a-9453f1210e69",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
             "additional_fields": {
               "subject": [
                 {
-                  "subject": "Physical Chemistry By Faisal Razaq Sir",
-                  "subject_id": "688dda487a8db636a2b1f750"
+                  "subject": "Physics"
                 }
               ],
               "chapter": [
                 {
-                  "chapter": "Solutions",
-                  "chapter_id": "69d1e84d5d37ef7032108d89"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Solutions 12 : Azeotropes || Ideal and Non Ideal Solutions || Colligative Properties",
-                  "topic_id": ""
+                  "chapter": "Rotational Motion"
                 }
               ],
               "exam": "IIT-JEE",
               "isAudioEnabled": false,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "01:07:08",
-              "video_id": "69eb62a2139f426e980250b6",
-              "is_annotated": false,
-              "isOnBoarding": false,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
               "doubt_source": "LECTURE",
-              "video_type_id": "69ea645a6601b0d9903da048",
-              "is_live": false,
-              "chunk_url": "",
-              "chunk_time": "",
-              "annotation_url": "",
-              "isCopilotLatexEnabled": true
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:59.000Z",
-      "updatedAt": "2026-04-27T03:32:00.613Z",
-      "observations": [
-        "57db7db95023ba45",
-        "18b0e2014e1d46e8",
-        "0c7c2d4c022173c4",
-        "38f7e095049a90d1",
-        "32b7e1359ef85fb3",
-        "ad277a36842d7e8b",
-        "6d01b3f483a1c0aa",
-        "77e9726c93e08a68",
-        "e8b41ebbabf93e02",
-        "c53f000cd4922fb0",
-        "1abecabd6c7512ec",
-        "dd145e2804cd321d"
-      ],
-      "scores": [],
-      "totalCost": 0.00458,
-      "latency": 5.044,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/77d6f8749d3484e86cb37100f3a51a0e",
-      "externalId": null
-    },
-    {
-      "id": "41ba395261d8e9fa249428dc3dc5fbc3",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:55.346Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "69e9b8fb1c7cbedc26e6157a",
-      "sessionId": "0bb0d56d-7a97-4c0e-aee3-1352a1202927",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "69e9b8fb1c7cbedc26e6157a",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "MOBILE",
-          "app_version": "154605",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154605\",\"APP_VERSION_NAME\":\"15.46.05\",\"DEVICE_MAKE\":\"Realme\",\"DEVICE_MODEL\":\"RMX5253\",\"OS_VERSION\":\"35\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"Vi India\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 15; RMX5253 Build/AP3A.240617.008)",
-          "request": {
-            "text": "Hi yasmeen Tanwar<START_CHUNK>Mai hoo tumhara AI Guru.\n\nClass me koi doubt ho to mic dabao ya annotation tool se draw karke dikhhao — rectangle bana ke easily sawaal puch sakte ho.",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "11",
-              "exam": "NEET",
-              "first_name": "yasmeen Tanwar",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "0bb0d56d-7a97-4c0e-aee3-1352a1202927",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Zoology By Sujeet Tripathi Sir",
-                  "subject_id": "68695c75b595419204bf0856"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Animal Kingdom",
-                  "chapter_id": "69da4f27a9c9c24d48b3cd8f"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Animal Kingdom 02 : Basis of Classification || NO DPP ||",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "NEET",
-              "isAudioEnabled": false,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "01:39:21",
-              "video_id": "69df8626dbb7c6e7ad764a64",
-              "is_annotated": false,
-              "isOnBoarding": true,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "video_type_id": "69de630ef41faf2de57f3e9d",
-              "is_live": false,
-              "chunk_url": "",
-              "chunk_time": "",
-              "annotation_url": "",
-              "isCopilotLatexEnabled": true
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:56.000Z",
-      "updatedAt": "2026-04-27T03:31:55.615Z",
-      "observations": [
-        "e10dfce678489dd6",
-        "9ccc12dd20f245d4",
-        "7c8fe6af8312daec",
-        "4fae3534c5907a44",
-        "ca5d8496c07cd0c1",
-        "d360179a43fe69bb",
-        "9585bd81f91cd7b1"
-      ],
-      "scores": [],
-      "totalCost": 0,
-      "latency": 0.039,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/41ba395261d8e9fa249428dc3dc5fbc3",
-      "externalId": null
-    },
-    {
-      "id": "85e64093aac8ddaa3adfa67d01eb02b1",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:52.225Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "69e95ab91c7cbedc26a7aec8",
-      "sessionId": "efd5ecb0-139a-402a-a009-3c84cf9ea0a5",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "69e95ab91c7cbedc26a7aec8",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "MOBILE",
-          "app_version": "154606",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154606\",\"APP_VERSION_NAME\":\"15.46.06\",\"DEVICE_MAKE\":\"Vivo\",\"DEVICE_MODEL\":\"V2036\",\"OS_VERSION\":\"33\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"JIO 4G\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; V2036 Build/TP1A.220624.014)",
-          "request": {
-            "text": "Welcome Back, Riya Raj!",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "12+",
-              "exam": "IIT-JEE",
-              "first_name": "Riya Raj",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "efd5ecb0-139a-402a-a009-3c84cf9ea0a5",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Physical Chemistry",
-                  "subject_id": "5fa000977d57900119ba29db"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Some Basic Concepts of Chemistry",
-                  "chapter_id": "69e7267e3e82a6c14aaad7e1"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Some Basic Concepts of Chemistry 01 : Matter and Non-Matter || Physical and Chemical Classification of Matter || RAM, AMU, Atomic and Molecular Mass || NO DPP ",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "IIT-JEE",
-              "isAudioEnabled": false,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "00:33:45",
-              "video_id": "69e879580468b75f8654cc83",
-              "is_annotated": false,
-              "isOnBoarding": true,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "video_type_id": "69e877778d114b9e8c637cfb",
-              "is_live": false,
-              "chunk_url": "",
-              "chunk_time": "",
-              "annotation_url": "",
-              "isCopilotLatexEnabled": true
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:53.000Z",
-      "updatedAt": "2026-04-27T03:31:52.802Z",
-      "observations": [
-        "0c2485b75d2a613e",
-        "916dee37ecfaf958",
-        "b42a5800188597cc",
-        "c8a499d4597da729",
-        "bd1bc41377643d6e",
-        "8f2a29d83b3da4c8",
-        "d08e38cfd3b20a61"
-      ],
-      "scores": [],
-      "totalCost": 0,
-      "latency": 0.038,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/85e64093aac8ddaa3adfa67d01eb02b1",
-      "externalId": null
-    },
-    {
-      "id": "753556a7795cc3cd5d7ec232e6f4c8f6",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:48.416Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "68fcb334453306aa6b924d33",
-      "sessionId": "a9b17c59-5ccb-4c8f-979a-77834ead3e99",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "68fcb334453306aa6b924d33",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "WEB",
-          "app_version": "200",
-          "client_name": null,
-          "device_meta": null,
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 Edg/147.0.0.0",
-          "request": {
-            "text": "Welcome Back, Jasmin Parveen!",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "11",
-              "exam": "IIT-JEE",
-              "first_name": "Jasmin Parveen",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "a9b17c59-5ccb-4c8f-979a-77834ead3e99",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Maths",
-                  "subject_id": "19c8p297y48dy01537cxzinys"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Basic Maths",
-                  "chapter_id": "j5papfkg773kpwkt08xazxad7"
-                }
-              ],
-              "topic": [],
-              "exam": "NEET-JEE",
-              "screenshot_time": "01:14:30",
-              "video_id": "68b197876bcfa357eb40834e",
-              "video_type_id": "68ce4c7cc39425f4ac164a75",
-              "is_annotated": false,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "OTT",
-              "isAudioEnabled": false,
-              "isOnBoarding": true,
-              "isSMEDoubtAllocationEnabled": false,
-              "feature_config": {
-                "language": "Hinglish"
-              },
-              "is_live": false
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:49.000Z",
-      "updatedAt": "2026-04-27T03:31:48.661Z",
-      "observations": [
-        "b864689d140fcc41",
-        "f6c9085b912e0084",
-        "a03d9f578709cf21",
-        "31cb33a53212d3d4",
-        "097bf6f500520c95",
-        "85837935bdf94d36",
-        "2ac3ca34d12bd9a2"
-      ],
-      "scores": [],
-      "totalCost": 0,
-      "latency": 0.04,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/753556a7795cc3cd5d7ec232e6f4c8f6",
-      "externalId": null
-    },
-    {
-      "id": "b76e21089db67b8b0879d2f030c68618",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:45.355Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "67849ae177a19983dc7902b9",
-      "sessionId": "f1a5dc59-58a3-434d-8526-d9e27eeb65fe",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "67849ae177a19983dc7902b9",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "MOBILE",
-          "app_version": "154606",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154606\",\"APP_VERSION_NAME\":\"15.46.06\",\"DEVICE_MAKE\":\"LAVA\",\"DEVICE_MODEL\":\"LAVA LEX402\",\"OS_VERSION\":\"31\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"JIO 4G\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 12; LAVA LEX402 Build/SP1A.210812.016)",
-          "request": {
-            "text": "supplementary angles explain",
-            "image": null,
-            "audio": "https://static.pw.live/5b09189f7285894d9130ccd0/ed79ae34-8ae3-4834-83f4-382f2854953e.wav",
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "11",
-              "exam": "IIT-JEE",
-              "first_name": "Utkarsh ",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "f1a5dc59-58a3-434d-8526-d9e27eeb65fe",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Physics By Rajwant Singh Sir",
-                  "subject_id": "688ddb35f8357d2e5d75a168"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Units and Measurement",
-                  "chapter_id": "69dc843271d06abbf3869763"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Units and Measurement 03 : Supplementary Units || Conversions of Units || Questions",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "IIT-JEE",
-              "isAudioEnabled": true,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "00:02:43",
-              "video_id": "69df84848accc3538b54e45d",
-              "is_annotated": false,
-              "isOnBoarding": false,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "video_type_id": "69da6c2f564d49bccfcff794",
-              "is_live": false,
-              "chunk_url": "",
-              "chunk_time": "",
-              "annotation_url": "",
-              "isCopilotLatexEnabled": true
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:48.000Z",
-      "updatedAt": "2026-04-27T03:32:03.097Z",
-      "observations": [
-        "0fb23ce2d2956102",
-        "84f371febd954048",
-        "71b0bb7c7b6427e1",
-        "357436fe3500c96d",
-        "4c5e9a0ee654526d",
-        "b67475e34df126c0",
-        "abdc833579615f5f",
-        "f8d6baa3a55e0e92",
-        "a2e73457c0714890",
-        "b81e2b30462c2860",
-        "66d23fc5d0c1cd93",
-        "953a73d67406c6b4",
-        "d2801fa9b57bdbe5"
-      ],
-      "scores": [],
-      "totalCost": 0.00325,
-      "latency": 2.447,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/b76e21089db67b8b0879d2f030c68618",
-      "externalId": null
-    },
-    {
-      "id": "902316ed15525e145244944fe6f16499",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:43.212Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "6800cfb334195dbe9cb9dc89",
-      "sessionId": "414e8177-9c8b-4a67-b211-6d8507db3b88",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "6800cfb334195dbe9cb9dc89",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "MOBILE",
-          "app_version": "154504",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154504\",\"APP_VERSION_NAME\":\"15.45.04\",\"DEVICE_MAKE\":\"Xiaomi\",\"DEVICE_MODEL\":\"24108PCE2I\",\"OS_VERSION\":\"35\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"Jio True5G\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 15; 24108PCE2I Build/AQ3A.241213.002)",
-          "request": {
-            "text": "ye kishan nahi samajh mein aa raha",
-            "image": null,
-            "audio": "https://static.pw.live/5b09189f7285894d9130ccd0/f399b813-9233-40fc-9084-ccf91a06cfc0.wav",
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "11",
-              "exam": "NEET",
-              "first_name": "Harsh Mehta",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "414e8177-9c8b-4a67-b211-6d8507db3b88",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Physics by MR Sir",
-                  "subject_id": "681caf83d7b24e7a2f797d53"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Electric Charges and Fields",
-                  "chapter_id": "69ccc6b5a01f2569524bfa5d"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Electric Charges and Fields 09 : Electrostatic Equilibrium and Pendulum Problem || NO DPP ",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "NEET",
-              "isAudioEnabled": false,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "01:50:07",
-              "video_id": "69e8ef91fe2423596fc91f60",
-              "is_annotated": false,
-              "isOnBoarding": false,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "video_type_id": "69e0b772110163957c4b71c4",
-              "is_live": false,
-              "chunk_url": "",
-              "chunk_time": ""
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:45.000Z",
-      "updatedAt": "2026-04-27T03:31:48.489Z",
-      "observations": [
-        "ffeb273e07f83a65",
-        "59d31a202757e563",
-        "6c748e8d3ce88274",
-        "6f53895fb3609810",
-        "34e32da49683b558",
-        "7e85dcab5e05b042",
-        "b2bccce5fa50262c",
-        "7ac075891ee57cb5",
-        "b480a1d52e55a727",
-        "fbbbda644cb41a67",
-        "cc031018db7c65a8",
-        "0774a505df9966d6",
-        "63073b916a84a22a"
-      ],
-      "scores": [],
-      "totalCost": 0.002094,
-      "latency": 3.301,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/902316ed15525e145244944fe6f16499",
-      "externalId": null
-    },
-    {
-      "id": "06d7a7bc14c6eede2262eb9c539b297d",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:42.877Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "6659558c0885655f7a08163c",
-      "sessionId": "f3520b88-9f23-4a04-a026-d7a9ef7615b9",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "6659558c0885655f7a08163c",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "MOBILE",
-          "app_version": "154606",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154606\",\"APP_VERSION_NAME\":\"15.46.06\",\"DEVICE_MAKE\":\"LENOVO\",\"DEVICE_MODEL\":\"Lenovo TB-X306X\",\"OS_VERSION\":\"29\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"UNDEFINED\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; Lenovo TB-X306X Build/QP1A.190711.020)",
-          "request": {
-            "text": "Histamine and serotonin what they do",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "12+",
-              "exam": "NEET",
-              "first_name": "Chhayeshvi ",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "f3520b88-9f23-4a04-a026-d7a9ef7615b9",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Botany By Vipin Sharma Sir",
-                  "subject_id": "681cb119e680ab7d14822bb1"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Revision Marathon By Vipin Sharma Sir",
-                  "chapter_id": "6985f59d7673761c1210c5d2"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Revision 10 : Respiration in Plant || (NO DPP) || (One Shot) ||  (Extra Recorded lecture)",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "NEET",
-              "isAudioEnabled": true,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "00:24:04",
-              "video_id": "67a4f4610d57acc2346d3010",
-              "is_annotated": false,
-              "isOnBoarding": false,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "video_type_id": "698772e11165a04cdd84d048",
-              "is_live": false,
-              "chunk_url": "",
-              "chunk_time": "",
-              "annotation_url": "",
-              "isCopilotLatexEnabled": true
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:46.000Z",
-      "updatedAt": "2026-04-27T03:31:47.439Z",
-      "observations": [
-        "05be3fde80886620",
-        "33087df5f77d8555",
-        "fdfaada86437afd2",
-        "ae39e335588f5b34",
-        "ac1447f2b293a98b",
-        "c7dd54aff407a244",
-        "34ef895634503ac4",
-        "d626098775a6fd14",
-        "67a466ef1cefbeca",
-        "ba78e7b84b290955",
-        "7050e1f1d4257db9",
-        "792a9ba7c7891fe0",
-        "bcf9802e978f5aaf",
-        "5b548389ec571eb8",
-        "6cbd28c4348ae198",
-        "a337f64284b8c180"
-      ],
-      "scores": [],
-      "totalCost": 0.0149955,
-      "latency": 9.693,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/06d7a7bc14c6eede2262eb9c539b297d",
-      "externalId": null
-    },
-    {
-      "id": "db28f0e9ba6798a7066c400ded180083",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:40.765Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "67a09af253a89f2452500ba2",
-      "sessionId": "6d550632-7636-42e6-b088-50e2892052f9",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "67a09af253a89f2452500ba2",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "MOBILE",
-          "app_version": "154504",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154504\",\"APP_VERSION_NAME\":\"15.45.04\",\"DEVICE_MAKE\":\"Vivo\",\"DEVICE_MODEL\":\"V2420\",\"OS_VERSION\":\"34\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"UNDEFINED\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 14; V2420 Build/UP1A.231005.007)",
-          "request": {
-            "text": "Hi Yashi Gupta<START_CHUNK>Mai hoo tumhara AI Guru.\n\nClass me koi doubt ho to mic dabao ya annotation tool se draw karke dikhhao — rectangle bana ke easily sawaal puch sakte ho.",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "12+",
-              "exam": "IIT-JEE",
-              "first_name": "Yashi Gupta",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "6d550632-7636-42e6-b088-50e2892052f9",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Physics",
-                  "subject_id": "5f709c351b999704b83cca8a"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Mathematical Tools",
-                  "chapter_id": "69e7267e702aca5c87df8c0a"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Mathematical Tools 05 : Approximation || NO DPP ",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "IIT-JEE",
-              "isAudioEnabled": false,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "00:15:47",
-              "video_id": "",
-              "is_annotated": false,
-              "isOnBoarding": true,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "video_type_id": "69ee5ac0a1004be722c9d96e",
               "is_live": true,
-              "chunk_url": "https://dw9hzxiabmjhh.cloudfront.net/index.m3u8?start=1777259700&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9kdzloenhpYWJtamhoLmNsb3VkZnJvbnQubmV0LyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzcyNzUwNDV9fX1dfQ__&Key-Pair-Id=APKAXVKMENFCRKTG5XE2&Signature=B74e0GCBQlnE04LDa71AcGEdqXm0L5FFTMoyGHXwGd-OdevChiMVtjUMbFu4lM5gnl6~TtmyFzAq9hDKARRx8SoqaHDerk1dicd6CEdd5pLI~5nfRivgRAFtuhJSLd1cDCuRREevR7VVEwjuOILTeusBxklRc2ivNzvrT88vY3C-LnVRxDZtZXY-f-~xibdgtYJhii4h8UI3rZNbcxbXGysg7cqII7tmCNjBnj7VZO9QSMCHB7iN3Tj5PvttDTFa7lC~o0DZBbfN561erVhpUZUxuLjKSxiUjh~l1Nmry~w8LZLWYCKy5u-eyC4Bo8ATftPlt77jyMkEWfjr2QwpNQ__",
-              "chunk_time": "2026-04-27T03:31:17.080Z"
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:42.000Z",
-      "updatedAt": "2026-04-27T03:31:41.509Z",
-      "observations": [
-        "cb1afe9cf4df3e5b",
-        "8fc7eb6620f4e55a",
-        "0770f3c750caef9c",
-        "c5b9b78628f55434",
-        "fabfa93aaf989388",
-        "c42b7d322e586ef5",
-        "6501553311e08366"
-      ],
-      "scores": [],
-      "totalCost": 0,
-      "latency": 0.217,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/db28f0e9ba6798a7066c400ded180083",
-      "externalId": null
-    },
-    {
-      "id": "1e03e74ec97421cc239e65350de633e7",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:40.426Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "66100ee05cde2c001849789b",
-      "sessionId": "61330f66-5060-43e4-8f54-5c887e3deb76",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "66100ee05cde2c001849789b",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "WEB",
-          "app_version": "200",
-          "client_name": null,
-          "device_meta": null,
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "request": {
-            "text": "muze gutka khna bhut pasand hai",
-            "image": null,
-            "audio": "",
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "11",
-              "exam": "AGRICULTURE",
-              "first_name": "Aditi",
-              "last_name": "Randhavan",
-              "profile_pic": null
-            },
-            "conversation_id": "61330f66-5060-43e4-8f54-5c887e3deb76",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": true,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Organic Chemistry",
-                  "subject_id": "632586243d76ec003855ab7e"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Ch-03: Some Basic principles and Techniques(GOC)",
-                  "chapter_id": "67f8e798d0b02b75f7ee9d63"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": " Some Basic principles and Techniques (GOC) 04: Applications of Hyperconjugation || NO DPP ",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "NEET",
-              "screenshot_time": "00:53:57",
-              "video_id": "6968fa49cdf4cad3ccbb0b87",
-              "video_type_id": "68936324a3889c1a0fd37114",
               "is_annotated": false,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "isAudioEnabled": false,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "isCopilotLatexEnabled": true,
               "feature_config": {
-                "language": "Hinglish"
-              },
-              "is_live": false
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:42.000Z",
-      "updatedAt": "2026-04-27T03:31:46.013Z",
-      "observations": [
-        "b180344475f8667e",
-        "28a82681dc7f3018",
-        "24197b6fc407f7e6",
-        "3f54b4b3ff9dd1f3",
-        "9ee5d63681f26d71",
-        "eb9bd9a40c12e3af",
-        "f1d3002fa634732d",
-        "d24e94e7b20ef4f7",
-        "34bc4eb40b0b0c46",
-        "bb66b579d7c030bb",
-        "33dfb3b729739364",
-        "6522e75cf5affd97",
-        "7a4cbaf2eb0dada9",
-        "da8a5b9a047196d2",
-        "8eb1d90da1e87eb0",
-        "f828d75d20806f88",
-        "f34a9707fbece53f",
-        "fbe94a3ae8d41836"
-      ],
-      "scores": [],
-      "totalCost": 0.008806,
-      "latency": 5.208,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/1e03e74ec97421cc239e65350de633e7",
-      "externalId": null
-    },
-    {
-      "id": "e8a027d69053eb871691391da764a923",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:40.064Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "62bebc2c61684f00180f63b5",
-      "sessionId": "faec4b6c-c42e-418a-8093-d94aae728d59",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "62bebc2c61684f00180f63b5",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "WEB",
-          "app_version": "200",
-          "client_name": null,
-          "device_meta": null,
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "request": {
-            "text": "Welcome Back, Satya Priyanshu!",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "12",
-              "exam": "IIT-JEE",
-              "first_name": "Satya",
-              "last_name": "Priyanshu",
-              "profile_pic": null
-            },
-            "conversation_id": "faec4b6c-c42e-418a-8093-d94aae728d59",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Physics",
-                  "subject_id": "5f709c351b999704b83cca8a"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Mathematical Tools",
-                  "chapter_id": "69e7267e702aca5c87df8c0a"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Mathematical Tools 05 : Approximation || NO DPP ",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "IIT-JEE",
-              "screenshot_time": "00:15:52",
-              "video_id": "",
-              "video_type_id": "69ee5ac0a1004be722c9d96e",
-              "is_annotated": false,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "isAudioEnabled": true,
-              "isOnBoarding": true,
-              "isSMEDoubtAllocationEnabled": false,
-              "feature_config": {
-                "language": "Hinglish"
-              },
-              "is_live": true,
-              "chunk_url": "https://dw9hzxiabmjhh.cloudfront.net/index.m3u8?start=1777259700&Signature=Ime-Hdva1g9lhGwkdSkk-T2P9Fm1awH-eBhfptHQ%7EwnRpKhPbLswJ8latXjFi4uZTSuZE8CXodvZKqW3bEtovSF2%7E1Kuwpty12Tt7NjAfIsi3lwkXrA6b4VPRthGDGiiqKCGNTnBRa2tIuT64S%7ExYfRVGpiyFZOvgUUombBJApUdHmJH%7EoVSUbx58GgxfVortS1h4ELcp8IAAVMchNAtAgOg5bV%7EO3QRzbfAsutQqaT9LSLFd%7EO9iOd4OfW0Y2HEPO2VDrhS5YbCABxI1ZcNpQSj2KoqOd02jRwY2aXaz5xyQILXvROYP4BTTGuw6NLgHOMqnMzwF%7EgvRp6IK59V7A__&Key-Pair-Id=APKAXVKMENFCRKTG5XE2&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9kdzloenhpYWJtamhoLmNsb3VkZnJvbnQubmV0LyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzcyNzQxNjR9fX1dfQ__",
-              "chunk_time": "2026-04-27T03:31:22.000Z"
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:42.000Z",
-      "updatedAt": "2026-04-27T03:31:41.318Z",
-      "observations": [
-        "61987bf4595e2c3c",
-        "eddb3da867cb42db",
-        "9e2015a8de8fb315",
-        "f4a64d5f475bb96e",
-        "0e1c875a9ec650cb",
-        "f4e236e7d744ea6b",
-        "ea778ef38dc1d545"
-      ],
-      "scores": [],
-      "totalCost": 0,
-      "latency": 0.404,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/e8a027d69053eb871691391da764a923",
-      "externalId": null
-    },
-    {
-      "id": "e8fb683d9c1a5c5c222273be5afa17c0",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:39.703Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "67dd2c6a33c6ab3b8aaa47ba",
-      "sessionId": "a8cd696a-b25d-4311-9f87-b68cc2fd9f32",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "67dd2c6a33c6ab3b8aaa47ba",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "WEB",
-          "app_version": "200",
-          "client_name": null,
-          "device_meta": null,
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "request": {
-            "text": "Welcome Back, Yash!",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "12",
-              "exam": "IIT-JEE",
-              "first_name": "Yash",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "a8cd696a-b25d-4311-9f87-b68cc2fd9f32",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Physics By Saleem Ahmad Sir",
-                  "subject_id": "688dd9660fb5f084935d611f"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Electrostatics",
-                  "chapter_id": "69d1e84d5d37ef7032108d4f"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Electrostatics 09 : Electric force in Medium",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "IIT-JEE",
-              "screenshot_time": "01:30:39",
-              "video_id": "69eb8ac5b22334838261615a",
-              "video_type_id": "69dc9caed34803529d517fa8",
-              "is_annotated": false,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "isAudioEnabled": false,
-              "isOnBoarding": true,
-              "isSMEDoubtAllocationEnabled": false,
-              "feature_config": {
-                "language": "Hinglish"
-              },
-              "is_live": false
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:40.000Z",
-      "updatedAt": "2026-04-27T03:31:39.951Z",
-      "observations": [
-        "d432f5c728ac3081",
-        "8229ead4cd728b97",
-        "6bc4a52b6041d4be",
-        "10be4f33588c217a",
-        "16cf290e209c01f6",
-        "1981627507cb1f6e",
-        "9a77afd9ef09b6bc"
-      ],
-      "scores": [],
-      "totalCost": 0,
-      "latency": 0.04,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/e8fb683d9c1a5c5c222273be5afa17c0",
-      "externalId": null
-    },
-    {
-      "id": "a426c608716d2eb13e597a79508afb4e",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:37.272Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "699e65ed5d86751758296d76",
-      "sessionId": "78038906-d90e-4ee7-9325-7779e0e0b5f4",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "699e65ed5d86751758296d76",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "MOBILE",
-          "app_version": "154702",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154702\",\"APP_VERSION_NAME\":\"15.47.02\",\"DEVICE_MAKE\":\"Motorola\",\"DEVICE_MODEL\":\"Moto g85 5G\",\"OS_VERSION\":\"35\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"Jio True5G\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 15; moto g85 5G Build/V1UOS35H.74-16-4-12-3-1)",
-          "request": {
-            "text": "Hi Aditya Kumar Jha<START_CHUNK>Mai hoo tumhara AI Guru.\n\nClass me koi doubt ho to mic dabao ya annotation tool se draw karke dikhhao — rectangle bana ke easily sawaal puch sakte ho.",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "12",
-              "exam": "IIT-JEE",
-              "first_name": "Aditya Kumar Jha",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "78038906-d90e-4ee7-9325-7779e0e0b5f4",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Physics By Saleem Ahmad Sir",
-                  "subject_id": "688dd9660fb5f084935d611f"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Electrostatics",
-                  "chapter_id": "69d1e84d5d37ef7032108d4f"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Electrostatics 04 : Gold leaf Electroscope || Coulomb law Question Practice || NO DPP",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "IIT-JEE",
-              "isAudioEnabled": false,
-              "isPortraitMode": false,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "01:23:03",
-              "video_id": "69dfaaabd253ca7a7541f4d2",
-              "is_annotated": false,
-              "isOnBoarding": true,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "video_type_id": "69da227a816050c1e1e71667",
-              "is_live": false,
-              "chunk_url": "",
-              "chunk_time": "",
-              "annotation_url": "",
-              "isCopilotLatexEnabled": true,
-              "feature_config": {
-                "language": "Hinglish"
+                "language": "en"
               }
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
+            }
           }
         }
       },
-      "createdAt": "2026-04-27T03:31:38.000Z",
-      "updatedAt": "2026-04-27T03:31:37.559Z",
-      "observations": [
-        "59adaec07cf563ff",
-        "55281a86fe914410",
-        "154efdddfa6a657b",
-        "ce9d31a27910ba57",
-        "f56b9c2a82c02e89",
-        "e309e00cac367200",
-        "7367db4cda7d1192"
-      ],
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:00:05.000Z",
+      "updatedAt": "2026-04-27T03:00:06.000Z",
+      "observations": [],
       "scores": [],
-      "totalCost": 0,
-      "latency": 0.041,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/a426c608716d2eb13e597a79508afb4e",
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
       "externalId": null
     },
     {
-      "id": "0bd62c35b76e2b5925fafd7187422189",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
+      "id": "synthetic-trace-02",
+      "projectId": "synthetic-project",
       "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:34.107Z",
+      "timestamp": "2026-04-27T03:01:00.000Z",
       "environment": "production",
       "tags": [],
       "bookmarked": false,
       "release": null,
       "version": null,
-      "userId": "66d5aa482fd0c57d6884bd7d",
-      "sessionId": "986c013f-755e-4f6f-8509-d94ff1a0369d",
+      "userId": "synthetic-user-02",
+      "sessionId": "synthetic-session-02",
       "public": false,
       "input": {
         "args": [],
         "kwargs": {
-          "user_id": "66d5aa482fd0c57d6884bd7d",
-          "org_id": "5eb393ee95fab7468a79d189",
+          "user_id": "synthetic-user-02",
           "client_type": "MOBILE",
-          "app_version": "154606",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154606\",\"APP_VERSION_NAME\":\"15.46.06\",\"DEVICE_MAKE\":\"INFINIX MOBILITY LIMITED\",\"DEVICE_MODEL\":\"Infinix X655F\",\"OS_VERSION\":\"29\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"Airtel\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; Infinix X655F Build/QP1A.190711.020)",
+          "app_version": "100000",
           "request": {
-            "text": "Welcome Back, Arpan Saha!",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "11",
-              "exam": "NEET",
-              "first_name": "Arpan Saha",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "986c013f-755e-4f6f-8509-d94ff1a0369d",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Botany By Vipin Sharma Sir",
-                  "subject_id": "681cb119e680ab7d14822bb1"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Cell - The Unit of Life",
-                  "chapter_id": "69da4ef66d530ec2c2c47679"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Cell - The Unit of Life 02 : Cell Theory || Different Type of Cells || Shapes of Various Cells || Sizes of Various Cells",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "NEET",
-              "isAudioEnabled": true,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "01:11:14",
-              "video_id": "69dfa7712c6714cc14911c2b",
-              "is_annotated": false,
-              "isOnBoarding": true,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "video_type_id": "69da5f6da4fd2ce0acf29dae",
-              "is_live": false,
-              "chunk_url": "",
-              "chunk_time": "",
-              "annotation_url": "",
-              "isCopilotLatexEnabled": true
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:35.000Z",
-      "updatedAt": "2026-04-27T03:31:34.982Z",
-      "observations": [
-        "8cc0d5fca03beb94",
-        "9a1bba821b315209",
-        "e8e13ffec53ab7be",
-        "964eceff0ef2491f",
-        "86314a2a59c74167",
-        "fc97f76ec600b613",
-        "5741b8f34743f835"
-      ],
-      "scores": [],
-      "totalCost": 0,
-      "latency": 0.357,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/0bd62c35b76e2b5925fafd7187422189",
-      "externalId": null
-    },
-    {
-      "id": "801f30391d094d6f031f2afd03d7896b",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:32.854Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "63df3962552aeb0018acfce4",
-      "sessionId": "8b048aee-1daf-4dae-95c2-5c816356e322",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "63df3962552aeb0018acfce4",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "MOBILE",
-          "app_version": "154605",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154605\",\"APP_VERSION_NAME\":\"15.46.05\",\"DEVICE_MAKE\":\"Vivo\",\"DEVICE_MODEL\":\"V2253\",\"OS_VERSION\":\"35\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"UNDEFINED\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 15; V2253 Build/AP3A.240905.015.A2)",
-          "request": {
-            "text": "Tumhe main kya manu - teacher , guide ya friend jo meri help krega mujhe samjhte huye",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
+            "text": "What is the difference between ideal and non-ideal solutions?",
             "student_metadata": {
               "classes": "12",
               "exam": "IIT-JEE",
-              "first_name": "Vivek Chaturvedi",
-              "last_name": "",
-              "profile_pic": null
+              "first_name": "Student 02",
+              "last_name": ""
             },
-            "conversation_id": "8b048aee-1daf-4dae-95c2-5c816356e322",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
             "additional_fields": {
               "subject": [
                 {
-                  "subject": "Maths",
-                  "subject_id": "5f9ff5bed4fc1f011595f1e0"
+                  "subject": "Chemistry"
                 }
               ],
               "chapter": [
                 {
-                  "chapter": "Basic Mathematics",
-                  "chapter_id": "69e7267e041510961b0bf7f0"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Basic Mathematics 03 : Important Points || Question Practice ",
-                  "topic_id": ""
+                  "chapter": "Solutions"
                 }
               ],
               "exam": "IIT-JEE",
               "isAudioEnabled": true,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "02:01:28",
-              "video_id": "69eb3c13689495ac8c2846fc",
-              "is_annotated": false,
-              "isOnBoarding": false,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
               "doubt_source": "LECTURE",
-              "video_type_id": "69e712a7a7ffc50af52e1422",
               "is_live": false,
-              "chunk_url": "",
-              "chunk_time": "",
-              "annotation_url": "",
-              "isCopilotLatexEnabled": true
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:36.000Z",
-      "updatedAt": "2026-04-27T03:31:41.941Z",
-      "observations": [
-        "2dc56190721f67ed",
-        "5973a4cca8dbbbfc",
-        "359638059532defa",
-        "5409d83d8fb8d806",
-        "a696d730187b9bd8",
-        "fed3f979fe5a8879",
-        "252aa8799be8b682",
-        "cd3636e55261135a",
-        "6e8e31e2ca3794af",
-        "61f4f07096191bf4",
-        "f7b883478c163aab",
-        "6bb005dc3f91c9de",
-        "b3e22884bcfaad15",
-        "69cd2493daa9b7e6",
-        "cbbac5e2eb201732",
-        "26fcd31e21b85a97",
-        "07deef851fa90ae1",
-        "6a0005c69fe6a99a"
-      ],
-      "scores": [],
-      "totalCost": 0.015509999998,
-      "latency": 7.424,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/801f30391d094d6f031f2afd03d7896b",
-      "externalId": null
-    },
-    {
-      "id": "cc84096f74ce888449057962fc641aae",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:31.936Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "69245457718d5769dff9d322",
-      "sessionId": "01ab0d2d-8242-49d0-a75c-8de2279996b2",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "69245457718d5769dff9d322",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "WEB",
-          "app_version": "200",
-          "client_name": null,
-          "device_meta": null,
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
-          "request": {
-            "text": "answer",
-            "image": null,
-            "audio": "",
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "11",
-              "exam": "IIT-JEE",
-              "first_name": "Kuldeep",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "01ab0d2d-8242-49d0-a75c-8de2279996b2",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": true,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Physics By Rajwant Singh Sir",
-                  "subject_id": "688ddb35f8357d2e5d75a168"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Units and Measurement",
-                  "chapter_id": "69dc843271d06abbf3869763"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Units and Measurement 06 : HW Discussion || Some Important Dimensions || Question Principle of Homogeneity (Part Two)",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "IIT-JEE",
-              "screenshot_time": "01:55:41",
-              "video_id": "69eb623ae008da21bf1c690f",
-              "video_type_id": "69e7171459bdb1058968f01c",
-              "is_annotated": true,
-              "annotated_image": {
-                "startX": 0.04731958524687977,
-                "startY": 0.24396334649024715,
-                "endX": 0.8554638744631989,
-                "endY": 0.5540664236636988
-              },
-              "doubt_source": "LECTURE",
-              "isAudioEnabled": true,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "isCopilotLatexEnabled": true,
+              "is_annotated": false,
               "feature_config": {
-                "language": "Hinglish"
-              },
-              "is_live": false
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
+                "language": "en"
+              }
+            }
           }
         }
       },
-      "createdAt": "2026-04-27T03:31:35.000Z",
-      "updatedAt": "2026-04-27T03:31:45.296Z",
-      "observations": [
-        "7bc65c57f909422c",
-        "b5c0d9f3f78e2b6f",
-        "f968a9776fe093d5",
-        "fed7497a30e4eb0f",
-        "cc0d4e43c82da722",
-        "70081b308c47c08f",
-        "9a7369f3a57a9c32",
-        "559054622c7acd7e",
-        "9581df574f97e984",
-        "9a12b27516cb69e4",
-        "beabdf585ce4c77e",
-        "5bc9c93033cf08cc",
-        "4e34f802143a4e8d",
-        "2a897f3fddc87473",
-        "9d2fea5b5a6266b5",
-        "fbc6a12f51147f31",
-        "16e5e3002c46ac86",
-        "6799a61356488175"
-      ],
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:01:05.000Z",
+      "updatedAt": "2026-04-27T03:01:06.000Z",
+      "observations": [],
       "scores": [],
-      "totalCost": 0.011572,
-      "latency": 11.246,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/cc84096f74ce888449057962fc641aae",
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
       "externalId": null
     },
     {
-      "id": "f067c082e00c5fed3f7158c391c783dd",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
+      "id": "synthetic-trace-03",
+      "projectId": "synthetic-project",
       "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:29.361Z",
+      "timestamp": "2026-04-27T03:02:00.000Z",
       "environment": "production",
       "tags": [],
       "bookmarked": false,
       "release": null,
       "version": null,
-      "userId": "681830e2d87791b53fdfcd79",
-      "sessionId": "0b32083e-c40f-4ca3-86a6-ad1e9ee4bde6",
+      "userId": "synthetic-user-03",
+      "sessionId": "synthetic-session-03",
       "public": false,
       "input": {
         "args": [],
         "kwargs": {
-          "user_id": "681830e2d87791b53fdfcd79",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "WEB",
-          "app_version": "200",
-          "client_name": null,
-          "device_meta": null,
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
-          "request": {
-            "text": "yes",
-            "image": null,
-            "audio": "",
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "7",
-              "exam": "SCHOOL_PREPARATION",
-              "first_name": "Tanu",
-              "last_name": "Kapoor",
-              "profile_pic": null
-            },
-            "conversation_id": "0b32083e-c40f-4ca3-86a6-ad1e9ee4bde6",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": true,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "SST",
-                  "subject_id": "606efc4110580300119fbf96"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Geographical Diversity of India",
-                  "chapter_id": "69df930bb9bbdfe7c00acf19"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Geography - Geographical Diversity of India 02 : The Cold Desert of India || The Gangetic Plains || The Great Indian Desert or Thar Desert",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "PRE_FOUNDATION",
-              "screenshot_time": "00:18:59",
-              "video_id": "69ecc9b3124b70a6a87e1bd9",
-              "video_type_id": "69eb7370c3887047d8327697",
-              "is_annotated": false,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "isAudioEnabled": false,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "isCopilotLatexEnabled": true,
-              "feature_config": {
-                "language": "Hinglish"
-              },
-              "is_live": false
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:31.000Z",
-      "updatedAt": "2026-04-27T03:31:35.091Z",
-      "observations": [
-        "66ff72c1896be237",
-        "55ba1d6db470cefa",
-        "64fa4173a2a7305f",
-        "0a8a058809587fcc",
-        "2939122cc74878d1",
-        "7e3e07c6d2c36d6c",
-        "15e1897a034a712a",
-        "4f2eb9687dbb1955",
-        "e07daa459840e550",
-        "4d56b3a1245b36f5",
-        "acfa0ec7b2354ea6",
-        "7d195ca638533ec3",
-        "164b09a4dd9d5598",
-        "18240b030d0df74f",
-        "ee2edcbd488669cb",
-        "2540c66704c51352",
-        "1e0e130f8bbe289b",
-        "2d7aab2a05e012a6"
-      ],
-      "scores": [],
-      "totalCost": 0.004442,
-      "latency": 5.522,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/f067c082e00c5fed3f7158c391c783dd",
-      "externalId": null
-    },
-    {
-      "id": "6875745def6082da1241d27d584df31e",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:28.413Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "68293c8203d3752aa39e15d4",
-      "sessionId": "364216b9-ec22-4b6d-8b48-8bc89cddc262",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "68293c8203d3752aa39e15d4",
-          "org_id": "5eb393ee95fab7468a79d189",
+          "user_id": "synthetic-user-03",
           "client_type": "MOBILE",
-          "app_version": "154605",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154605\",\"APP_VERSION_NAME\":\"15.46.05\",\"DEVICE_MAKE\":\"INFINIX\",\"DEVICE_MODEL\":\"Infinix X6857B\",\"OS_VERSION\":\"35\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"Airtel\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 15; Infinix X6857B Build/AP3A.240905.015.A2)",
+          "app_version": "100000",
           "request": {
-            "text": "Welcome Back, Krishna !",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "8",
-              "exam": "SCHOOL_PREPARATION",
-              "first_name": "Krishna ",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "364216b9-ec22-4b6d-8b48-8bc89cddc262",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "SST By Siddharth Sir",
-                  "subject_id": "69d2bc3fdfc18c567bc0d75f"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Resources and Development",
-                  "chapter_id": "69d34a3928da3c2e39edd835"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Resources and Development 01 : Introduction || Development of Resources || Sustainable Development || Rio de Janeiro (Earth Summit) 1992",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "SCHOOL_PREPARATION",
-              "isAudioEnabled": true,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "00:59:48",
-              "video_id": "69ea2fbe6b3d8264772568ab",
-              "is_annotated": false,
-              "isOnBoarding": true,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "video_type_id": "69e90463a364081f38575a89",
-              "is_live": false,
-              "chunk_url": "",
-              "chunk_time": "",
-              "annotation_url": "",
-              "isCopilotLatexEnabled": true
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:30.000Z",
-      "updatedAt": "2026-04-27T03:31:29.633Z",
-      "observations": [
-        "3732afeca17e2cf2",
-        "f7b6fdc8d95a97de",
-        "12ab262be6d23d7e",
-        "8e3fbdd58906aa80",
-        "ffc48fca58e62ede",
-        "f9d6b6717017d614",
-        "6d261beb103f94e3"
-      ],
-      "scores": [],
-      "totalCost": 0,
-      "latency": 0.375,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/6875745def6082da1241d27d584df31e",
-      "externalId": null
-    },
-    {
-      "id": "b9c5380b03bf5168202ede7995a55c34",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:27.127Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "678f8a18c2b0f78341725f72",
-      "sessionId": "021c9f76-1130-471a-826b-4d148ca981e2",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "678f8a18c2b0f78341725f72",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "MOBILE",
-          "app_version": "154405",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154405\",\"APP_VERSION_NAME\":\"15.44.05\",\"DEVICE_MAKE\":\"Xiaomi\",\"DEVICE_MODEL\":\"2302EPCC4I\",\"OS_VERSION\":\"33\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"Vi India\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; 2302EPCC4I Build/TP1A.220624.014)",
-          "request": {
-            "text": "Welcome Back, Aman Yadav !",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "12+",
-              "exam": "IIT-JEE",
-              "first_name": "Aman Yadav ",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "021c9f76-1130-471a-826b-4d148ca981e2",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": "Maths",
-              "subject_id": "5f9ff5bed4fc1f011595f1e0",
-              "chapter": "Basic Mathematics",
-              "chapter_id": "69e7267e041510961b0bf7f0",
-              "topic": "Basic Mathematics 01 : मार्गदर्शन || Number System || NO DPP",
-              "exam": "IIT-JEE",
-              "isAudioEnabled": true,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "00:06:46",
-              "video_id": "69e896cdf2b39a7455f7cee4",
-              "is_annotated": false,
-              "isOnBoarding": true,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "video_type_id": "69e8965d31797513aa9ecf51",
-              "is_live": false,
-              "chunk_url": "",
-              "chunk_time": ""
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:29.000Z",
-      "updatedAt": "2026-04-27T03:31:28.299Z",
-      "observations": [
-        "30730f0cd23cee47",
-        "dfff7a4c95600780",
-        "8e22f06ca771cf77",
-        "a878601bfd793baf",
-        "8a4f3a8a12120050",
-        "1bd2dbc005867bb6",
-        "ea00c86e3dc5a79c"
-      ],
-      "scores": [],
-      "totalCost": 0,
-      "latency": 0.361,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/b9c5380b03bf5168202ede7995a55c34",
-      "externalId": null
-    },
-    {
-      "id": "600254e55c0c0f2972e6d0c727ce9dd2",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:26.751Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "66f569da1754946ed464f1f8",
-      "sessionId": "31f13a1a-f0a1-4c76-b7db-4a180568c069",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "66f569da1754946ed464f1f8",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "MOBILE",
-          "app_version": "154605",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154605\",\"APP_VERSION_NAME\":\"15.46.05\",\"DEVICE_MAKE\":\"Xiaomi\",\"DEVICE_MODEL\":\"Redmi Note 8\",\"OS_VERSION\":\"30\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"airtel\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 11; Redmi Note 8 Build/RKQ1.201004.002)",
-          "request": {
-            "text": "Welcome Back, shivam !",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "11",
-              "exam": "IIT-JEE",
-              "first_name": "shivam ",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "31f13a1a-f0a1-4c76-b7db-4a180568c069",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Maths by Amarnath Anand Sir (Anna Sir)",
-                  "subject_id": "69b572321258ab0500483ec4"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Sets",
-                  "chapter_id": "69dc843271d06abbf386979c"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Sets 04 : Operation on Sets || Difference of two Sets || Complement of a Set || Cartesian Product of two Sets ",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "IIT-JEE",
-              "isAudioEnabled": false,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "00:30:58",
-              "video_id": "69e224d78731c763c545399c",
-              "is_annotated": false,
-              "isOnBoarding": true,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "video_type_id": "69e104103b155cee426eb4a1",
-              "is_live": false,
-              "chunk_url": "",
-              "chunk_time": "",
-              "annotation_url": "",
-              "isCopilotLatexEnabled": true
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:27.000Z",
-      "updatedAt": "2026-04-27T03:31:27.090Z",
-      "observations": [
-        "1f4d37010a7039bd",
-        "15027156ec4611eb",
-        "ba967a24202c4c0e",
-        "5a0d62d2de84a149",
-        "0293c3e999c1bf5c",
-        "a2b2bba7bc93e44e",
-        "acf656ec9d4de13e"
-      ],
-      "scores": [],
-      "totalCost": 0,
-      "latency": 0.028,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/600254e55c0c0f2972e6d0c727ce9dd2",
-      "externalId": null
-    },
-    {
-      "id": "9a87530454ed9f7108e2ecf250543e41",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:24.371Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "68e2740405911a7d59b7146e",
-      "sessionId": "0461b9ed-b936-4c5a-a7c1-d48fa1bc65e6",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "68e2740405911a7d59b7146e",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "MOBILE",
-          "app_version": "154606",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154606\",\"APP_VERSION_NAME\":\"15.46.06\",\"DEVICE_MAKE\":\"Samsung\",\"DEVICE_MODEL\":\"SM-E236B\",\"OS_VERSION\":\"34\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"Jio True5G\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 14; SM-E236B Build/UP1A.231005.007)",
-          "request": {
-            "text": "Welcome Back, Nishi Yadav!",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "11",
-              "exam": "IIT-JEE",
-              "first_name": "Nishi Yadav",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "0461b9ed-b936-4c5a-a7c1-d48fa1bc65e6",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Physical Chemistry By Rahul Dudi Sir",
-                  "subject_id": "688ddb6fa4bed5089e148757"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Mole Concept",
-                  "chapter_id": "69dc843271d06abbf3869783"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Mole Concept 05 : Atoms and Molecules || Ions || Formula of a Compound || NO DPP ",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "IIT-JEE",
-              "isAudioEnabled": true,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "01:47:29",
-              "video_id": "69ea0f2e01a802ad21dc6cf6",
-              "is_annotated": false,
-              "isOnBoarding": true,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "video_type_id": "69e7171459bdb1058968f01a",
-              "is_live": false,
-              "chunk_url": "",
-              "chunk_time": "",
-              "annotation_url": "",
-              "isCopilotLatexEnabled": true
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:25.000Z",
-      "updatedAt": "2026-04-27T03:31:25.434Z",
-      "observations": [
-        "a85ad7e83207c805",
-        "94412bd5fac58713",
-        "32906f63d334a01a",
-        "f26d0749bd0435a8",
-        "f3111ce6c6c38401",
-        "4cf49d7a5c655dbe",
-        "20451f1db3d2535f"
-      ],
-      "scores": [],
-      "totalCost": 0,
-      "latency": 0.339,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/9a87530454ed9f7108e2ecf250543e41",
-      "externalId": null
-    },
-    {
-      "id": "ec312e68c5179cfc33cee1b74502f7f8",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:22.076Z",
-      "environment": "production-dr",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "68293c8203d3752aa39e15d4",
-      "sessionId": "364216b9-ec22-4b6d-8b48-8bc89cddc262",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "68293c8203d3752aa39e15d4",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "MOBILE",
-          "app_version": "154605",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154605\",\"APP_VERSION_NAME\":\"15.46.05\",\"DEVICE_MAKE\":\"INFINIX\",\"DEVICE_MODEL\":\"Infinix X6857B\",\"OS_VERSION\":\"35\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"Airtel\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 15; Infinix X6857B Build/AP3A.240905.015.A2)",
-          "request": {
-            "text": "Welcome Back, Krishna !",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "8",
-              "exam": "SCHOOL_PREPARATION",
-              "first_name": "Krishna ",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "364216b9-ec22-4b6d-8b48-8bc89cddc262",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "SST By Siddharth Sir",
-                  "subject_id": "69d2bc3fdfc18c567bc0d75f"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Resources and Development",
-                  "chapter_id": "69d34a3928da3c2e39edd835"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Resources and Development 01 : Introduction || Development of Resources || Sustainable Development || Rio de Janeiro (Earth Summit) 1992",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "SCHOOL_PREPARATION",
-              "isAudioEnabled": true,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "00:59:46",
-              "video_id": "69ea2fbe6b3d8264772568ab",
-              "is_annotated": false,
-              "isOnBoarding": true,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "video_type_id": "69e90463a364081f38575a89",
-              "is_live": false,
-              "chunk_url": "",
-              "chunk_time": "",
-              "annotation_url": "",
-              "isCopilotLatexEnabled": true
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production-dr",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:23.000Z",
-      "updatedAt": "2026-04-27T03:31:23.368Z",
-      "observations": [
-        "494a7777ffa6cd72",
-        "963b044cacac53a0",
-        "887f6fa5c6045cbf",
-        "22db532df294d303",
-        "45b8752c99b5cb53",
-        "732dc677f660b7f6",
-        "87b0c6b44cbdfe9f"
-      ],
-      "scores": [],
-      "totalCost": 0,
-      "latency": 0.563,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/ec312e68c5179cfc33cee1b74502f7f8",
-      "externalId": null
-    },
-    {
-      "id": "fadc04340dd97fe90964935a5af33c6c",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:19.052Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "68e2740405911a7d59b7146e",
-      "sessionId": "0461b9ed-b936-4c5a-a7c1-d48fa1bc65e6",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "68e2740405911a7d59b7146e",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "MOBILE",
-          "app_version": "154606",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154606\",\"APP_VERSION_NAME\":\"15.46.06\",\"DEVICE_MAKE\":\"Samsung\",\"DEVICE_MODEL\":\"SM-E236B\",\"OS_VERSION\":\"34\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"Jio True5G\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 14; SM-E236B Build/UP1A.231005.007)",
-          "request": {
-            "text": "Welcome Back, Nishi Yadav!",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "11",
-              "exam": "IIT-JEE",
-              "first_name": "Nishi Yadav",
-              "last_name": "",
-              "profile_pic": null
-            },
-            "conversation_id": "0461b9ed-b936-4c5a-a7c1-d48fa1bc65e6",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Physical Chemistry By Rahul Dudi Sir",
-                  "subject_id": "688ddb6fa4bed5089e148757"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Mole Concept",
-                  "chapter_id": "69dc843271d06abbf3869783"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Mole Concept 05 : Atoms and Molecules || Ions || Formula of a Compound || NO DPP ",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "IIT-JEE",
-              "isAudioEnabled": true,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "01:47:28",
-              "video_id": "69ea0f2e01a802ad21dc6cf6",
-              "is_annotated": false,
-              "isOnBoarding": true,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "video_type_id": "69e7171459bdb1058968f01a",
-              "is_live": false,
-              "chunk_url": "",
-              "chunk_time": "",
-              "annotation_url": "",
-              "isCopilotLatexEnabled": true
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:21.000Z",
-      "updatedAt": "2026-04-27T03:31:20.261Z",
-      "observations": [
-        "4b1db2c7334fade6",
-        "6f9c0f5311409da5",
-        "7ba801b9a045a979",
-        "aa81bffe93cb8e3f",
-        "be72a186bdb1b6ca",
-        "e66f341d3d122579",
-        "f2884b7ac8a3257e"
-      ],
-      "scores": [],
-      "totalCost": 0,
-      "latency": 0.352,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/fadc04340dd97fe90964935a5af33c6c",
-      "externalId": null
-    },
-    {
-      "id": "b305c5f901d22adc40c910a17fe518fb",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:17.888Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "6807efcbe52b6a85e11bfb17",
-      "sessionId": "f6f75526-93d2-4a84-bd92-3ed6f98a162b",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "6807efcbe52b6a85e11bfb17",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "WEB",
-          "app_version": "200",
-          "client_name": null,
-          "device_meta": null,
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 Edg/147.0.0.0",
-          "request": {
-            "text": "Welcome Back, Ankita Singh!",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
-            "student_metadata": {
-              "classes": "11",
-              "exam": "NEET",
-              "first_name": "Ankita",
-              "last_name": "Singh ",
-              "profile_pic": null
-            },
-            "conversation_id": "f6f75526-93d2-4a84-bd92-3ed6f98a162b",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
-            "additional_fields": {
-              "subject": [
-                {
-                  "subject": "Physical Chemistry By Sudhanshu Kumar Sir",
-                  "subject_id": "681cb314ae37543a059e2c39"
-                }
-              ],
-              "chapter": [
-                {
-                  "chapter": "Some Basic Concepts of Chemistry",
-                  "chapter_id": "69da4f3b6955c1045ed3141c"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Some Basic Concepts of Chemistry 02 : Matter and it’s classification || NO DPP",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "NEET",
-              "screenshot_time": "00:46:00",
-              "video_id": "69e0f35e1987fe7b0eec018d",
-              "video_type_id": "69da5f6da4fd2ce0acf29daf",
-              "is_annotated": false,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
-              "isAudioEnabled": true,
-              "isOnBoarding": true,
-              "isSMEDoubtAllocationEnabled": false,
-              "feature_config": {
-                "language": "Hinglish"
-              },
-              "is_live": false
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
-          }
-        }
-      },
-      "createdAt": "2026-04-27T03:31:20.000Z",
-      "updatedAt": "2026-04-27T03:31:19.087Z",
-      "observations": [
-        "5804376da26ae0d8",
-        "e24e31b0cb452547",
-        "860cd58270174656",
-        "69250e268b570305",
-        "986d265f62b3dadc",
-        "97e6ebb4232020fb",
-        "6a1b58ac28fc13c4"
-      ],
-      "scores": [],
-      "totalCost": 0,
-      "latency": 0.35,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/b305c5f901d22adc40c910a17fe518fb",
-      "externalId": null
-    },
-    {
-      "id": "a011756f2889fa205e0b72e40c560f7e",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
-      "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:11.361Z",
-      "environment": "production",
-      "tags": [],
-      "bookmarked": false,
-      "release": null,
-      "version": null,
-      "userId": "66975ff8f2453678f0c0d248",
-      "sessionId": "bc728d7c-8b33-417a-9597-699bd194d51c",
-      "public": false,
-      "input": {
-        "args": [],
-        "kwargs": {
-          "user_id": "66975ff8f2453678f0c0d248",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "MOBILE",
-          "app_version": "154504",
-          "client_name": null,
-          "device_meta": "{\"APP_VERSION\":\"154504\",\"APP_VERSION_NAME\":\"15.45.04\",\"DEVICE_MAKE\":\"Xiaomi\",\"DEVICE_MODEL\":\"23076RN4BI\",\"OS_VERSION\":\"35\",\"PACKAGE_NAME\":\"xyz.penpencil.physicswala\",\"network\":\"\",\"carrier\":\"JIO 4G\"}",
-          "user_agent": "Dalvik/2.1.0 (Linux; U; Android 15; 23076RN4BI Build/AQ3A.240912.001)",
-          "request": {
-            "text": "Hi Sonu Sonu Gupta<START_CHUNK>Mai hoo tumhara AI Guru.\n\nClass me koi doubt ho to mic dabao ya annotation tool se draw karke dikhhao — rectangle bana ke easily sawaal puch sakte ho.",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
+            "text": "How do I choose u in integration by substitution?",
             "student_metadata": {
               "classes": "12",
               "exam": "IIT-JEE",
-              "first_name": "Sonu Sonu Gupta",
-              "last_name": "",
-              "profile_pic": null
+              "first_name": "Student 03",
+              "last_name": ""
             },
-            "conversation_id": "bc728d7c-8b33-417a-9597-699bd194d51c",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
             "additional_fields": {
               "subject": [
                 {
-                  "subject": "Physics",
-                  "subject_id": "5f709c351b999704b83cca8a"
+                  "subject": "Mathematics"
                 }
               ],
               "chapter": [
                 {
-                  "chapter": "Mathematical Tools",
-                  "chapter_id": "69e7267e702aca5c87df8c0a"
-                }
-              ],
-              "topic": [
-                {
-                  "topic": "Mathematical Tools 05 : Approximation || NO DPP ",
-                  "topic_id": ""
+                  "chapter": "Integrals"
                 }
               ],
               "exam": "IIT-JEE",
               "isAudioEnabled": false,
-              "isSMEDoubtAllocationEnabled": false,
-              "isPreviousDoubtSolvedBySME": false,
-              "screenshot_time": "00:14:00",
-              "video_id": "",
-              "is_annotated": false,
-              "isOnBoarding": true,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
               "doubt_source": "LECTURE",
-              "video_type_id": "69ee5ac0a1004be722c9d96e",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:02:05.000Z",
+      "updatedAt": "2026-04-27T03:02:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-04",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:03:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-04",
+      "sessionId": "synthetic-session-04",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-04",
+          "client_type": "WEB",
+          "app_version": "100000",
+          "request": {
+            "text": "Explain the stages of meiosis I in simple words.",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "NEET",
+              "first_name": "Student 04",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Biology"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Cell Division"
+                }
+              ],
+              "exam": "NEET",
+              "isAudioEnabled": true,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:03:05.000Z",
+      "updatedAt": "2026-04-27T03:03:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-05",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:04:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-05",
+      "sessionId": "synthetic-session-05",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-05",
+          "client_type": "MOBILE",
+          "app_version": "100000",
+          "request": {
+            "text": "How is electric field inside a conductor zero?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "NEET",
+              "first_name": "Student 05",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Physics"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Electrostatics"
+                }
+              ],
+              "exam": "NEET",
+              "isAudioEnabled": false,
+              "doubt_source": "LECTURE",
               "is_live": true,
-              "chunk_url": "https://dw9hzxiabmjhh.cloudfront.net/index.m3u8?start=1777259700&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9kdzloenhpYWJtamhoLmNsb3VkZnJvbnQubmV0LyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzcyNzQ3MTF9fX1dfQ__&Key-Pair-Id=APKAXVKMENFCRKTG5XE2&Signature=JiR~m829KHchWwF3pVjtQcQO6JXGzqp~oUxl29L0y3VML86FPTacLUT33ZLhCPska2Cby-VURO~P7EizDtHtdGZivkd2UiHPn~5mGYXy0L80vm7mh0-9iyvOQ0l5JS6UdyYrvWGhQW7JnXnBHK3D5yCoJoj0CfTJyRKYKLk-E8SRW5NugjLQPeBKgjDoVNGcMOeMBUbPc4ltsTWznZOzmHQnsPBQ~7XBNWJPPUNcGheRjOD5NjyIiBhkcP2g68NeNxwTFOEV6QYJIolOPFhGEPDAV3AbdYJn8hhFW6dWdD-1et8EJRgmPe2w8ero1E2WKECu9J31b5B4670xqp-2nQ__",
-              "chunk_time": "2026-04-27T03:29:30.080Z"
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
           }
         }
       },
-      "createdAt": "2026-04-27T03:31:13.000Z",
-      "updatedAt": "2026-04-27T03:31:12.325Z",
-      "observations": [
-        "b32f2fd9f9f66984",
-        "70ee58a4a5239754",
-        "e1bef599e784498c",
-        "6189fcdfdb81cc00",
-        "b74504c2cc9c84ec",
-        "1eaa2951de2049c2",
-        "43b5f989bbe2fc97"
-      ],
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:04:05.000Z",
+      "updatedAt": "2026-04-27T03:04:06.000Z",
+      "observations": [],
       "scores": [],
-      "totalCost": 0,
-      "latency": 0.047,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/a011756f2889fa205e0b72e40c560f7e",
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
       "externalId": null
     },
     {
-      "id": "4fb9eb831a42a0e90e32fe1563cfb642",
-      "projectId": "cmkw7vxej0002ad0735cqhx09",
+      "id": "synthetic-trace-06",
+      "projectId": "synthetic-project",
       "name": "video_co_pilot_endpoint",
-      "timestamp": "2026-04-27T03:31:10.672Z",
+      "timestamp": "2026-04-27T03:05:00.000Z",
       "environment": "production",
       "tags": [],
       "bookmarked": false,
       "release": null,
       "version": null,
-      "userId": "66bc1a59bb8ab3dc684f28ae",
-      "sessionId": "1a28b022-daa9-42fa-acbb-d1e579de902c",
+      "userId": "synthetic-user-06",
+      "sessionId": "synthetic-session-06",
       "public": false,
       "input": {
         "args": [],
         "kwargs": {
-          "user_id": "66bc1a59bb8ab3dc684f28ae",
-          "org_id": "5eb393ee95fab7468a79d189",
-          "client_type": "WEB",
-          "app_version": "200",
-          "client_name": null,
-          "device_meta": null,
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+          "user_id": "synthetic-user-06",
+          "client_type": "MOBILE",
+          "app_version": "100000",
           "request": {
-            "text": "Welcome Back, Pronit Nag!",
-            "image": null,
-            "audio": null,
-            "intent_type": "VIDEO_CO_PILOT",
-            "cohort_id": null,
+            "text": "Why does a rolling object's angular speed change on an incline?",
             "student_metadata": {
-              "classes": "11",
-              "exam": "NEET",
-              "first_name": "Pronit",
-              "last_name": "Nag",
-              "profile_pic": null
+              "classes": "12",
+              "exam": "IIT-JEE",
+              "first_name": "Student 06",
+              "last_name": ""
             },
-            "conversation_id": "1a28b022-daa9-42fa-acbb-d1e579de902c",
-            "is_first_message": null,
-            "isSuggestiveMessage": null,
-            "selectedSuggestiveQuestionId": null,
-            "selectedFields": null,
-            "isFormSubmitted": null,
-            "isSourceAINCERT": null,
             "additional_fields": {
               "subject": [
                 {
-                  "subject": "Physics by Saleem Sir",
-                  "subject_id": "681cb06e232101dc63b17200"
+                  "subject": "Physics"
                 }
               ],
               "chapter": [
                 {
-                  "chapter": "Basic Maths",
-                  "chapter_id": "69da4ed1e76cc486380d811e"
+                  "chapter": "Rotational Motion"
                 }
               ],
-              "topic": [
-                {
-                  "topic": "Basic Maths 04 : (Trigonometry) (Part-04)",
-                  "topic_id": ""
-                }
-              ],
-              "exam": "NEET",
-              "screenshot_time": "00:33:14",
-              "video_id": "69e63dca8e8a621bc9bac347",
-              "video_type_id": "69e5129d54d5e05ca86527ce",
-              "is_annotated": false,
-              "annotated_image": {
-                "startX": 0,
-                "startY": 0,
-                "endX": 0,
-                "endY": 0
-              },
-              "doubt_source": "LECTURE",
+              "exam": "IIT-JEE",
               "isAudioEnabled": true,
-              "isOnBoarding": true,
-              "isSMEDoubtAllocationEnabled": false,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
               "feature_config": {
-                "language": "Hinglish"
-              },
-              "is_live": false
-            },
-            "isSourceVIDEOCOPILOT": true,
-            "admission_metadata": null,
-            "previous_message_conversation_id": null
-          },
-          "raw_request": {}
-        }
-      },
-      "output": null,
-      "metadata": {
-        "resourceAttributes": {
-          "telemetry.sdk.language": "python",
-          "telemetry.sdk.name": "opentelemetry",
-          "telemetry.sdk.version": "1.41.0",
-          "langfuse.environment": "production",
-          "service.name": "unknown_service"
-        },
-        "scope": {
-          "name": "langfuse-sdk",
-          "version": "3.12.0",
-          "attributes": {
-            "public_key": "pk-lf-d2fc203a-1ece-4f4e-aad6-6541be1f1c70"
+                "language": "en"
+              }
+            }
           }
         }
       },
-      "createdAt": "2026-04-27T03:31:12.000Z",
-      "updatedAt": "2026-04-27T03:31:11.994Z",
-      "observations": [
-        "0e09c5c019bf2c58",
-        "5395e175879c3136",
-        "a5feaf595f93584f",
-        "91c37879b673fc57",
-        "c6232f76d92ec929",
-        "cc0ffc0e357d710e",
-        "81aa0e8f77defa09"
-      ],
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:05:05.000Z",
+      "updatedAt": "2026-04-27T03:05:06.000Z",
+      "observations": [],
       "scores": [],
-      "totalCost": 0,
-      "latency": 0.352,
-      "htmlPath": "/project/cmkw7vxej0002ad0735cqhx09/traces/4fb9eb831a42a0e90e32fe1563cfb642",
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-07",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:06:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-07",
+      "sessionId": "synthetic-session-07",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-07",
+          "client_type": "WEB",
+          "app_version": "100000",
+          "request": {
+            "text": "What is the difference between ideal and non-ideal solutions?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "IIT-JEE",
+              "first_name": "Student 07",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Chemistry"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Solutions"
+                }
+              ],
+              "exam": "IIT-JEE",
+              "isAudioEnabled": false,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:06:05.000Z",
+      "updatedAt": "2026-04-27T03:06:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-08",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:07:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-08",
+      "sessionId": "synthetic-session-08",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-08",
+          "client_type": "MOBILE",
+          "app_version": "100000",
+          "request": {
+            "text": "How do I choose u in integration by substitution?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "IIT-JEE",
+              "first_name": "Student 08",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Mathematics"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Integrals"
+                }
+              ],
+              "exam": "IIT-JEE",
+              "isAudioEnabled": true,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:07:05.000Z",
+      "updatedAt": "2026-04-27T03:07:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-09",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:08:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-09",
+      "sessionId": "synthetic-session-09",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-09",
+          "client_type": "MOBILE",
+          "app_version": "100000",
+          "request": {
+            "text": "Explain the stages of meiosis I in simple words.",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "NEET",
+              "first_name": "Student 09",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Biology"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Cell Division"
+                }
+              ],
+              "exam": "NEET",
+              "isAudioEnabled": false,
+              "doubt_source": "LECTURE",
+              "is_live": true,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:08:05.000Z",
+      "updatedAt": "2026-04-27T03:08:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-10",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:09:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-10",
+      "sessionId": "synthetic-session-10",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-10",
+          "client_type": "WEB",
+          "app_version": "100000",
+          "request": {
+            "text": "How is electric field inside a conductor zero?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "NEET",
+              "first_name": "Student 10",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Physics"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Electrostatics"
+                }
+              ],
+              "exam": "NEET",
+              "isAudioEnabled": true,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:09:05.000Z",
+      "updatedAt": "2026-04-27T03:09:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-11",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:10:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-11",
+      "sessionId": "synthetic-session-11",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-11",
+          "client_type": "MOBILE",
+          "app_version": "100000",
+          "request": {
+            "text": "Why does a rolling object's angular speed change on an incline?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "IIT-JEE",
+              "first_name": "Student 11",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Physics"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Rotational Motion"
+                }
+              ],
+              "exam": "IIT-JEE",
+              "isAudioEnabled": false,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:10:05.000Z",
+      "updatedAt": "2026-04-27T03:10:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-12",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:11:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-12",
+      "sessionId": "synthetic-session-12",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-12",
+          "client_type": "MOBILE",
+          "app_version": "100000",
+          "request": {
+            "text": "What is the difference between ideal and non-ideal solutions?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "IIT-JEE",
+              "first_name": "Student 12",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Chemistry"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Solutions"
+                }
+              ],
+              "exam": "IIT-JEE",
+              "isAudioEnabled": true,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:11:05.000Z",
+      "updatedAt": "2026-04-27T03:11:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-13",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:12:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-13",
+      "sessionId": "synthetic-session-13",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-13",
+          "client_type": "WEB",
+          "app_version": "100000",
+          "request": {
+            "text": "How do I choose u in integration by substitution?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "IIT-JEE",
+              "first_name": "Student 13",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Mathematics"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Integrals"
+                }
+              ],
+              "exam": "IIT-JEE",
+              "isAudioEnabled": false,
+              "doubt_source": "LECTURE",
+              "is_live": true,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:12:05.000Z",
+      "updatedAt": "2026-04-27T03:12:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-14",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:13:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-14",
+      "sessionId": "synthetic-session-14",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-14",
+          "client_type": "MOBILE",
+          "app_version": "100000",
+          "request": {
+            "text": "Explain the stages of meiosis I in simple words.",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "NEET",
+              "first_name": "Student 14",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Biology"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Cell Division"
+                }
+              ],
+              "exam": "NEET",
+              "isAudioEnabled": true,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:13:05.000Z",
+      "updatedAt": "2026-04-27T03:13:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-15",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:14:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-15",
+      "sessionId": "synthetic-session-15",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-15",
+          "client_type": "MOBILE",
+          "app_version": "100000",
+          "request": {
+            "text": "How is electric field inside a conductor zero?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "NEET",
+              "first_name": "Student 15",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Physics"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Electrostatics"
+                }
+              ],
+              "exam": "NEET",
+              "isAudioEnabled": false,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:14:05.000Z",
+      "updatedAt": "2026-04-27T03:14:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-16",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:15:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-16",
+      "sessionId": "synthetic-session-16",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-16",
+          "client_type": "WEB",
+          "app_version": "100000",
+          "request": {
+            "text": "Why does a rolling object's angular speed change on an incline?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "IIT-JEE",
+              "first_name": "Student 16",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Physics"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Rotational Motion"
+                }
+              ],
+              "exam": "IIT-JEE",
+              "isAudioEnabled": true,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:15:05.000Z",
+      "updatedAt": "2026-04-27T03:15:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-17",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:16:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-17",
+      "sessionId": "synthetic-session-17",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-17",
+          "client_type": "MOBILE",
+          "app_version": "100000",
+          "request": {
+            "text": "What is the difference between ideal and non-ideal solutions?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "IIT-JEE",
+              "first_name": "Student 17",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Chemistry"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Solutions"
+                }
+              ],
+              "exam": "IIT-JEE",
+              "isAudioEnabled": false,
+              "doubt_source": "LECTURE",
+              "is_live": true,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:16:05.000Z",
+      "updatedAt": "2026-04-27T03:16:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-18",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:17:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-18",
+      "sessionId": "synthetic-session-18",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-18",
+          "client_type": "MOBILE",
+          "app_version": "100000",
+          "request": {
+            "text": "How do I choose u in integration by substitution?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "IIT-JEE",
+              "first_name": "Student 18",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Mathematics"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Integrals"
+                }
+              ],
+              "exam": "IIT-JEE",
+              "isAudioEnabled": true,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:17:05.000Z",
+      "updatedAt": "2026-04-27T03:17:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-19",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:18:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-19",
+      "sessionId": "synthetic-session-19",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-19",
+          "client_type": "WEB",
+          "app_version": "100000",
+          "request": {
+            "text": "Explain the stages of meiosis I in simple words.",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "NEET",
+              "first_name": "Student 19",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Biology"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Cell Division"
+                }
+              ],
+              "exam": "NEET",
+              "isAudioEnabled": false,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:18:05.000Z",
+      "updatedAt": "2026-04-27T03:18:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-20",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:19:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-20",
+      "sessionId": "synthetic-session-20",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-20",
+          "client_type": "MOBILE",
+          "app_version": "100000",
+          "request": {
+            "text": "How is electric field inside a conductor zero?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "NEET",
+              "first_name": "Student 20",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Physics"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Electrostatics"
+                }
+              ],
+              "exam": "NEET",
+              "isAudioEnabled": true,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:19:05.000Z",
+      "updatedAt": "2026-04-27T03:19:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-21",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:20:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-21",
+      "sessionId": "synthetic-session-21",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-21",
+          "client_type": "MOBILE",
+          "app_version": "100000",
+          "request": {
+            "text": "Why does a rolling object's angular speed change on an incline?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "IIT-JEE",
+              "first_name": "Student 21",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Physics"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Rotational Motion"
+                }
+              ],
+              "exam": "IIT-JEE",
+              "isAudioEnabled": false,
+              "doubt_source": "LECTURE",
+              "is_live": true,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:20:05.000Z",
+      "updatedAt": "2026-04-27T03:20:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-22",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:21:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-22",
+      "sessionId": "synthetic-session-22",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-22",
+          "client_type": "WEB",
+          "app_version": "100000",
+          "request": {
+            "text": "What is the difference between ideal and non-ideal solutions?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "IIT-JEE",
+              "first_name": "Student 22",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Chemistry"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Solutions"
+                }
+              ],
+              "exam": "IIT-JEE",
+              "isAudioEnabled": true,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:21:05.000Z",
+      "updatedAt": "2026-04-27T03:21:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-23",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:22:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-23",
+      "sessionId": "synthetic-session-23",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-23",
+          "client_type": "MOBILE",
+          "app_version": "100000",
+          "request": {
+            "text": "How do I choose u in integration by substitution?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "IIT-JEE",
+              "first_name": "Student 23",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Mathematics"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Integrals"
+                }
+              ],
+              "exam": "IIT-JEE",
+              "isAudioEnabled": false,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:22:05.000Z",
+      "updatedAt": "2026-04-27T03:22:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-24",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:23:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-24",
+      "sessionId": "synthetic-session-24",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-24",
+          "client_type": "MOBILE",
+          "app_version": "100000",
+          "request": {
+            "text": "Explain the stages of meiosis I in simple words.",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "NEET",
+              "first_name": "Student 24",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Biology"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Cell Division"
+                }
+              ],
+              "exam": "NEET",
+              "isAudioEnabled": true,
+              "doubt_source": "LECTURE",
+              "is_live": false,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:23:05.000Z",
+      "updatedAt": "2026-04-27T03:23:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
+      "externalId": null
+    },
+    {
+      "id": "synthetic-trace-25",
+      "projectId": "synthetic-project",
+      "name": "video_co_pilot_endpoint",
+      "timestamp": "2026-04-27T03:24:00.000Z",
+      "environment": "production",
+      "tags": [],
+      "bookmarked": false,
+      "release": null,
+      "version": null,
+      "userId": "synthetic-user-25",
+      "sessionId": "synthetic-session-25",
+      "public": false,
+      "input": {
+        "args": [],
+        "kwargs": {
+          "user_id": "synthetic-user-25",
+          "client_type": "WEB",
+          "app_version": "100000",
+          "request": {
+            "text": "How is electric field inside a conductor zero?",
+            "student_metadata": {
+              "classes": "12",
+              "exam": "NEET",
+              "first_name": "Student 25",
+              "last_name": ""
+            },
+            "additional_fields": {
+              "subject": [
+                {
+                  "subject": "Physics"
+                }
+              ],
+              "chapter": [
+                {
+                  "chapter": "Electrostatics"
+                }
+              ],
+              "exam": "NEET",
+              "isAudioEnabled": false,
+              "doubt_source": "LECTURE",
+              "is_live": true,
+              "is_annotated": false,
+              "feature_config": {
+                "language": "en"
+              }
+            }
+          }
+        }
+      },
+      "output": null,
+      "metadata": {},
+      "createdAt": "2026-04-27T03:24:05.000Z",
+      "updatedAt": "2026-04-27T03:24:06.000Z",
+      "observations": [],
+      "scores": [],
+      "totalCost": 0.004,
+      "latency": 5.0,
+      "htmlPath": "",
       "externalId": null
     }
   ],
   "meta": {
     "page": 1,
     "limit": 25,
-    "totalItems": 51960,
-    "totalPages": 2079
+    "totalItems": 25,
+    "totalPages": 1,
+    "synthetic": true
   }
 }
